@@ -1,0 +1,25 @@
+{
+    "workerCache": {
+        "mill.javalib.JvmWorkerModule.internalWorker": {
+            "identityHashCode": 1777381620,
+            "inputHash": 2143705126
+        }
+    },
+    "evalWatched": [
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/test/java",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/test/scala",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/scala",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/java",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/resources",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/resources",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/src",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/compile-resources",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/test/resources"
+    ],
+    "moduleWatched": [],
+    "classLoaderIdentity": null,
+    "runClasspath": [],
+    "runClasspathHash": 473519988
+}

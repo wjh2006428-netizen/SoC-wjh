@@ -1,0 +1,9 @@
+{
+    "value": [
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/compile-resources",
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/resources",
+        "ref:v0:3e5fd60e:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/dependencies/compile.dest/classes"
+    ],
+    "valueHash": 556449009,
+    "inputsHash": 2093303747
+}

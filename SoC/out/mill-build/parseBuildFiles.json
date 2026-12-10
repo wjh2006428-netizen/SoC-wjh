@@ -1,0 +1,15 @@
+{
+    "value": {
+        "seenScripts": [
+            [
+                "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build.mill",
+                "//| mill-version: 1.0.4\n\nimport mill._, scalalib._\ntrait ChiselBase extends ScalaModule {\n  def scalaVersion = \"2.13.18\"\n  def chiselVersion = \"7.9.0\"\n  override def mvnDeps = super.mvnDeps() ++ Seq(\n    mvn\"org.chipsalliance::chisel:$chiselVersion\",\n    mvn\"com.lihaoyi::mainargs:0.5.0\"\n  )\n  override def scalacPluginMvnDeps = super.scalacPluginMvnDeps() ++ Seq(\n    mvn\"org.chipsalliance:::chisel-plugin:$chiselVersion\"\n  )\n  override def scalacOptions = super.scalacOptions() ++ Seq(\n    \"-language:reflectiveCalls\",\n    \"-deprecation\",\n    \"-feature\",\n    \"-Xcheckinit\",\n    \"-Ymacro-annotations\"\n  )\n}\nobject dependencies extends ChiselBase {\n  override def sources = Task.Sources { \n    moduleDir / \"src\" \n  }\n}\nobject soc extends SbtModule with ChiselBase {\n  override def moduleDeps = super.moduleDeps ++ Seq(dependencies)\n  object test extends SbtTests with TestModule.ScalaTest {\n    override def mvnDeps = super.mvnDeps() ++ Seq(\n      mvn\"org.scalatest::scalatest:3.2.19\"\n    )\n    def testFramework = \"org.scalatest.tools.Framework\"\n  }\n}"
+            ]
+        ],
+        "errors": [],
+        "buildFile": "build.mill",
+        "headerData": "mill-version: 1.0.4"
+    },
+    "valueHash": -1361936574,
+    "inputsHash": 1810234460
+}

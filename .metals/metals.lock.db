@@ -1,0 +1,6 @@
+#FileLock
+#Thu Dec 10 23:41:14 CST 2026
+hostName=localhost
+id=1a2609da771d3d830cedfffae678b0acfbacda7ffa0
+method=file
+server=localhost\:44777

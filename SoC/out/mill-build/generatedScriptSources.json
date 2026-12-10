@@ -1,0 +1,12 @@
+{
+    "value": {
+        "wrapped": [
+            "ref:v0:6e8a4edf:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/mill-build/generatedScriptSources.dest/wrapped"
+        ],
+        "support": [
+            "ref:v0:171a3749:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/mill-build/generatedScriptSources.dest/support"
+        ]
+    },
+    "valueHash": 1952093352,
+    "inputsHash": 79490888
+}

@@ -1,0 +1,12 @@
+{
+    "value": [
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/compile-resources",
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/resources",
+        "ref:v0:3e5fd60e:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/dependencies/compile.dest/classes",
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources",
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/resources",
+        "ref:v0:36cd5931:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/soc/compile.dest/classes"
+    ],
+    "valueHash": 1216985596,
+    "inputsHash": -988613205
+}

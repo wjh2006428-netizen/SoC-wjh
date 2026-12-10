@@ -1,0 +1,8 @@
+{
+    "value": [
+        "qref:v1:e0e6089a:/home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/mill-libs-javalib-testrunner-entrypoint/1.0.4/mill-libs-javalib-testrunner-entrypoint-1.0.4.jar",
+        "qref:v1:9ca2e086:/home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-sbt/test-interface/1.0/test-interface-1.0.jar"
+    ],
+    "valueHash": 708459489,
+    "inputsHash": 190029602
+}

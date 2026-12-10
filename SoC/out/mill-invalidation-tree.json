@@ -1,0 +1,32 @@
+{
+  "mill.javalib.JvmWorkerModule.internalWorker": {},
+  "soc.sources": {
+    "soc.allSources": {
+      "soc.allSourceFiles": {
+        "soc.compile": {
+          "soc.test.upstreamCompileOutput": {},
+          "soc.localRunClasspath": {
+            "soc.localClasspath": {
+              "soc.test.transitiveLocalClasspath": {
+                "soc.test.runClasspath": {}
+              }
+            }
+          },
+          "soc.test.compileClasspath": {
+            "soc.test.compile": {
+              "soc.test.localRunClasspath": {
+                "soc.test.testClasspath": {
+                  "soc.test.discoveredTestClasses": {
+                    "soc.test.testForkGrouping": {}
+                  },
+                  "soc.test.testForked": {}
+                },
+                "soc.test.localClasspath": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
