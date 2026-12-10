@@ -6,7 +6,7 @@ fconfigure $fh -encoding utf-8 -translation lf
 puts $fh "|$now|$argv|"
 close $fh
 if {[catch {
-    exec bash -c "git add . && git commit -m '$now' && git push"
+    exec bash -c "git add . && git commit -m '$now' && git push" 2>@1
 } err]} {
     set fh [open $path r]
     fconfigure $fh -encoding utf-8
