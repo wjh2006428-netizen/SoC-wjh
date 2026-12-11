@@ -1,0 +1,10 @@
+[
+{"ph":"B","name":"mill mill soc.test","cat":"job","ts":7356,"pid":1,"tid":1},
+{"ph":"C","name":"CPU Count","ts":17271,"pid":1,"args":{"CPUS":24}},
+{"ph":"C","name":"CPU Load 0.0-1.0","ts":17271,"pid":1,"args":{"load":0}},
+{"ph":"B","name":"meta-level 0","cat":"job","ts":110100,"pid":1,"tid":1},
+{"ph":"B","name":"resolve soc.test","cat":"job","ts":339240,"pid":1,"tid":1},
+{"ph":"E","ts":360438,"pid":1,"tid":1},
+{"ph":"E","ts":362537,"pid":1,"tid":1},
+{"ph":"E","ts":379419,"pid":1,"tid":1}
+]

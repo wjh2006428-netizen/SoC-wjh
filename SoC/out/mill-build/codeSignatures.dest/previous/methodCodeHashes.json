@@ -355,7 +355,7 @@
   "build_.package_$dependencies$#skipIdea()boolean": -1421765910,
   "build_.package_$dependencies$#sourceJar()mill.api.Task$Simple": -1020578594,
   "build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef": -1683635695,
-  "build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": 589397196,
+  "build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": 1248211928,
   "build_.package_$dependencies$#sources$$anonfun$1()mill.api.Task$Simple": 1382295078,
   "build_.package_$dependencies$#sources()mill.api.Task$Simple": 677848029,
   "build_.package_$dependencies$#sourcesFolders()scala.collection.immutable.Seq": -1621293387,

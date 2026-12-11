@@ -6,7 +6,7 @@
                     "value": "mill-internal"
                 },
                 "name": {
-                    "value": "dependencies"
+                    "value": "cpu"
                 },
                 "attributes": {}
             },
@@ -372,6 +372,6 @@
             "variantPublications": {}
         }
     ],
-    "valueHash": -1800646355,
-    "inputsHash": 853557592
+    "valueHash": 135795777,
+    "inputsHash": 1322940459
 }

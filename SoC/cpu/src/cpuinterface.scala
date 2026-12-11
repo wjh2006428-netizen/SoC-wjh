@@ -1,0 +1,21 @@
+class read_interface(var data_width: Int, var addr_width: Int) extends Bundle {
+  val data = Flipped(Decoupled(UInt(data_width.W)))
+  val addr = Decoupled(UInt(addr_width.W))
+}
+class write_interface(var data_width: Int, var addr_width: Int) extends Bundle {
+  val data = Decoupled(UInt(data_width.W))
+  val addr = Decoupled(UInt(addr_width.W))
+}
+class IF_interface extends Bundle {
+  val read = new read_interface(32, 32)
+}
+class ID_interface extends Bundle {
+  val read_1 = new read_interface(32, 5)
+  val read_2 = new read_interface(32, 5)
+}
+class MEM_interface extends Bundle {
+  val read_out = new read_interface(32, 32)
+  val read_reg = new read_interface(32, 5)
+  val write_out = new write_interface(32, 32)
+  val write_reg = new write_interface(32, 5)
+}

@@ -39,16 +39,16 @@
         "qref:v1:705fd0fc:/home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/json4s/json4s-ast_2.13/4.1.0/json4s-ast_2.13-4.1.0.jar",
         "qref:v1:cdf6907f:/home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/json4s/json4s-scalap_2.13/4.1.0/json4s-scalap_2.13-4.1.0.jar",
         "qref:v1:9002d91b:/home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/upickle-core_2.13/3.3.1/upickle-core_2.13-3.3.1.jar",
-        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/compile-resources",
-        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/dependencies/resources",
-        "ref:v0:3e5fd60e:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/dependencies/compile.dest/classes",
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/compile-resources",
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/resources",
+        "ref:v0:31252b2e:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/compile.dest/classes",
         "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources",
         "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/resources",
-        "ref:v0:36cd5931:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/soc/compile.dest/classes",
+        "ref:v0:6f280606:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/soc/compile.dest/classes",
         "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources",
         "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/test/resources",
-        "ref:v0:2a27d210:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/soc/test/compile.dest/classes"
+        "ref:v0:2ae2c2cf:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/soc/test/compile.dest/classes"
     ],
-    "valueHash": -1268011357,
-    "inputsHash": -464044501
+    "valueHash": -1048777524,
+    "inputsHash": -626590931
 }

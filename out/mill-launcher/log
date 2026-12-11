@@ -1,0 +1,1126 @@
+2026-12-11T02:40:57Z launchOrConnectToServer: mill.client.lock.Locks@628e7e2f
+2026-12-11T02:40:57Z Acquiring the launcher lock: PidLock{@fc242f5, path='/home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/launcherLock'}
+2026-12-11T02:40:57Z launchOrConnectToServer attempt
+2026-12-11T02:40:57Z Checking if the daemon lock is available: PidLock{@6b5e89d4, path='/home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/daemonLock'}
+2026-12-11T02:40:57Z The daemon lock is available, starting the server.
+2026-12-11T02:40:57Z The server has started: OsProcess(3093)
+2026-12-11T02:40:57Z Waiting for the server to take the daemon lock: PidLock{@6b5e89d4, path='/home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/daemonLock'}
+2026-12-11T02:40:58Z The server OsProcess(3093) has taken the daemon lock: PidLock{@6b5e89d4, path='/home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/daemonLock'}
+2026-12-11T02:40:58Z Reading server port: /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon
+2026-12-11T02:40:58Z launchOrConnectToServer attempt
+2026-12-11T02:40:58Z Checking if the daemon lock is available: PidLock{@6b5e89d4, path='/home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/daemonLock'}
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID exception
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID: 3093
+2026-12-11T02:40:58Z Reading server port: /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon
+2026-12-11T02:40:58Z launchOrConnectToServer attempt
+2026-12-11T02:40:58Z Checking if the daemon lock is available: PidLock{@6b5e89d4, path='/home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/daemonLock'}
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID: 3093
+2026-12-11T02:40:58Z Reading server port: /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon
+2026-12-11T02:40:58Z launchOrConnectToServer attempt
+2026-12-11T02:40:58Z Checking if the daemon lock is available: PidLock{@6b5e89d4, path='/home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/daemonLock'}
+2026-12-11T02:40:58Z The daemon lock is not available, there is already a server running.
+2026-12-11T02:40:58Z Trying to read the process ID of a running daemon from /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/processId
+2026-12-11T02:40:58Z Read PID: 3093
+2026-12-11T02:40:58Z Reading server port: /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon
+2026-12-11T02:40:58Z Read server port
+2026-12-11T02:40:58Z Connecting: 45391
+2026-12-11T02:40:58Z runWithConnection (RPC): Launched(45391,Some(Socket[addr=localhost/127.0.0.1,port=45391,localport=38924]),OsProcess(3093))
+2026-12-11T02:40:59Z runWithConnection exit code: 1

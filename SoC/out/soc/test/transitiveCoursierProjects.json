@@ -25,7 +25,7 @@
                                 "value": "mill-internal"
                             },
                             "name": {
-                                "value": "dependencies"
+                                "value": "cpu"
                             },
                             "attributes": {}
                         },
@@ -73,7 +73,7 @@
                                 "value": "mill-internal"
                             },
                             "name": {
-                                "value": "dependencies"
+                                "value": "cpu"
                             },
                             "attributes": {}
                         },
@@ -473,7 +473,7 @@
                     "value": "mill-internal"
                 },
                 "name": {
-                    "value": "dependencies"
+                    "value": "cpu"
                 },
                 "attributes": {}
             },
@@ -839,6 +839,6 @@
             "variantPublications": {}
         }
     ],
-    "valueHash": -1864590453,
-    "inputsHash": 299648424
+    "valueHash": -2011557725,
+    "inputsHash": -685583756
 }

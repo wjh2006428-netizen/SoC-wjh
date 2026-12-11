@@ -47,14 +47,14 @@
   "call build_.package_!<init>()void": [
     "def build_.package_#<init>()void"
   ],
-  "call build_.package_!dependencies$lzyINIT1()java.lang.Object": [
-    "def build_.package_#dependencies$lzyINIT1()java.lang.Object"
+  "call build_.package_!cpu$lzyINIT1()java.lang.Object": [
+    "def build_.package_#cpu$lzyINIT1()java.lang.Object"
   ],
   "call build_.package_!soc$lzyINIT1()java.lang.Object": [
     "def build_.package_#soc$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_#dependencies()build_.package_$dependencies$": [
-    "def build_.package_#dependencies()build_.package_$dependencies$"
+  "call build_.package_#cpu()build_.package_$cpu$": [
+    "def build_.package_#cpu()build_.package_$cpu$"
   ],
   "call build_.package_#moduleNestedCtx()mill.api.ModuleCtx$Nested": [
     "external mill.api.internal.RootModule0"
@@ -313,26 +313,26 @@
   ],
   "call build_.package_$ChiselBase#build_$package_$ChiselBase$$super$mvnDeps()mill.api.Task$Simple": [
     "def build_.package_$soc$#build_$package_$ChiselBase$$super$mvnDeps()mill.api.Task$Simple",
-    "def build_.package_$dependencies$#build_$package_$ChiselBase$$super$mvnDeps()mill.api.Task$Simple",
+    "def build_.package_$cpu$#build_$package_$ChiselBase$$super$mvnDeps()mill.api.Task$Simple",
     "def build_.package_$ChiselBase#build_$package_$ChiselBase$$super$mvnDeps()mill.api.Task$Simple"
   ],
   "call build_.package_$ChiselBase#build_$package_$ChiselBase$$super$scalacOptions()mill.api.Task$Simple": [
+    "def build_.package_$cpu$#build_$package_$ChiselBase$$super$scalacOptions()mill.api.Task$Simple",
     "def build_.package_$soc$#build_$package_$ChiselBase$$super$scalacOptions()mill.api.Task$Simple",
-    "def build_.package_$dependencies$#build_$package_$ChiselBase$$super$scalacOptions()mill.api.Task$Simple",
     "def build_.package_$ChiselBase#build_$package_$ChiselBase$$super$scalacOptions()mill.api.Task$Simple"
   ],
   "call build_.package_$ChiselBase#build_$package_$ChiselBase$$super$scalacPluginMvnDeps()mill.api.Task$Simple": [
     "def build_.package_$ChiselBase#build_$package_$ChiselBase$$super$scalacPluginMvnDeps()mill.api.Task$Simple",
-    "def build_.package_$dependencies$#build_$package_$ChiselBase$$super$scalacPluginMvnDeps()mill.api.Task$Simple",
+    "def build_.package_$cpu$#build_$package_$ChiselBase$$super$scalacPluginMvnDeps()mill.api.Task$Simple",
     "def build_.package_$soc$#build_$package_$ChiselBase$$super$scalacPluginMvnDeps()mill.api.Task$Simple"
   ],
   "call build_.package_$ChiselBase#chiselVersion()java.lang.String": [
     "def build_.package_$soc$#chiselVersion()java.lang.String",
-    "def build_.package_$dependencies$#chiselVersion()java.lang.String",
+    "def build_.package_$cpu$#chiselVersion()java.lang.String",
     "def build_.package_$ChiselBase#chiselVersion()java.lang.String"
   ],
   "call build_.package_$ChiselBase#moduleNestedCtx()mill.api.ModuleCtx$Nested": [
-    "def build_.package_$dependencies$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
+    "def build_.package_$cpu$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
     "def build_.package_$soc$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
     "external mill.api.Module"
   ],
@@ -352,80 +352,80 @@
   "call build_.package_$ChiselBase.scalacPluginMvnDeps$(build_.package_$ChiselBase)mill.api.Task$Simple": [
     "def build_.package_$ChiselBase.scalacPluginMvnDeps$(build_.package_$ChiselBase)mill.api.Task$Simple"
   ],
-  "call build_.package_$dependencies$!<init>(build_.package_)void": [
-    "def build_.package_$dependencies$#<init>(build_.package_)void"
+  "call build_.package_$cpu$!<init>(build_.package_)void": [
+    "def build_.package_$cpu$#<init>(build_.package_)void"
   ],
-  "call build_.package_$dependencies$!bspExt$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#bspExt$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!bspExt$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#bspExt$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!genEclipseInternalExt$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#genEclipseInternalExt$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!genEclipseInternalExt$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#genEclipseInternalExt$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!genIdeaInternalExt$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#genIdeaInternalExt$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!genIdeaInternalExt$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#genIdeaInternalExt$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!mill$api$Module$$millModuleDirectChildrenImpl$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#mill$api$Module$$millModuleDirectChildrenImpl$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!mill$api$Module$$millModuleDirectChildrenImpl$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#mill$api$Module$$millModuleDirectChildrenImpl$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!mill$javalib$JavaModule$$recBomModuleDeps$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$recBomModuleDeps$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!mill$javalib$JavaModule$$recBomModuleDeps$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$recBomModuleDeps$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!mill$javalib$JavaModule$$recCompileModuleDeps$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$recCompileModuleDeps$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!mill$javalib$JavaModule$$recCompileModuleDeps$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$recCompileModuleDeps$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!mill$javalib$JavaModule$$recModuleDeps$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$recModuleDeps$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!mill$javalib$JavaModule$$recModuleDeps$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$recModuleDeps$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!mill$javalib$JavaModule$$recRunModuleDeps$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$recRunModuleDeps$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!mill$javalib$JavaModule$$recRunModuleDeps$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$recRunModuleDeps$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!mill$javalib$JavaModule$$repositoriesTaskStable$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$repositoriesTaskStable$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!mill$javalib$JavaModule$$repositoriesTaskStable$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$repositoriesTaskStable$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!mill$javalib$RunModule$$bspExt$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#mill$javalib$RunModule$$bspExt$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!mill$javalib$RunModule$$bspExt$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#mill$javalib$RunModule$$bspExt$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!moduleInternal$lzyINIT1()java.lang.Object": [
-    "def build_.package_$dependencies$#moduleInternal$lzyINIT1()java.lang.Object"
+  "call build_.package_$cpu$!moduleInternal$lzyINIT1()java.lang.Object": [
+    "def build_.package_$cpu$#moduleInternal$lzyINIT1()java.lang.Object"
   ],
-  "call build_.package_$dependencies$!sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef": [
-    "def build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef"
+  "call build_.package_$cpu$!sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef": [
+    "def build_.package_$cpu$#sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef"
   ],
-  "call build_.package_$dependencies$!sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": [
-    "def build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result"
+  "call build_.package_$cpu$!sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": [
+    "def build_.package_$cpu$#sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result"
   ],
-  "call build_.package_$dependencies$!sources$$anonfun$1()mill.api.Task$Simple": [
-    "def build_.package_$dependencies$#sources$$anonfun$1()mill.api.Task$Simple"
+  "call build_.package_$cpu$!sources$$anonfun$1()mill.api.Task$Simple": [
+    "def build_.package_$cpu$#sources$$anonfun$1()mill.api.Task$Simple"
   ],
-  "call build_.package_$dependencies$#bspBuildTargetCompile(boolean)mill.api.Task": [
-    "def build_.package_$dependencies$#bspBuildTargetCompile(boolean)mill.api.Task"
+  "call build_.package_$cpu$#bspBuildTargetCompile(boolean)mill.api.Task": [
+    "def build_.package_$cpu$#bspBuildTargetCompile(boolean)mill.api.Task"
   ],
-  "call build_.package_$dependencies$#bspBuildTargetData()mill.api.Task": [
-    "def build_.package_$dependencies$#bspBuildTargetData()mill.api.Task"
+  "call build_.package_$cpu$#bspBuildTargetData()mill.api.Task": [
+    "def build_.package_$cpu$#bspBuildTargetData()mill.api.Task"
   ],
-  "call build_.package_$dependencies$#bspCompileClassesPath(boolean)mill.api.Task": [
-    "def build_.package_$dependencies$#bspCompileClassesPath(boolean)mill.api.Task"
+  "call build_.package_$cpu$#bspCompileClassesPath(boolean)mill.api.Task": [
+    "def build_.package_$cpu$#bspCompileClassesPath(boolean)mill.api.Task"
   ],
-  "call build_.package_$dependencies$#bspCompileClasspath(boolean)mill.api.Task": [
-    "def build_.package_$dependencies$#bspCompileClasspath(boolean)mill.api.Task"
+  "call build_.package_$cpu$#bspCompileClasspath(boolean)mill.api.Task": [
+    "def build_.package_$cpu$#bspCompileClasspath(boolean)mill.api.Task"
   ],
-  "call build_.package_$dependencies$#bspCompiledClassesAndSemanticDbFiles()mill.api.Task$Simple": [
-    "def build_.package_$dependencies$#bspCompiledClassesAndSemanticDbFiles()mill.api.Task$Simple"
+  "call build_.package_$cpu$#bspCompiledClassesAndSemanticDbFiles()mill.api.Task$Simple": [
+    "def build_.package_$cpu$#bspCompiledClassesAndSemanticDbFiles()mill.api.Task$Simple"
   ],
-  "call build_.package_$dependencies$#javacOptions()mill.api.Task$Simple": [
-    "def build_.package_$dependencies$#javacOptions()mill.api.Task$Simple"
+  "call build_.package_$cpu$#javacOptions()mill.api.Task$Simple": [
+    "def build_.package_$cpu$#javacOptions()mill.api.Task$Simple"
   ],
-  "call build_.package_$dependencies$#mandatoryJavacOptions()mill.api.Task$Simple": [
-    "def build_.package_$dependencies$#mandatoryJavacOptions()mill.api.Task$Simple"
+  "call build_.package_$cpu$#mandatoryJavacOptions()mill.api.Task$Simple": [
+    "def build_.package_$cpu$#mandatoryJavacOptions()mill.api.Task$Simple"
   ],
-  "call build_.package_$dependencies$#moduleDir()os.Path": [
-    "def build_.package_$dependencies$#moduleDir()os.Path"
+  "call build_.package_$cpu$#moduleDir()os.Path": [
+    "def build_.package_$cpu$#moduleDir()os.Path"
   ],
-  "call build_.package_$dependencies$#moduleNestedCtx()mill.api.ModuleCtx$Nested": [
-    "def build_.package_$dependencies$#moduleNestedCtx()mill.api.ModuleCtx$Nested"
+  "call build_.package_$cpu$#moduleNestedCtx()mill.api.ModuleCtx$Nested": [
+    "def build_.package_$cpu$#moduleNestedCtx()mill.api.ModuleCtx$Nested"
   ],
-  "call build_.package_$dependencies$.<clinit>()void": [
-    "def build_.package_$dependencies$.<clinit>()void"
+  "call build_.package_$cpu$.<clinit>()void": [
+    "def build_.package_$cpu$.<clinit>()void"
   ],
   "call build_.package_$soc$!<init>(build_.package_)void": [
     "def build_.package_$soc$#<init>(build_.package_)void"
@@ -892,7 +892,7 @@
     "external java.lang.String"
   ],
   "call mill.javalib.JavaModule#prepareOffline(mainargs.Flag)mill.api.Task$Command": [
-    "def build_.package_$dependencies$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
+    "def build_.package_$cpu$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "def build_.package_$soc$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "def build_.package_$soc$test$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "external mill.javalib.JavaModule",
@@ -901,24 +901,24 @@
   ],
   "call mill.javalib.JavaModule#showModuleDeps$default$1()boolean": [
     "def build_.package_$soc$#showModuleDeps$default$1()boolean",
-    "def build_.package_$dependencies$#showModuleDeps$default$1()boolean",
     "def build_.package_$soc$test$#showModuleDeps$default$1()boolean",
+    "def build_.package_$cpu$#showModuleDeps$default$1()boolean",
     "external mill.javalib.JavaModule"
   ],
   "call mill.javalib.JavaModule#showModuleDeps(boolean)mill.api.Task$Command": [
     "def build_.package_$soc$#showModuleDeps(boolean)mill.api.Task$Command",
-    "def build_.package_$dependencies$#showModuleDeps(boolean)mill.api.Task$Command",
+    "def build_.package_$cpu$#showModuleDeps(boolean)mill.api.Task$Command",
     "def build_.package_$soc$test$#showModuleDeps(boolean)mill.api.Task$Command",
     "external mill.javalib.JavaModule"
   ],
   "call mill.javalib.JavaModule#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs": [
-    "def build_.package_$dependencies$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
+    "def build_.package_$cpu$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
     "def build_.package_$soc$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
     "def build_.package_$soc$test$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
     "external mill.javalib.JavaModule"
   ],
   "call mill.javalib.JavaModule#showMvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task$Command": [
-    "def build_.package_$dependencies$#showMvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task$Command",
+    "def build_.package_$cpu$#showMvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task$Command",
     "def build_.package_$soc$#showMvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task$Command",
     "def build_.package_$soc$test$#showMvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task$Command",
     "external mill.javalib.JavaModule",
@@ -1311,7 +1311,7 @@
   "call mill.javalib.MvnDepsTreeArgs$.<clinit>()void": [],
   "call mill.javalib.MvnDepsTreeArgs.<clinit>()void": [],
   "call mill.javalib.OfflineSupportModule#prepareOffline(mainargs.Flag)mill.api.Task$Command": [
-    "def build_.package_$dependencies$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
+    "def build_.package_$cpu$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "def build_.package_$soc$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "def build_.package_$soc$test$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "external mill.javalib.JavaModule",
@@ -1327,40 +1327,40 @@
   "call mill.javalib.RunModule#run$default$1()mill.api.Task": [
     "def build_.package_$soc$#run$default$1()mill.api.Task",
     "def build_.package_$soc$test$#run$default$1()mill.api.Task",
-    "def build_.package_$dependencies$#run$default$1()mill.api.Task",
+    "def build_.package_$cpu$#run$default$1()mill.api.Task",
     "external mill.javalib.RunModule"
   ],
   "call mill.javalib.RunModule#run(mill.api.Task)mill.api.Task$Command": [
     "def build_.package_$soc$#run(mill.api.Task)mill.api.Task$Command",
-    "def build_.package_$dependencies$#run(mill.api.Task)mill.api.Task$Command",
+    "def build_.package_$cpu$#run(mill.api.Task)mill.api.Task$Command",
     "def build_.package_$soc$test$#run(mill.api.Task)mill.api.Task$Command",
     "external mill.api.Task",
     "external mill.javalib.RunModule"
   ],
   "call mill.javalib.RunModule#runBackground(mill.api.Task)mill.api.Task$Command": [
     "def build_.package_$soc$test$#runBackground(mill.api.Task)mill.api.Task$Command",
+    "def build_.package_$cpu$#runBackground(mill.api.Task)mill.api.Task$Command",
     "def build_.package_$soc$#runBackground(mill.api.Task)mill.api.Task$Command",
-    "def build_.package_$dependencies$#runBackground(mill.api.Task)mill.api.Task$Command",
     "external mill.api.Task",
     "external mill.javalib.RunModule"
   ],
   "call mill.javalib.RunModule#runLocal$default$1()mill.api.Task": [
-    "def build_.package_$dependencies$#runLocal$default$1()mill.api.Task",
     "def build_.package_$soc$#runLocal$default$1()mill.api.Task",
     "def build_.package_$soc$test$#runLocal$default$1()mill.api.Task",
+    "def build_.package_$cpu$#runLocal$default$1()mill.api.Task",
     "external mill.javalib.RunModule"
   ],
   "call mill.javalib.RunModule#runLocal(mill.api.Task)mill.api.Task$Command": [
-    "def build_.package_$dependencies$#runLocal(mill.api.Task)mill.api.Task$Command",
+    "def build_.package_$cpu$#runLocal(mill.api.Task)mill.api.Task$Command",
     "def build_.package_$soc$test$#runLocal(mill.api.Task)mill.api.Task$Command",
     "def build_.package_$soc$#runLocal(mill.api.Task)mill.api.Task$Command",
     "external mill.api.Task",
     "external mill.javalib.RunModule"
   ],
   "call mill.javalib.RunModule#runMain(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
+    "def build_.package_$cpu$#runMain(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
     "def build_.package_$soc$#runMain(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
     "def build_.package_$soc$test$#runMain(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
-    "def build_.package_$dependencies$#runMain(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
     "external scala.collection.immutable.Seq",
     "external java.lang.String",
     "external mill.javalib.RunModule"
@@ -1368,14 +1368,14 @@
   "call mill.javalib.RunModule#runMainBackground(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
     "def build_.package_$soc$#runMainBackground(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
     "def build_.package_$soc$test$#runMainBackground(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
-    "def build_.package_$dependencies$#runMainBackground(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
+    "def build_.package_$cpu$#runMainBackground(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
     "external scala.collection.immutable.Seq",
     "external java.lang.String",
     "external mill.javalib.RunModule"
   ],
   "call mill.javalib.RunModule#runMainLocal(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
     "def build_.package_$soc$test$#runMainLocal(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
-    "def build_.package_$dependencies$#runMainLocal(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
+    "def build_.package_$cpu$#runMainLocal(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
     "def build_.package_$soc$#runMainLocal(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command",
     "external scala.collection.immutable.Seq",
     "external java.lang.String",
@@ -1645,12 +1645,12 @@
   ],
   "call mill.scalalib.ScalaModule#console()mill.api.Task$Command": [
     "def build_.package_$soc$test$#console()mill.api.Task$Command",
-    "def build_.package_$dependencies$#console()mill.api.Task$Command",
+    "def build_.package_$cpu$#console()mill.api.Task$Command",
     "def build_.package_$soc$#console()mill.api.Task$Command",
     "external mill.scalalib.ScalaModule"
   ],
   "call mill.scalalib.ScalaModule#prepareOffline(mainargs.Flag)mill.api.Task$Command": [
-    "def build_.package_$dependencies$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
+    "def build_.package_$cpu$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "def build_.package_$soc$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "def build_.package_$soc$test$#prepareOffline(mainargs.Flag)mill.api.Task$Command",
     "external mill.javalib.JavaModule",
@@ -1660,13 +1660,13 @@
   "call mill.scalalib.ScalaModule#repl(scala.collection.immutable.Seq)mill.api.Task$Command": [
     "def build_.package_$soc$test$#repl(scala.collection.immutable.Seq)mill.api.Task$Command",
     "def build_.package_$soc$#repl(scala.collection.immutable.Seq)mill.api.Task$Command",
-    "def build_.package_$dependencies$#repl(scala.collection.immutable.Seq)mill.api.Task$Command",
+    "def build_.package_$cpu$#repl(scala.collection.immutable.Seq)mill.api.Task$Command",
     "external mill.scalalib.ScalaModule",
     "external scala.collection.immutable.Seq"
   ],
   "call mill.scalalib.ScalaModule#scalacHelp(scala.collection.immutable.Seq)mill.api.Task$Command": [
     "def build_.package_$soc$#scalacHelp(scala.collection.immutable.Seq)mill.api.Task$Command",
-    "def build_.package_$dependencies$#scalacHelp(scala.collection.immutable.Seq)mill.api.Task$Command",
+    "def build_.package_$cpu$#scalacHelp(scala.collection.immutable.Seq)mill.api.Task$Command",
     "def build_.package_$soc$test$#scalacHelp(scala.collection.immutable.Seq)mill.api.Task$Command",
     "external mill.scalalib.ScalaModule",
     "external scala.collection.immutable.Seq"
@@ -2203,15 +2203,15 @@
     "call sourcecode.Line!<init>(int)void",
     "call sourcecode.File.<clinit>()void",
     "call sourcecode.Line.<clinit>()void",
-    "call mill.util.MainRootModule.<clinit>()void",
     "call sourcecode.Enclosing.<clinit>()void",
+    "call mill.util.MainRootModule.<clinit>()void",
     "call sourcecode.Enclosing!<init>(java.lang.String)void",
     "call build_.MillMiscInfo$#millMiscInfo()mill.api.internal.RootModule$Info",
     "call mill.util.MainRootModule!<init>(mill.api.internal.RootModule$Info,sourcecode.Enclosing,sourcecode.Line,sourcecode.File)void"
   ],
-  "def build_.package_#dependencies$lzyINIT1()java.lang.Object": [
+  "def build_.package_#cpu$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
-    "call build_.package_$dependencies$!<init>(build_.package_)void",
+    "call build_.package_$cpu$!<init>(build_.package_)void",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
     "call scala.runtime.LazyVals$Waiting#await()void",
@@ -2220,12 +2220,12 @@
     "call scala.runtime.LazyVals$LazyValControlState.<clinit>()void",
     "call scala.runtime.LazyVals$Waiting#countDown()void",
     "call scala.runtime.LazyVals$.<clinit>()void",
-    "call build_.package_$dependencies$.<clinit>()void"
+    "call build_.package_$cpu$.<clinit>()void"
   ],
-  "def build_.package_#dependencies()build_.package_$dependencies$": [
+  "def build_.package_#cpu()build_.package_$cpu$": [
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
-    "call build_.package_!dependencies$lzyINIT1()java.lang.Object",
-    "call build_.package_$dependencies$.<clinit>()void"
+    "call build_.package_$cpu$.<clinit>()void",
+    "call build_.package_!cpu$lzyINIT1()java.lang.Object"
   ],
   "def build_.package_#soc$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
@@ -2678,8 +2678,8 @@
     "call mill.api.Discover$ClassInfo!<init>(scala.collection.immutable.Seq,scala.collection.immutable.Seq)void",
     "call mainargs.arg$#$lessinit$greater$default$6()boolean",
     "call mainargs.arg.<clinit>()void",
-    "call mainargs.main$.<clinit>()void",
     "call build_.package_$.func$26$$anonfun$5(mill.util.SelectiveExecutionModule,scala.collection.immutable.Seq)java.lang.Object",
+    "call mainargs.main$.<clinit>()void",
     "call mainargs.ArgSig$.<clinit>()void",
     "call scala.collection.immutable.$colon$colon.<clinit>()void",
     "call mainargs.arg!<init>(java.lang.String,char,java.lang.String,boolean,boolean,boolean)void",
@@ -2858,9 +2858,9 @@
     "call scala.Tuple2$.<clinit>()void",
     "call build_.package_$!func$7()mill.api.Discover$ClassInfo",
     "call build_.package_$!func$8()mill.api.Discover$ClassInfo",
+    "call scala.runtime.LazyVals$Waiting.<clinit>()void",
     "call scala.Tuple2.<clinit>()void",
     "call build_.package_$!func$25()mill.api.Discover$ClassInfo",
-    "call scala.runtime.LazyVals$Waiting.<clinit>()void",
     "call scala.collection.immutable.Map.<clinit>()void",
     "call scala.runtime.ScalaRunTime$.<clinit>()void",
     "call scala.runtime.LazyVals$LazyValControlState.<clinit>()void",
@@ -3329,8 +3329,8 @@
     "call sourcecode.Line!<init>(int)void",
     "call sourcecode.File.<clinit>()void",
     "call scala.package$#Nil()scala.collection.immutable.Nil$",
-    "call sourcecode.Line.<clinit>()void",
     "call upickle.default$#StringWriter()upickle.core.Types$Writer",
+    "call sourcecode.Line.<clinit>()void",
     "call sourcecode.Enclosing.<clinit>()void",
     "call build_.package_$ChiselBase#moduleNestedCtx()mill.api.ModuleCtx$Nested",
     "call mill.api.ModuleCtx$.<clinit>()void",
@@ -3371,8 +3371,8 @@
     "call sourcecode.Line!<init>(int)void",
     "call scala.collection.immutable.Seq.<clinit>()void",
     "call sourcecode.File.<clinit>()void",
-    "call sourcecode.Line.<clinit>()void",
     "call upickle.default$#StringWriter()upickle.core.Types$Writer",
+    "call sourcecode.Line.<clinit>()void",
     "call sourcecode.Enclosing.<clinit>()void",
     "call scala.collection.immutable.$colon$colon!<init>(java.lang.Object,scala.collection.immutable.List)void",
     "call scala.collection.immutable.Nil$.<clinit>()void",
@@ -3395,8 +3395,8 @@
     "call mill.api.internal.Cacher$#inline$cachedTask$i1(mill.api.internal.Cacher,scala.Function0,sourcecode.Enclosing)java.lang.Object",
     "call sourcecode.Enclosing!<init>(java.lang.String)void",
     "call mill.api.internal.Cacher.<clinit>()void",
-    "call mill.api.Task$Simple.<clinit>()void",
-    "call build_.package_$ChiselBase!scalacOptions$$anonfun$1()mill.api.Task$Simple"
+    "call build_.package_$ChiselBase!scalacOptions$$anonfun$1()mill.api.Task$Simple",
+    "call mill.api.Task$Simple.<clinit>()void"
   ],
   "def build_.package_$ChiselBase#scalacPluginMvnDeps$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": [
     "call scala.runtime.ScalaRunTime$#wrapRefArray(java.lang.Object[])scala.collection.immutable.ArraySeq",
@@ -3489,9 +3489,9 @@
   "def build_.package_$ChiselBase.scalacPluginMvnDeps$(build_.package_$ChiselBase)mill.api.Task$Simple": [
     "call build_.package_$ChiselBase!scalacPluginMvnDeps()mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#<init>(build_.package_)void": [
-    "def build_.package_$dependencies$#defaultTask()java.lang.String",
-    "def build_.package_$dependencies$#bspRunModule()scala.Function0",
+  "def build_.package_$cpu$#<init>(build_.package_)void": [
+    "def build_.package_$cpu$#defaultTask()java.lang.String",
+    "def build_.package_$cpu$#bspRunModule()scala.Function0",
     "call java.lang.NullPointerException!<init>()void",
     "call build_.package_#moduleNestedCtx()mill.api.ModuleCtx$Nested",
     "call sourcecode.File!<init>(java.lang.String)void",
@@ -3513,156 +3513,156 @@
     "call mill.api.EnclosingClass!<init>(java.lang.Class)void",
     "call build_.package_.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#allBomDeps()mill.api.Task": [
+  "def build_.package_$cpu$#allBomDeps()mill.api.Task": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.allBomDeps$(mill.javalib.JavaModule)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#allForkEnv()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#allForkEnv()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.allForkEnv$(mill.javalib.RunModule)mill.api.Task$Simple",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#allLocalMainClasses()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#allLocalMainClasses()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.allLocalMainClasses$(mill.javalib.RunModule)mill.api.Task$Simple",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#allMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#allMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.allMvnDeps$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#allRepositories()mill.api.Task": [
+  "def build_.package_$cpu$#allRepositories()mill.api.Task": [
     "call mill.javalib.CoursierModule.allRepositories$(mill.javalib.CoursierModule)mill.api.Task",
     "call mill.javalib.CoursierModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#allScalacOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#allScalacOptions()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.allScalacOptions$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#allSourceFiles()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#allSourceFiles()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.allSourceFiles$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#allSources()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#allSources()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.allSources$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#ammoniteMainClass()mill.api.Task": [
+  "def build_.package_$cpu$#ammoniteMainClass()mill.api.Task": [
     "call mill.scalalib.ScalaModule.ammoniteMainClass$(mill.scalalib.ScalaModule)mill.api.Task",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#ammoniteReplClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#ammoniteReplClasspath()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.ammoniteReplClasspath$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#ammoniteVersion()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#ammoniteVersion()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.ammoniteVersion$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#artifactId()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#artifactId()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.artifactId$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#artifactName()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#artifactName()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.artifactName$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#artifactNameParts()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#artifactNameParts()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.artifactNameParts$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#artifactScalaVersion()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#artifactScalaVersion()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.artifactScalaVersion$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#artifactSuffix()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#artifactSuffix()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.artifactSuffix$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#artifactTypes()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#artifactTypes()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.artifactTypes$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#assembly()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#assembly()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.assembly$(mill.javalib.AssemblyModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#assemblyRules()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#assemblyRules()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.assemblyRules$(mill.javalib.JavaModule)scala.collection.immutable.Seq",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#assemblyRules0()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#assemblyRules0()scala.collection.immutable.Seq": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.assemblyRules0$(mill.javalib.AssemblyModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#bindDependency()mill.api.Task": [
+  "def build_.package_$cpu$#bindDependency()mill.api.Task": [
     "call mill.scalalib.ScalaModule.bindDependency$(mill.scalalib.ScalaModule)mill.api.Task",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bomModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#bomModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.bomModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#bomModuleDepsChecked()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#bomModuleDepsChecked()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.bomModuleDepsChecked$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#bomMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#bomMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.bomMvnDeps$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget": [
+  "def build_.package_$cpu$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget": [
     "call mill.scalalib.ScalaModule.bspBuildTarget$(mill.scalalib.ScalaModule)mill.api.daemon.internal.bsp.BspBuildTarget",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspBuildTargetCompile(boolean)mill.api.Task": [
+  "def build_.package_$cpu$#bspBuildTargetCompile(boolean)mill.api.Task": [
     "call mill.javalib.JavaModule.bspBuildTargetCompile$(mill.javalib.JavaModule,boolean)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspBuildTargetCompile(boolean)mill.api.daemon.internal.TaskApi": [
-    "call build_.package_$dependencies$#bspBuildTargetCompile(boolean)mill.api.Task"
+  "def build_.package_$cpu$#bspBuildTargetCompile(boolean)mill.api.daemon.internal.TaskApi": [
+    "call build_.package_$cpu$#bspBuildTargetCompile(boolean)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#bspBuildTargetCompileMerged()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#bspBuildTargetCompileMerged()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.bspBuildTargetCompileMerged$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi": [
+  "def build_.package_$cpu$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi": [
     "call mill.javalib.SemanticDbJavaModule.bspBuildTargetCompileSemanticDb$(mill.javalib.SemanticDbJavaModule)mill.api.daemon.internal.TaskApi",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspBuildTargetData()mill.api.Task": [
+  "def build_.package_$cpu$#bspBuildTargetData()mill.api.Task": [
     "call mill.scalalib.ScalaModule.bspBuildTargetData$(mill.scalalib.ScalaModule)mill.api.Task",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspBuildTargetData()mill.api.daemon.internal.TaskApi": [
-    "call build_.package_$dependencies$#bspBuildTargetData()mill.api.Task"
+  "def build_.package_$cpu$#bspBuildTargetData()mill.api.daemon.internal.TaskApi": [
+    "call build_.package_$cpu$#bspBuildTargetData()mill.api.Task"
   ],
-  "def build_.package_$dependencies$#bspCompileClassesPath(boolean)mill.api.Task": [
+  "def build_.package_$cpu$#bspCompileClassesPath(boolean)mill.api.Task": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.bspCompileClassesPath$(mill.javalib.JavaModule,boolean)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#bspCompileClassesPath(boolean)mill.api.daemon.internal.TaskApi": [
-    "call build_.package_$dependencies$#bspCompileClassesPath(boolean)mill.api.Task"
+  "def build_.package_$cpu$#bspCompileClassesPath(boolean)mill.api.daemon.internal.TaskApi": [
+    "call build_.package_$cpu$#bspCompileClassesPath(boolean)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#bspCompileClasspath(boolean)mill.api.Task": [
+  "def build_.package_$cpu$#bspCompileClasspath(boolean)mill.api.Task": [
     "call mill.javalib.JavaModule.bspCompileClasspath$(mill.javalib.JavaModule,boolean)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspCompileClasspath(boolean)mill.api.daemon.internal.TaskApi": [
-    "call build_.package_$dependencies$#bspCompileClasspath(boolean)mill.api.Task"
+  "def build_.package_$cpu$#bspCompileClasspath(boolean)mill.api.daemon.internal.TaskApi": [
+    "call build_.package_$cpu$#bspCompileClasspath(boolean)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#bspCompiledClassesAndSemanticDbFiles()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#bspCompiledClassesAndSemanticDbFiles()mill.api.Task$Simple": [
     "call mill.javalib.SemanticDbJavaModule.bspCompiledClassesAndSemanticDbFiles$(mill.javalib.SemanticDbJavaModule)mill.api.Task$Simple",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspCompiledClassesAndSemanticDbFiles()mill.api.daemon.internal.TaskApi": [],
-  "def build_.package_$dependencies$#bspDisplayName()java.lang.String": [
+  "def build_.package_$cpu$#bspCompiledClassesAndSemanticDbFiles()mill.api.daemon.internal.TaskApi": [],
+  "def build_.package_$cpu$#bspDisplayName()java.lang.String": [
     "call mill.javalib.bsp.BspModule.bspDisplayName$(mill.javalib.bsp.BspModule)java.lang.String",
     "call mill.javalib.bsp.BspModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspDisplayName0()java.lang.String": [
+  "def build_.package_$cpu$#bspDisplayName0()java.lang.String": [
     "call mill.javalib.bsp.BspModule.bspDisplayName0$(mill.javalib.bsp.BspModule)java.lang.String",
     "call mill.javalib.bsp.BspModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspExt$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#bspExt$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
@@ -3675,193 +3675,193 @@
     "call scala.runtime.LazyVals$.<clinit>()void",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspExt()mill.api.ModuleRef": [
+  "def build_.package_$cpu$#bspExt()mill.api.ModuleRef": [
     "call mill.api.ModuleRef.<clinit>()void",
-    "call build_.package_$dependencies$!bspExt$lzyINIT1()java.lang.Object",
-    "call scala.runtime.LazyVals$NullValue$.<clinit>()void"
+    "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
+    "call build_.package_$cpu$!bspExt$lzyINIT1()java.lang.Object"
   ],
-  "def build_.package_$dependencies$#bspJavaModule()scala.Function0": [
+  "def build_.package_$cpu$#bspJavaModule()scala.Function0": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.bspJavaModule$(mill.javalib.JavaModule)scala.Function0"
   ],
-  "def build_.package_$dependencies$#bspJvmBuildTargetTask()mill.api.Task": [
+  "def build_.package_$cpu$#bspJvmBuildTargetTask()mill.api.Task": [
     "call mill.javalib.JavaModule.bspJvmBuildTargetTask$(mill.javalib.JavaModule)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspLocalClasspath(boolean)mill.api.Task": [
+  "def build_.package_$cpu$#bspLocalClasspath(boolean)mill.api.Task": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.bspLocalClasspath$(mill.javalib.JavaModule,boolean)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#bspLocalRunClasspath(boolean)mill.api.Task": [
+  "def build_.package_$cpu$#bspLocalRunClasspath(boolean)mill.api.Task": [
     "call mill.javalib.JavaModule.bspLocalRunClasspath$(mill.javalib.JavaModule,boolean)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#bspRunModule()scala.Function0": [
+  "def build_.package_$cpu$#bspRunModule()scala.Function0": [
     "call mill.javalib.RunModule.<clinit>()void",
     "call mill.javalib.RunModule.bspRunModule$(mill.javalib.RunModule)scala.Function0"
   ],
-  "def build_.package_$dependencies$#bspTransitiveCompileClasspath(boolean)mill.api.Task": [
+  "def build_.package_$cpu$#bspTransitiveCompileClasspath(boolean)mill.api.Task": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.bspTransitiveCompileClasspath$(mill.javalib.JavaModule,boolean)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#build_$package_$ChiselBase$$$outer()build_.package_": [],
-  "def build_.package_$dependencies$#build_$package_$ChiselBase$$super$mvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#build_$package_$ChiselBase$$$outer()build_.package_": [],
+  "def build_.package_$cpu$#build_$package_$ChiselBase$$super$mvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.mvnDeps$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#build_$package_$ChiselBase$$super$scalacOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#build_$package_$ChiselBase$$super$scalacOptions()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalacOptions$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#build_$package_$ChiselBase$$super$scalacPluginMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#build_$package_$ChiselBase$$super$scalacPluginMvnDeps()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalacPluginMvnDeps$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#build_$package_$dependencies$$$$outer()build_.package_": [],
-  "def build_.package_$dependencies$#checkGradleModules()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#build_$package_$cpu$$$$outer()build_.package_": [],
+  "def build_.package_$cpu$#checkGradleModules()mill.api.Task$Simple": [
     "call mill.javalib.CoursierModule.checkGradleModules$(mill.javalib.CoursierModule)mill.api.Task$Simple",
     "call mill.javalib.CoursierModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#chiselVersion()java.lang.String": [
+  "def build_.package_$cpu$#chiselVersion()java.lang.String": [
     "call build_.package_$ChiselBase.chiselVersion$(build_.package_$ChiselBase)java.lang.String",
     "call build_.package_$ChiselBase.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#classgraphWorkerModule()mill.api.ModuleRef": [
+  "def build_.package_$cpu$#classgraphWorkerModule()mill.api.ModuleRef": [
     "call mill.javalib.RunModule.<clinit>()void",
     "call mill.javalib.RunModule.classgraphWorkerModule$(mill.javalib.RunModule)mill.api.ModuleRef"
   ],
-  "def build_.package_$dependencies$#compile()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#compile()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.compile$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#compileClassesPath()mill.javalib.UnresolvedPath$DestPath": [
+  "def build_.package_$cpu$#compileClassesPath()mill.javalib.UnresolvedPath$DestPath": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.compileClassesPath$(mill.javalib.JavaModule)mill.javalib.UnresolvedPath$DestPath"
   ],
-  "def build_.package_$dependencies$#compileClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#compileClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.compileClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task": [
+  "def build_.package_$cpu$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task": [
     "call mill.javalib.JavaModule.compileClasspathTask$(mill.javalib.JavaModule,mill.javalib.CompileFor)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#compileFor(mill.javalib.CompileFor)mill.api.Task": [
+  "def build_.package_$cpu$#compileFor(mill.javalib.CompileFor)mill.api.Task": [
     "call mill.javalib.SemanticDbJavaModule.compileFor$(mill.javalib.SemanticDbJavaModule,mill.javalib.CompileFor)mill.api.Task",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#compileGeneratedSources()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#compileGeneratedSources()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.compileGeneratedSources$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#compileModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#compileModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.compileModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#compileModuleDepsChecked()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#compileModuleDepsChecked()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.compileModuleDepsChecked$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#compileMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#compileMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.compileMvnDeps$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#compileResources()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#compileResources()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.compileResources$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#compiledClassesAndSemanticDbFiles()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#compiledClassesAndSemanticDbFiles()mill.api.Task$Simple": [
     "call mill.javalib.SemanticDbJavaModule.compiledClassesAndSemanticDbFiles$(mill.javalib.SemanticDbJavaModule)mill.api.Task$Simple",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#console()mill.api.Task$Command": [
+  "def build_.package_$cpu$#console()mill.api.Task$Command": [
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#consoleScalacOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#consoleScalacOptions()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.consoleScalacOptions$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#coursierCacheCustomizer()mill.api.Task": [
+  "def build_.package_$cpu$#coursierCacheCustomizer()mill.api.Task": [
     "call mill.javalib.CoursierModule.coursierCacheCustomizer$(mill.javalib.CoursierModule)mill.api.Task",
     "call mill.javalib.CoursierModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#coursierDependency()coursier.core.Dependency": [
+  "def build_.package_$cpu$#coursierDependency()coursier.core.Dependency": [
     "call mill.javalib.JavaModule.coursierDependency$(mill.javalib.JavaModule)coursier.core.Dependency",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#coursierProject()mill.api.Task": [
+  "def build_.package_$cpu$#coursierProject()mill.api.Task": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.coursierProject$(mill.javalib.JavaModule)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#coursierProject0()mill.api.Task": [
+  "def build_.package_$cpu$#coursierProject0()mill.api.Task": [
     "call mill.javalib.JavaModule.coursierProject0$(mill.javalib.JavaModule)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#crossFullScalaVersion()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#crossFullScalaVersion()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.crossFullScalaVersion$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#defaultResolver()mill.api.Task": [
+  "def build_.package_$cpu$#defaultResolver()mill.api.Task": [
     "call mill.javalib.CoursierModule.<clinit>()void",
     "call mill.javalib.CoursierModule.defaultResolver$(mill.javalib.CoursierModule)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#defaultTask()java.lang.String": [
+  "def build_.package_$cpu$#defaultTask()java.lang.String": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.defaultTask$(mill.javalib.JavaModule)java.lang.String"
   ],
-  "def build_.package_$dependencies$#depManagement()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#depManagement()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.depManagement$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#docJar()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#docJar()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.docJar$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#docJarUseArgsFile()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#docJarUseArgsFile()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.docJarUseArgsFile$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#docResources()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#docResources()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.docResources$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#docSources()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#docSources()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.docSources$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#finalMainClass()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#finalMainClass()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.<clinit>()void",
     "call mill.javalib.RunModule.finalMainClass$(mill.javalib.RunModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#finalMainClassOpt()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#finalMainClassOpt()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.finalMainClassOpt$(mill.javalib.RunModule)mill.api.Task$Simple",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#forkArgs()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#forkArgs()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.forkArgs$(mill.javalib.RunModule)mill.api.Task$Simple",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#forkCmdArgs()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#forkCmdArgs()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.forkCmdArgs$(mill.javalib.AssemblyModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#forkEnv()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#forkEnv()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.forkEnv$(mill.javalib.RunModule)mill.api.Task$Simple",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#forkShellArgs()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#forkShellArgs()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.forkShellArgs$(mill.javalib.AssemblyModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#forkWorkingDir()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#forkWorkingDir()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.<clinit>()void",
     "call mill.javalib.RunModule.forkWorkingDir$(mill.javalib.RunModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#genEclipseInternal()scala.Function0": [
+  "def build_.package_$cpu$#genEclipseInternal()scala.Function0": [
     "call mill.javalib.JavaModule.genEclipseInternal$(mill.javalib.JavaModule)scala.Function0",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#genEclipseInternalExt$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#genEclipseInternalExt$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
@@ -3874,16 +3874,16 @@
     "call mill.javalib.JavaModule.<clinit>()void",
     "call scala.runtime.LazyVals$.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#genEclipseInternalExt()mill.api.ModuleRef": [
+  "def build_.package_$cpu$#genEclipseInternalExt()mill.api.ModuleRef": [
     "call mill.api.ModuleRef.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
-    "call build_.package_$dependencies$!genEclipseInternalExt$lzyINIT1()java.lang.Object"
+    "call build_.package_$cpu$!genEclipseInternalExt$lzyINIT1()java.lang.Object"
   ],
-  "def build_.package_$dependencies$#genIdeaInternal()scala.Function0": [
+  "def build_.package_$cpu$#genIdeaInternal()scala.Function0": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.genIdeaInternal$(mill.javalib.JavaModule)scala.Function0"
   ],
-  "def build_.package_$dependencies$#genIdeaInternalExt$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#genIdeaInternalExt$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
@@ -3896,118 +3896,118 @@
     "call mill.scalalib.ScalaModule.genIdeaInternalExt$(mill.scalalib.ScalaModule)mill.api.ModuleRef",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#genIdeaInternalExt()mill.api.ModuleRef": [
+  "def build_.package_$cpu$#genIdeaInternalExt()mill.api.ModuleRef": [
     "call mill.api.ModuleRef.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
-    "call build_.package_$dependencies$!genIdeaInternalExt$lzyINIT1()java.lang.Object"
+    "call build_.package_$cpu$!genIdeaInternalExt$lzyINIT1()java.lang.Object"
   ],
-  "def build_.package_$dependencies$#generatedSources()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#generatedSources()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.generatedSources$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#ideaConfigFiles(int)mill.api.Task": [
+  "def build_.package_$cpu$#ideaConfigFiles(int)mill.api.Task": [
     "call mill.javalib.GenIdeaModule.<clinit>()void",
     "call mill.javalib.GenIdeaModule.ideaConfigFiles$(mill.javalib.GenIdeaModule,int)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#ideaJavaModuleFacets(int)mill.api.Task": [
+  "def build_.package_$cpu$#ideaJavaModuleFacets(int)mill.api.Task": [
     "call mill.javalib.GenIdeaModule.ideaJavaModuleFacets$(mill.javalib.GenIdeaModule,int)mill.api.Task",
     "call mill.javalib.GenIdeaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#intellijModulePathJava()java.nio.file.Path": [
+  "def build_.package_$cpu$#intellijModulePathJava()java.nio.file.Path": [
     "call mill.javalib.GenIdeaModule.intellijModulePathJava$(mill.javalib.GenIdeaModule)java.nio.file.Path",
     "call mill.javalib.GenIdeaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#internalDependenciesRepository()mill.api.Task": [
+  "def build_.package_$cpu$#internalDependenciesRepository()mill.api.Task": [
     "call mill.javalib.JavaModule.internalDependenciesRepository$(mill.javalib.JavaModule)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#internalRepositories()mill.api.Task": [
+  "def build_.package_$cpu$#internalRepositories()mill.api.Task": [
     "call mill.javalib.JavaModule.internalRepositories$(mill.javalib.JavaModule)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#jar()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#jar()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.jar$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#javaHome()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#javaHome()mill.api.Task$Simple": [
     "call mill.javalib.JavaHomeModule.<clinit>()void",
     "call mill.javalib.JavaHomeModule.javaHome$(mill.javalib.JavaHomeModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#javacOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#javacOptions()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.javacOptions$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#javacOptions()mill.api.daemon.internal.TaskApi": [],
-  "def build_.package_$dependencies$#javadocGenerated()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#javacOptions()mill.api.daemon.internal.TaskApi": [],
+  "def build_.package_$cpu$#javadocGenerated()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.javadocGenerated$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#javadocOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#javadocOptions()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.javadocOptions$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#jvmId()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#jvmId()mill.api.Task$Simple": [
     "call mill.javalib.JavaHomeModule.jvmId$(mill.javalib.JavaHomeModule)mill.api.Task$Simple",
     "call mill.javalib.JavaHomeModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#jvmIndexVersion()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#jvmIndexVersion()mill.api.Task$Simple": [
     "call mill.javalib.JavaHomeModule.<clinit>()void",
     "call mill.javalib.JavaHomeModule.jvmIndexVersion$(mill.javalib.JavaHomeModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#jvmWorker()mill.api.ModuleRef": [
+  "def build_.package_$cpu$#jvmWorker()mill.api.ModuleRef": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.jvmWorker$(mill.javalib.JavaModule)mill.api.ModuleRef"
   ],
-  "def build_.package_$dependencies$#launcher()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#launcher()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.launcher$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#launcher0()mill.api.Task": [
+  "def build_.package_$cpu$#launcher0()mill.api.Task": [
     "call mill.javalib.RunModule.launcher0$(mill.javalib.RunModule)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#localClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#localClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.localClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#localCompileClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#localCompileClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.localCompileClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#localRunClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#localRunClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.localRunClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mainClass()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mainClass()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.mainClass$(mill.javalib.RunModule)mill.api.Task$Simple",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mandatoryJavacOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mandatoryJavacOptions()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.mandatoryJavacOptions$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#mandatoryJavacOptions()mill.api.daemon.internal.TaskApi": [],
-  "def build_.package_$dependencies$#mandatoryMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mandatoryJavacOptions()mill.api.daemon.internal.TaskApi": [],
+  "def build_.package_$cpu$#mandatoryMvnDeps()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.mandatoryMvnDeps$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mandatoryScalacOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mandatoryScalacOptions()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.<clinit>()void",
     "call mill.scalalib.ScalaModule.mandatoryScalacOptions$(mill.scalalib.ScalaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#manifest()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#manifest()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.manifest$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#manifest0()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#manifest0()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.manifest0$(mill.javalib.AssemblyModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#mapDependencies()mill.api.Task": [
+  "def build_.package_$cpu$#mapDependencies()mill.api.Task": [
     "call mill.scalalib.ScalaModule.mapDependencies$(mill.scalalib.ScalaModule)mill.api.Task",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$api$Module$$millModuleDirectChildrenImpl$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#mill$api$Module$$millModuleDirectChildrenImpl$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call mill.api.Module.<clinit>()void",
@@ -4020,13 +4020,13 @@
     "call scala.runtime.LazyVals$Waiting#countDown()void",
     "call scala.runtime.LazyVals$.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$api$Module$$millModuleDirectChildrenImpl()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#mill$api$Module$$millModuleDirectChildrenImpl()scala.collection.immutable.Seq": [
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
-    "call scala.collection.immutable.Seq.<clinit>()void",
-    "call build_.package_$dependencies$!mill$api$Module$$millModuleDirectChildrenImpl$lzyINIT1()java.lang.Object"
+    "call build_.package_$cpu$!mill$api$Module$$millModuleDirectChildrenImpl$lzyINIT1()java.lang.Object",
+    "call scala.collection.immutable.Seq.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$api$Module$_setter_$moduleLinearized_$eq(scala.collection.immutable.Seq)void": [],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$recBomModuleDeps$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#mill$api$Module$_setter_$moduleLinearized_$eq(scala.collection.immutable.Seq)void": [],
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$recBomModuleDeps$lzyINIT1()java.lang.Object": [
     "call mill.javalib.JavaModule.mill$javalib$JavaModule$$recBomModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq",
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
@@ -4039,12 +4039,12 @@
     "call mill.javalib.JavaModule.<clinit>()void",
     "call scala.runtime.LazyVals$.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$recBomModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$recBomModuleDeps()scala.collection.immutable.Seq": [
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
     "call scala.collection.immutable.Seq.<clinit>()void",
-    "call build_.package_$dependencies$!mill$javalib$JavaModule$$recBomModuleDeps$lzyINIT1()java.lang.Object"
+    "call build_.package_$cpu$!mill$javalib$JavaModule$$recBomModuleDeps$lzyINIT1()java.lang.Object"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$recCompileModuleDeps$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$recCompileModuleDeps$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
@@ -4057,12 +4057,12 @@
     "call scala.runtime.LazyVals$.<clinit>()void",
     "call mill.javalib.JavaModule.mill$javalib$JavaModule$$recCompileModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$recCompileModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$recCompileModuleDeps()scala.collection.immutable.Seq": [
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
     "call scala.collection.immutable.Seq.<clinit>()void",
-    "call build_.package_$dependencies$!mill$javalib$JavaModule$$recCompileModuleDeps$lzyINIT1()java.lang.Object"
+    "call build_.package_$cpu$!mill$javalib$JavaModule$$recCompileModuleDeps$lzyINIT1()java.lang.Object"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$recModuleDeps$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$recModuleDeps$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
@@ -4075,12 +4075,12 @@
     "call scala.runtime.LazyVals$.<clinit>()void",
     "call mill.javalib.JavaModule.mill$javalib$JavaModule$$recModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$recModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$recModuleDeps()scala.collection.immutable.Seq": [
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
     "call scala.collection.immutable.Seq.<clinit>()void",
-    "call build_.package_$dependencies$!mill$javalib$JavaModule$$recModuleDeps$lzyINIT1()java.lang.Object"
+    "call build_.package_$cpu$!mill$javalib$JavaModule$$recModuleDeps$lzyINIT1()java.lang.Object"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$recRunModuleDeps$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$recRunModuleDeps$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
@@ -4093,12 +4093,12 @@
     "call scala.runtime.LazyVals$.<clinit>()void",
     "call mill.javalib.JavaModule.mill$javalib$JavaModule$$recRunModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$recRunModuleDeps()scala.collection.immutable.Seq": [
-    "call build_.package_$dependencies$!mill$javalib$JavaModule$$recRunModuleDeps$lzyINIT1()java.lang.Object",
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$recRunModuleDeps()scala.collection.immutable.Seq": [
+    "call build_.package_$cpu$!mill$javalib$JavaModule$$recRunModuleDeps$lzyINIT1()java.lang.Object",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
     "call scala.collection.immutable.Seq.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$repositoriesTaskStable$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$repositoriesTaskStable$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
@@ -4111,31 +4111,31 @@
     "call mill.javalib.JavaModule.<clinit>()void",
     "call scala.runtime.LazyVals$.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$repositoriesTaskStable()mill.api.Task": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$repositoriesTaskStable()mill.api.Task": [
     "call mill.api.Task.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
-    "call build_.package_$dependencies$!mill$javalib$JavaModule$$repositoriesTaskStable$lzyINIT1()java.lang.Object"
+    "call build_.package_$cpu$!mill$javalib$JavaModule$$repositoriesTaskStable$lzyINIT1()java.lang.Object"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget": [
     "call mill.javalib.bsp.BspModule.bspBuildTarget$(mill.javalib.bsp.BspModule)mill.api.daemon.internal.bsp.BspBuildTarget",
     "call mill.javalib.bsp.BspModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$super$jvmWorker()mill.api.ModuleRef": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$super$jvmWorker()mill.api.ModuleRef": [
     "call mill.javalib.WithJvmWorkerModule.jvmWorker$(mill.javalib.WithJvmWorkerModule)mill.api.ModuleRef",
     "call mill.javalib.WithJvmWorkerModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$super$localRunClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$super$localRunClasspath()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.<clinit>()void",
     "call mill.javalib.RunModule.localRunClasspath$(mill.javalib.RunModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$super$prepareOffline(mainargs.Flag)mill.api.Task$Command": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$super$prepareOffline(mainargs.Flag)mill.api.Task$Command": [
     "call mill.javalib.OfflineSupportModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$javalib$JavaModule$$super$runClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mill$javalib$JavaModule$$super$runClasspath()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.runClasspath$(mill.javalib.RunModule)mill.api.Task$Simple",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$javalib$RunModule$$bspExt$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#mill$javalib$RunModule$$bspExt$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
@@ -4148,59 +4148,59 @@
     "call scala.runtime.LazyVals$.<clinit>()void",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$javalib$RunModule$$bspExt()mill.api.ModuleRef": [
+  "def build_.package_$cpu$#mill$javalib$RunModule$$bspExt()mill.api.ModuleRef": [
     "call mill.api.ModuleRef.<clinit>()void",
-    "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
-    "call build_.package_$dependencies$!mill$javalib$RunModule$$bspExt$lzyINIT1()java.lang.Object"
+    "call build_.package_$cpu$!mill$javalib$RunModule$$bspExt$lzyINIT1()java.lang.Object",
+    "call scala.runtime.LazyVals$NullValue$.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$scalalib$ScalaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget": [
+  "def build_.package_$cpu$#mill$scalalib$ScalaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.bspBuildTarget$(mill.javalib.JavaModule)mill.api.daemon.internal.bsp.BspBuildTarget"
   ],
-  "def build_.package_$dependencies$#mill$scalalib$ScalaModule$$super$mandatoryMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mill$scalalib$ScalaModule$$super$mandatoryMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.mandatoryMvnDeps$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#mill$scalalib$ScalaModule$$super$manifest()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mill$scalalib$ScalaModule$$super$manifest()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.manifest$(mill.javalib.AssemblyModule)mill.api.Task$Simple",
     "call mill.javalib.AssemblyModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$scalalib$ScalaModule$$super$mapDependencies()mill.api.Task": [
+  "def build_.package_$cpu$#mill$scalalib$ScalaModule$$super$mapDependencies()mill.api.Task": [
     "call mill.javalib.CoursierModule.mapDependencies$(mill.javalib.CoursierModule)mill.api.Task",
     "call mill.javalib.CoursierModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$scalalib$ScalaModule$$super$prepareOffline(mainargs.Flag)mill.api.Task$Command": [
+  "def build_.package_$cpu$#mill$scalalib$ScalaModule$$super$prepareOffline(mainargs.Flag)mill.api.Task$Command": [
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mill$scalalib$ScalaModule$$super$zincAuxiliaryClassFileExtensions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mill$scalalib$ScalaModule$$super$zincAuxiliaryClassFileExtensions()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.zincAuxiliaryClassFileExtensions$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#millResolver()mill.api.Task": [
+  "def build_.package_$cpu$#millResolver()mill.api.Task": [
     "call mill.javalib.CoursierModule.<clinit>()void",
     "call mill.javalib.CoursierModule.millResolver$(mill.javalib.CoursierModule)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#moduleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#moduleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.moduleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#moduleDepsChecked()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#moduleDepsChecked()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.moduleDepsChecked$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#moduleDir()os.Path": [
+  "def build_.package_$cpu$#moduleDir()os.Path": [
     "call mill.api.Module.<clinit>()void",
     "call mill.api.Module.moduleDir$(mill.api.Module)os.Path"
   ],
-  "def build_.package_$dependencies$#moduleDirJava()java.nio.file.Path": [
+  "def build_.package_$cpu$#moduleDirJava()java.nio.file.Path": [
     "call mill.api.Module.<clinit>()void",
     "call mill.api.Module.moduleDirJava$(mill.api.Module)java.nio.file.Path"
   ],
-  "def build_.package_$dependencies$#moduleDirectChildren()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#moduleDirectChildren()scala.collection.immutable.Seq": [
     "call mill.api.Module.<clinit>()void",
     "call mill.api.Module.moduleDirectChildren$(mill.api.Module)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#moduleInternal$lzyINIT1()java.lang.Object": [
+  "def build_.package_$cpu$#moduleInternal$lzyINIT1()java.lang.Object": [
     "call scala.runtime.LazyVals$#objCAS(java.lang.Object,long,java.lang.Object,java.lang.Object)boolean",
     "call scala.runtime.LazyVals$Evaluating$.<clinit>()void",
     "call mill.api.Module$moduleInternal$!<init>(mill.api.Module)void",
@@ -4213,314 +4213,314 @@
     "call scala.runtime.LazyVals$Waiting#countDown()void",
     "call scala.runtime.LazyVals$.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#moduleInternal()mill.api.Module$moduleInternal$": [
+  "def build_.package_$cpu$#moduleInternal()mill.api.Module$moduleInternal$": [
+    "call build_.package_$cpu$!moduleInternal$lzyINIT1()java.lang.Object",
     "call scala.runtime.LazyVals$NullValue$.<clinit>()void",
-    "call mill.api.Module$moduleInternal$.<clinit>()void",
-    "call build_.package_$dependencies$!moduleInternal$lzyINIT1()java.lang.Object"
+    "call mill.api.Module$moduleInternal$.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#moduleLinearized()scala.collection.immutable.Seq": [],
-  "def build_.package_$dependencies$#moduleNestedCtx()mill.api.ModuleCtx$Nested": [
+  "def build_.package_$cpu$#moduleLinearized()scala.collection.immutable.Seq": [],
+  "def build_.package_$cpu$#moduleNestedCtx()mill.api.ModuleCtx$Nested": [
     "call mill.api.Module.<clinit>()void",
     "call mill.api.Module.moduleNestedCtx$(mill.api.Module)mill.api.ModuleCtx$Nested"
   ],
-  "def build_.package_$dependencies$#moduleSegments()mill.api.daemon.Segments": [
+  "def build_.package_$cpu$#moduleSegments()mill.api.daemon.Segments": [
     "call mill.api.Module.moduleSegments$(mill.api.Module)mill.api.daemon.Segments",
     "call mill.api.Module.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#mvnDeps()mill.api.Task$Simple": [
     "call build_.package_$ChiselBase.mvnDeps$(build_.package_$ChiselBase)mill.api.Task$Simple",
     "call build_.package_$ChiselBase.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#mvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task": [
+  "def build_.package_$cpu$#mvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task": [
     "call mill.javalib.JavaModule.mvnDepsTree$(mill.javalib.JavaModule,mill.javalib.MvnDepsTreeArgs)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#platformSuffix()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#platformSuffix()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.platformSuffix$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#prepareOffline(mainargs.Flag)mill.api.Task$Command": [
+  "def build_.package_$cpu$#prepareOffline(mainargs.Flag)mill.api.Task$Command": [
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#prependShellScript()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#prependShellScript()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.prependShellScript$(mill.javalib.AssemblyModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#prependShellScript0()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#prependShellScript0()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.prependShellScript0$(mill.javalib.AssemblyModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#processedDependencyManagement(scala.collection.immutable.Seq)scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#processedDependencyManagement(scala.collection.immutable.Seq)scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.processedDependencyManagement$(mill.javalib.JavaModule,scala.collection.immutable.Seq)scala.collection.immutable.Seq",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#propagateEnv()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#propagateEnv()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.<clinit>()void",
     "call mill.javalib.RunModule.propagateEnv$(mill.javalib.RunModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#recursiveModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#recursiveModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.recursiveModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#recursiveRunModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#recursiveRunModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.recursiveRunModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#repl(scala.collection.immutable.Seq)mill.api.Task$Command": [
+  "def build_.package_$cpu$#repl(scala.collection.immutable.Seq)mill.api.Task$Command": [
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#repositories()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#repositories()mill.api.Task$Simple": [
     "call mill.javalib.CoursierModule.repositories$(mill.javalib.CoursierModule)mill.api.Task$Simple",
     "call mill.javalib.CoursierModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#repositoriesTask()mill.api.Task": [
+  "def build_.package_$cpu$#repositoriesTask()mill.api.Task": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.repositoriesTask$(mill.javalib.JavaModule)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#repositoriesTask0()mill.api.Task": [
+  "def build_.package_$cpu$#repositoriesTask0()mill.api.Task": [
     "call mill.javalib.CoursierModule.repositoriesTask0$(mill.javalib.CoursierModule)mill.api.Task",
     "call mill.javalib.CoursierModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#resolutionCustomizer()mill.api.Task": [
+  "def build_.package_$cpu$#resolutionCustomizer()mill.api.Task": [
     "call mill.javalib.CoursierModule.resolutionCustomizer$(mill.javalib.CoursierModule)mill.api.Task",
     "call mill.javalib.CoursierModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#resolutionParams()mill.api.Task": [
+  "def build_.package_$cpu$#resolutionParams()mill.api.Task": [
     "call mill.javalib.CoursierModule.<clinit>()void",
     "call mill.javalib.CoursierModule.resolutionParams$(mill.javalib.CoursierModule)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#resolvePublishDependency()mill.api.Task": [
+  "def build_.package_$cpu$#resolvePublishDependency()mill.api.Task": [
     "call mill.scalalib.ScalaModule.resolvePublishDependency$(mill.scalalib.ScalaModule)mill.api.Task",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#resolveRelativeToOut$default$2()scala.Function1": [
+  "def build_.package_$cpu$#resolveRelativeToOut$default$2()scala.Function1": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.resolveRelativeToOut$default$2$(mill.javalib.JavaModule)scala.Function1"
   ],
-  "def build_.package_$dependencies$#resolveRelativeToOut(mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath": [
+  "def build_.package_$cpu$#resolveRelativeToOut(mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath": [
     "call mill.javalib.JavaModule.resolveRelativeToOut$(mill.javalib.JavaModule,mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#resolvedAmmoniteReplMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#resolvedAmmoniteReplMvnDeps()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.resolvedAmmoniteReplMvnDeps$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#resolvedIvyAssembly()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#resolvedIvyAssembly()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.resolvedIvyAssembly$(mill.javalib.AssemblyModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#resolvedMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#resolvedMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.resolvedMvnDeps$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#resolvedRunMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#resolvedRunMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.resolvedRunMvnDeps$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#resolvedSemanticDbJavaPluginMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#resolvedSemanticDbJavaPluginMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.SemanticDbJavaModule.resolvedSemanticDbJavaPluginMvnDeps$(mill.javalib.SemanticDbJavaModule)mill.api.Task$Simple",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#resources()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#resources()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.resources$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#run$default$1()mill.api.Task": [
+  "def build_.package_$cpu$#run$default$1()mill.api.Task": [
     "call mill.javalib.RunModule.run$default$1$(mill.javalib.RunModule)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#run(mill.api.Task)mill.api.Task$Command": [
+  "def build_.package_$cpu$#run(mill.api.Task)mill.api.Task$Command": [
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runBackground(mill.api.Task)mill.api.Task$Command": [
+  "def build_.package_$cpu$#runBackground(mill.api.Task)mill.api.Task$Command": [
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runBackgroundLogToConsole()boolean": [
+  "def build_.package_$cpu$#runBackgroundLogToConsole()boolean": [
     "call mill.javalib.RunModule.runBackgroundLogToConsole$(mill.javalib.RunModule)boolean",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runBackgroundTask$default$2()mill.api.Task": [
+  "def build_.package_$cpu$#runBackgroundTask$default$2()mill.api.Task": [
     "call mill.javalib.RunModule.runBackgroundTask$default$2$(mill.javalib.RunModule)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runBackgroundTask(mill.api.Task,mill.api.Task)mill.api.Task": [
+  "def build_.package_$cpu$#runBackgroundTask(mill.api.Task,mill.api.Task)mill.api.Task": [
     "call mill.javalib.RunModule.runBackgroundTask$(mill.javalib.RunModule,mill.api.Task,mill.api.Task)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#runClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.runClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#runForkedTask$default$2()mill.api.Task": [
+  "def build_.package_$cpu$#runForkedTask$default$2()mill.api.Task": [
     "call mill.javalib.RunModule.<clinit>()void",
     "call mill.javalib.RunModule.runForkedTask$default$2$(mill.javalib.RunModule)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#runForkedTask(mill.api.Task,mill.api.Task)mill.api.Task": [
+  "def build_.package_$cpu$#runForkedTask(mill.api.Task,mill.api.Task)mill.api.Task": [
     "call mill.javalib.RunModule.runForkedTask$(mill.javalib.RunModule,mill.api.Task,mill.api.Task)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runLocal$default$1()mill.api.Task": [
+  "def build_.package_$cpu$#runLocal$default$1()mill.api.Task": [
     "call mill.javalib.RunModule.runLocal$default$1$(mill.javalib.RunModule)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runLocal(mill.api.Task)mill.api.Task$Command": [
+  "def build_.package_$cpu$#runLocal(mill.api.Task)mill.api.Task$Command": [
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runLocalTask$default$2()mill.api.Task": [
+  "def build_.package_$cpu$#runLocalTask$default$2()mill.api.Task": [
     "call mill.javalib.RunModule.runLocalTask$default$2$(mill.javalib.RunModule)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runLocalTask(mill.api.Task,mill.api.Task)mill.api.Task": [
+  "def build_.package_$cpu$#runLocalTask(mill.api.Task,mill.api.Task)mill.api.Task": [
     "call mill.javalib.RunModule.runLocalTask$(mill.javalib.RunModule,mill.api.Task,mill.api.Task)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runMain(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
+  "def build_.package_$cpu$#runMain(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runMainBackground(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
+  "def build_.package_$cpu$#runMainBackground(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runMainLocal(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
+  "def build_.package_$cpu$#runMainLocal(java.lang.String,scala.collection.immutable.Seq)mill.api.Task$Command": [
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#runModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.runModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runModuleDepsChecked()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#runModuleDepsChecked()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.runModuleDepsChecked$(mill.javalib.JavaModule)scala.collection.immutable.Seq",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#runMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.runMvnDeps$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#runUseArgsFile()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#runUseArgsFile()mill.api.Task$Simple": [
     "call mill.javalib.RunModule.runUseArgsFile$(mill.javalib.RunModule)mill.api.Task$Simple",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#runner()mill.api.Task": [
+  "def build_.package_$cpu$#runner()mill.api.Task": [
     "call mill.javalib.RunModule.runner$(mill.javalib.RunModule)mill.api.Task",
     "call mill.javalib.RunModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#sanitizeUri(java.lang.String)java.lang.String": [
+  "def build_.package_$cpu$#sanitizeUri(java.lang.String)java.lang.String": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.sanitizeUri$(mill.javalib.JavaModule,java.lang.String)java.lang.String"
   ],
-  "def build_.package_$dependencies$#sanitizeUri(mill.api.PathRef)java.lang.String": [
+  "def build_.package_$cpu$#sanitizeUri(mill.api.PathRef)java.lang.String": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.sanitizeUri$(mill.javalib.JavaModule,mill.api.PathRef)java.lang.String"
   ],
-  "def build_.package_$dependencies$#sanitizeUri(os.Path)java.lang.String": [
+  "def build_.package_$cpu$#sanitizeUri(os.Path)java.lang.String": [
     "call mill.javalib.JavaModule.sanitizeUri$(mill.javalib.JavaModule,os.Path)java.lang.String",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaCompilerClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaCompilerClasspath()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalaCompilerClasspath$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaDocClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaDocClasspath()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalaDocClasspath$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaDocGenerated()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaDocGenerated()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalaDocGenerated$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaDocOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaDocOptions()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalaDocOptions$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaDocPluginClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaDocPluginClasspath()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalaDocPluginClasspath$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaDocPluginMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaDocPluginMvnDeps()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalaDocPluginMvnDeps$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaLibraryMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaLibraryMvnDeps()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalaLibraryMvnDeps$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaOrganization()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaOrganization()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalaOrganization$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalaVersion()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalaVersion()mill.api.Task$Simple": [
     "call build_.package_$ChiselBase.scalaVersion$(build_.package_$ChiselBase)mill.api.Task$Simple",
     "call build_.package_$ChiselBase.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalacHelp(scala.collection.immutable.Seq)mill.api.Task$Command": [
+  "def build_.package_$cpu$#scalacHelp(scala.collection.immutable.Seq)mill.api.Task$Command": [
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalacOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalacOptions()mill.api.Task$Simple": [
     "call build_.package_$ChiselBase.scalacOptions$(build_.package_$ChiselBase)mill.api.Task$Simple",
     "call build_.package_$ChiselBase.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalacPluginClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalacPluginClasspath()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.scalacPluginClasspath$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#scalacPluginMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#scalacPluginMvnDeps()mill.api.Task$Simple": [
     "call build_.package_$ChiselBase.scalacPluginMvnDeps$(build_.package_$ChiselBase)mill.api.Task$Simple",
     "call build_.package_$ChiselBase.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#semanticDbData()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#semanticDbData()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.semanticDbData$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#semanticDbDataDetailed()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#semanticDbDataDetailed()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.semanticDbDataDetailed$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#semanticDbEnablePluginScalacOptions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#semanticDbEnablePluginScalacOptions()mill.api.Task$Simple": [
     "call mill.javalib.SemanticDbJavaModule.semanticDbEnablePluginScalacOptions$(mill.javalib.SemanticDbJavaModule)mill.api.Task$Simple",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#semanticDbJavaVersion()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#semanticDbJavaVersion()mill.api.Task$Simple": [
     "call mill.javalib.SemanticDbJavaModule.semanticDbJavaVersion$(mill.javalib.SemanticDbJavaModule)mill.api.Task$Simple",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#semanticDbPluginClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#semanticDbPluginClasspath()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.semanticDbPluginClasspath$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#semanticDbPluginMvnDeps()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#semanticDbPluginMvnDeps()mill.api.Task$Simple": [
     "call mill.javalib.SemanticDbJavaModule.semanticDbPluginMvnDeps$(mill.javalib.SemanticDbJavaModule)mill.api.Task$Simple",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#semanticDbScalaVersion()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#semanticDbScalaVersion()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.semanticDbScalaVersion$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#semanticDbVersion()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#semanticDbVersion()mill.api.Task$Simple": [
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void",
     "call mill.javalib.SemanticDbJavaModule.semanticDbVersion$(mill.javalib.SemanticDbJavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#showModuleDeps$default$1()boolean": [
+  "def build_.package_$cpu$#showModuleDeps$default$1()boolean": [
     "call mill.javalib.JavaModule.showModuleDeps$default$1$(mill.javalib.JavaModule)boolean",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#showModuleDeps(boolean)mill.api.Task$Command": [
+  "def build_.package_$cpu$#showModuleDeps(boolean)mill.api.Task$Command": [
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs": [
+  "def build_.package_$cpu$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs": [
     "call mill.javalib.JavaModule.showMvnDepsTree$default$1$(mill.javalib.JavaModule)mill.javalib.MvnDepsTreeArgs",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#showMvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task$Command": [
+  "def build_.package_$cpu$#showMvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task$Command": [
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#skipIdea()boolean": [
+  "def build_.package_$cpu$#skipIdea()boolean": [
     "call mill.javalib.GenIdeaModule.skipIdea$(mill.javalib.GenIdeaModule)boolean",
     "call mill.javalib.GenIdeaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#sourceJar()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#sourceJar()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.sourceJar$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef": [
+  "def build_.package_$cpu$#sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef": [
     "call os.package$#up()os.RelPath",
     "call os.PathChunk$#SubPathChunk(os.SubPath)os.PathChunk$SubPathChunk",
     "call mill.api.Task$#inline$millSourcePath$i1(mill.api.ModuleCtx)os.Path",
@@ -4535,6 +4535,7 @@
     "call sourcecode.Enclosing.<clinit>()void",
     "call os.PathChunk$.<clinit>()void",
     "call mill.api.ModuleCtx$.<clinit>()void",
+    "call build_.package_$cpu$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
     "call os.SubPath.<clinit>()void",
     "call sourcecode.Enclosing!<init>(java.lang.String)void",
     "call mill.api.PathRef$#apply(os.Path,boolean,mill.api.PathRef$Revalidate)mill.api.PathRef",
@@ -4547,149 +4548,148 @@
     "call mill.api.EnclosingClass!<init>(java.lang.Class)void",
     "call os.Path.<clinit>()void",
     "call scala.MatchError.<clinit>()void",
-    "call build_.package_$dependencies$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
     "call mill.api.PathRef$.<clinit>()void",
     "call os.Path#$div(os.PathChunk)os.Path"
   ],
-  "def build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": [
+  "def build_.package_$cpu$#sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": [
     "call scala.runtime.ScalaRunTime$#wrapRefArray(java.lang.Object[])scala.collection.immutable.ArraySeq",
     "call os.PathChunk$RelPathChunk.<clinit>()void",
     "call os.PathChunk$RelPathChunk!<init>(os.RelPath)void",
+    "call build_.package_$cpu$#moduleDir()os.Path",
     "call mill.api.daemon.Result$.<clinit>()void",
     "call scala.collection.immutable.Seq.<clinit>()void",
     "call scala.collection.immutable.Seq#map(scala.Function1)java.lang.Object",
     "call scala.runtime.ScalaRunTime$.<clinit>()void",
-    "call build_.package_$dependencies$#moduleDir()os.Path",
     "call os.RelPath$#fromStringSegments(java.lang.String[])os.RelPath",
     "call os.FilePath.<clinit>()void",
     "call os.RelPath$.<clinit>()void",
     "call java.lang.String.<clinit>()void",
-    "call build_.package_$dependencies$!sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef",
     "call mill.api.daemon.Result$#create(java.lang.Object)mill.api.daemon.Result",
+    "call build_.package_$cpu$!sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef",
     "call os.Path.<clinit>()void",
     "call os.Path#$div(os.PathChunk)os.Path"
   ],
-  "def build_.package_$dependencies$#sources$$anonfun$1()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#sources$$anonfun$1()mill.api.Task$Simple": [
     "call sourcecode.File!<init>(java.lang.String)void",
     "call mill.api.EnclosingClass.<clinit>()void",
     "call scala.Some$#apply(java.lang.Object)scala.Some",
     "call sourcecode.Line!<init>(int)void",
     "call sourcecode.File.<clinit>()void",
-    "call build_.package_$dependencies$!sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result",
     "call sourcecode.Line.<clinit>()void",
     "call sourcecode.Enclosing.<clinit>()void",
     "call mill.api.ModuleCtx$.<clinit>()void",
     "call scala.runtime.BoxesRunTime.<clinit>()void",
+    "call build_.package_$cpu$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
     "call sourcecode.Enclosing!<init>(java.lang.String)void",
     "call mill.api.Task$Sources!<init>(scala.Function2,mill.api.ModuleCtx,scala.Option)void",
     "call mill.api.Task$Sources.<clinit>()void",
     "call mill.api.ModuleCtx$#makeNested(sourcecode.Enclosing,sourcecode.Line,sourcecode.File,mill.api.EnclosingClass,mill.api.ModuleCtx$Nested)mill.api.ModuleCtx",
     "call scala.runtime.BoxesRunTime.boxToBoolean(boolean)java.lang.Boolean",
     "call mill.api.EnclosingClass!<init>(java.lang.Class)void",
-    "call scala.Some$.<clinit>()void",
-    "call build_.package_$dependencies$#moduleNestedCtx()mill.api.ModuleCtx$Nested"
+    "call build_.package_$cpu$!sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result",
+    "call scala.Some$.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#sources()mill.api.Task$Simple": [
-    "call build_.package_$dependencies$!sources$$anonfun$1()mill.api.Task$Simple",
+  "def build_.package_$cpu$#sources()mill.api.Task$Simple": [
     "call mill.api.internal.Cacher$.<clinit>()void",
     "call sourcecode.Enclosing.<clinit>()void",
     "call mill.api.internal.Cacher$#inline$cachedTask$i1(mill.api.internal.Cacher,scala.Function0,sourcecode.Enclosing)java.lang.Object",
     "call sourcecode.Enclosing!<init>(java.lang.String)void",
-    "call mill.api.Task$Simple.<clinit>()void"
+    "call mill.api.Task$Simple.<clinit>()void",
+    "call build_.package_$cpu$!sources$$anonfun$1()mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#sourcesFolders()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#sourcesFolders()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.sourcesFolders$(mill.javalib.JavaModule)scala.collection.immutable.Seq",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#toString()java.lang.String": [
+  "def build_.package_$cpu$#toString()java.lang.String": [
     "call mill.api.Module.<clinit>()void",
     "call mill.api.Module.toString$(mill.api.Module)java.lang.String"
   ],
-  "def build_.package_$dependencies$#transitiveCompileClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#transitiveCompileClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.transitiveCompileClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#transitiveCompileClasspathTask(mill.javalib.CompileFor)mill.api.Task": [
+  "def build_.package_$cpu$#transitiveCompileClasspathTask(mill.javalib.CompileFor)mill.api.Task": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.transitiveCompileClasspathTask$(mill.javalib.JavaModule,mill.javalib.CompileFor)mill.api.Task"
   ],
-  "def build_.package_$dependencies$#transitiveCoursierProjects()mill.api.Task": [
+  "def build_.package_$cpu$#transitiveCoursierProjects()mill.api.Task": [
     "call mill.javalib.JavaModule.transitiveCoursierProjects$(mill.javalib.JavaModule)mill.api.Task",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#transitiveJars()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#transitiveJars()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.transitiveJars$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#transitiveLocalClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#transitiveLocalClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.transitiveLocalClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.transitiveModuleCompileModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#transitiveModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#transitiveModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.transitiveModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#transitiveModuleRunModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#transitiveModuleRunModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.transitiveModuleRunModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#transitiveRunModuleDeps()scala.collection.immutable.Seq": [
+  "def build_.package_$cpu$#transitiveRunModuleDeps()scala.collection.immutable.Seq": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.transitiveRunModuleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq"
   ],
-  "def build_.package_$dependencies$#unmanagedClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#unmanagedClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.unmanagedClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#upstreamAssembly()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#upstreamAssembly()mill.api.Task$Simple": [
     "call mill.javalib.AssemblyModule.<clinit>()void",
     "call mill.javalib.AssemblyModule.upstreamAssembly$(mill.javalib.AssemblyModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#upstreamAssemblyClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#upstreamAssemblyClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.<clinit>()void",
     "call mill.javalib.JavaModule.upstreamAssemblyClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple"
   ],
-  "def build_.package_$dependencies$#upstreamCompileOutput()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#upstreamCompileOutput()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.upstreamCompileOutput$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#upstreamIvyAssemblyClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#upstreamIvyAssemblyClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.upstreamIvyAssemblyClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#upstreamLocalAssemblyClasspath()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#upstreamLocalAssemblyClasspath()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.upstreamLocalAssemblyClasspath$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#upstreamSemanticDbDatas()mill.api.Task": [
+  "def build_.package_$cpu$#upstreamSemanticDbDatas()mill.api.Task": [
     "call mill.javalib.SemanticDbJavaModule.upstreamSemanticDbDatas$(mill.javalib.SemanticDbJavaModule)mill.api.Task",
     "call mill.javalib.SemanticDbJavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#useShortJvmPath(java.lang.String)boolean": [
+  "def build_.package_$cpu$#useShortJvmPath(java.lang.String)boolean": [
     "call mill.javalib.JavaHomeModule.<clinit>()void",
     "call mill.javalib.JavaHomeModule.useShortJvmPath$(mill.javalib.JavaHomeModule,java.lang.String)boolean"
   ],
-  "def build_.package_$dependencies$#zincAuxiliaryClassFileExtensions()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#zincAuxiliaryClassFileExtensions()mill.api.Task$Simple": [
     "call mill.scalalib.ScalaModule.zincAuxiliaryClassFileExtensions$(mill.scalalib.ScalaModule)mill.api.Task$Simple",
     "call mill.scalalib.ScalaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#zincIncrementalCompilation()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#zincIncrementalCompilation()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.zincIncrementalCompilation$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$#zincReportCachedProblems()mill.api.Task$Simple": [
+  "def build_.package_$cpu$#zincReportCachedProblems()mill.api.Task$Simple": [
     "call mill.javalib.JavaModule.zincReportCachedProblems$(mill.javalib.JavaModule)mill.api.Task$Simple",
     "call mill.javalib.JavaModule.<clinit>()void"
   ],
-  "def build_.package_$dependencies$.$deserializeLambda$(java.lang.invoke.SerializedLambda)java.lang.Object": [
-    "call build_.package_$dependencies$!sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result",
-    "call build_.package_$dependencies$!sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef"
+  "def build_.package_$cpu$.$deserializeLambda$(java.lang.invoke.SerializedLambda)java.lang.Object": [
+    "call build_.package_$cpu$!sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef",
+    "call build_.package_$cpu$!sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result"
   ],
-  "def build_.package_$dependencies$.<clinit>()void": [
+  "def build_.package_$cpu$.<clinit>()void": [
     "call java.lang.Class#getDeclaredField(java.lang.String)java.lang.reflect.Field",
     "call scala.runtime.LazyVals$#getOffsetStatic(java.lang.reflect.Field)long",
     "call scala.runtime.LazyVals$.<clinit>()void",
@@ -5387,7 +5387,6 @@
     "call mill.javalib.CoursierModule.millResolver$(mill.javalib.CoursierModule)mill.api.Task"
   ],
   "def build_.package_$soc$#moduleDeps()scala.collection.immutable.Seq": [
-    "call build_.package_#dependencies()build_.package_$dependencies$",
     "call scala.collection.immutable.Seq#$plus$plus(scala.collection.IterableOnce)java.lang.Object",
     "call scala.collection.immutable.$colon$colon.<clinit>()void",
     "call scala.collection.immutable.Seq.<clinit>()void",
@@ -5396,6 +5395,7 @@
     "call scala.collection.immutable.Nil$.<clinit>()void",
     "call mill.javalib.JavaModule.moduleDeps$(mill.javalib.JavaModule)scala.collection.immutable.Seq",
     "call mill.javalib.JavaModule.<clinit>()void",
+    "call build_.package_#cpu()build_.package_$cpu$",
     "call build_.package_.<clinit>()void"
   ],
   "def build_.package_$soc$#moduleDepsChecked()scala.collection.immutable.Seq": [
@@ -5870,8 +5870,8 @@
     "call mill.api.Module$BaseClass.<clinit>()void",
     "call java.lang.NullPointerException.<clinit>()void",
     "call sourcecode.Line.<clinit>()void",
-    "call mill.javalib.JavaModule$JavaTests.$init$(mill.javalib.JavaModule$JavaTests)void",
     "call sourcecode.Enclosing.<clinit>()void",
+    "call mill.javalib.JavaModule$JavaTests.$init$(mill.javalib.JavaModule$JavaTests)void",
     "call mill.api.ModuleCtx$.<clinit>()void",
     "call sourcecode.Enclosing!<init>(java.lang.String)void",
     "call build_.package_$soc$.<clinit>()void",
@@ -7006,8 +7006,8 @@
     "call build_.package_.build_$package_$soc$test$$$_$testFramework$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result",
     "call sourcecode.File.<clinit>()void",
     "call scala.package$#Nil()scala.collection.immutable.Nil$",
-    "call sourcecode.Line.<clinit>()void",
     "call upickle.default$#StringWriter()upickle.core.Types$Writer",
+    "call sourcecode.Line.<clinit>()void",
     "call sourcecode.Enclosing.<clinit>()void",
     "call mill.api.ModuleCtx$.<clinit>()void",
     "call scala.runtime.BoxesRunTime.<clinit>()void",
@@ -7241,8 +7241,8 @@
   ],
   "external java.lang.Object": [
     "def build_.package_$soc$test$#toString()java.lang.String",
-    "def build_.package_$soc$#toString()java.lang.String",
-    "def build_.package_$dependencies$#toString()java.lang.String"
+    "def build_.package_$cpu$#toString()java.lang.String",
+    "def build_.package_$soc$#toString()java.lang.String"
   ],
   "external java.lang.RuntimeException": [
     "external java.lang.Exception"
@@ -7407,35 +7407,35 @@
     "external java.lang.Object"
   ],
   "external mill.api.Module": [
+    "def build_.package_$cpu$#mill$api$Module$$millModuleDirectChildrenImpl()scala.collection.immutable.Seq",
     "def build_.package_$soc$#moduleInternal()mill.api.Module$moduleInternal$",
-    "def build_.package_$dependencies$#mill$api$Module$$millModuleDirectChildrenImpl()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#toString()java.lang.String",
-    "def build_.package_$dependencies$#moduleSegments()mill.api.daemon.Segments",
-    "def build_.package_$dependencies$#moduleDirectChildren()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
-    "def build_.package_$dependencies$#mill$api$Module$_setter_$moduleLinearized_$eq(scala.collection.immutable.Seq)void",
+    "def build_.package_$cpu$#moduleDirJava()java.nio.file.Path",
+    "def build_.package_$cpu$#moduleSegments()mill.api.daemon.Segments",
+    "def build_.package_$cpu$#toString()java.lang.String",
+    "def build_.package_$cpu$#moduleLinearized()scala.collection.immutable.Seq",
     "def build_.package_$soc$#toString()java.lang.String",
     "def build_.package_$soc$test$#moduleSegments()mill.api.daemon.Segments",
     "def build_.package_$soc$test$#mill$api$Module$$millModuleDirectChildrenImpl()scala.collection.immutable.Seq",
-    "def build_.package_$soc$test$#moduleInternal()mill.api.Module$moduleInternal$",
-    "def build_.package_$dependencies$#moduleDirJava()java.nio.file.Path",
     "def build_.package_$soc$#moduleDirJava()java.nio.file.Path",
+    "def build_.package_$soc$test$#moduleInternal()mill.api.Module$moduleInternal$",
     "def build_.package_$soc$test$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
-    "def build_.package_$dependencies$#toString()java.lang.String",
-    "def build_.package_$dependencies$#moduleDir()os.Path",
-    "def build_.package_$dependencies$#moduleLinearized()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#moduleDirectChildren()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#moduleDir()os.Path",
     "def build_.package_$soc$#moduleSegments()mill.api.daemon.Segments",
-    "def build_.package_$dependencies$#moduleInternal()mill.api.Module$moduleInternal$",
+    "def build_.package_$cpu$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
+    "def build_.package_$cpu$#moduleDir()os.Path",
     "def build_.package_$soc$#moduleLinearized()scala.collection.immutable.Seq",
     "def build_.package_$soc$#moduleDir()os.Path",
     "def build_.package_$soc$test$#moduleDirectChildren()scala.collection.immutable.Seq",
-    "def build_.package_$soc$test$#moduleDirJava()java.nio.file.Path",
     "def build_.package_$soc$#moduleNestedCtx()mill.api.ModuleCtx$Nested",
+    "def build_.package_$soc$test$#moduleDirJava()java.nio.file.Path",
     "def build_.package_$soc$#mill$api$Module$_setter_$moduleLinearized_$eq(scala.collection.immutable.Seq)void",
     "def build_.package_$soc$#moduleDirectChildren()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#mill$api$Module$_setter_$moduleLinearized_$eq(scala.collection.immutable.Seq)void",
     "def build_.package_$soc$#mill$api$Module$$millModuleDirectChildrenImpl()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#moduleLinearized()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#moduleInternal()mill.api.Module$moduleInternal$",
     "def build_.package_$soc$test$#mill$api$Module$_setter_$moduleLinearized_$eq(scala.collection.immutable.Seq)void",
     "external mill.api.daemon.internal.ModuleApi",
     "external mill.api.ModuleCtx$Wrapper",
@@ -7466,7 +7466,7 @@
     "external java.lang.Object"
   ],
   "external mill.api.ModuleCtx$Wrapper": [
-    "def build_.package_$dependencies$#moduleLinearized()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#moduleLinearized()scala.collection.immutable.Seq",
     "def build_.package_$soc$#moduleLinearized()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#moduleLinearized()scala.collection.immutable.Seq",
     "external java.lang.Object"
@@ -7586,37 +7586,37 @@
   "external mill.api.daemon.internal.JavaModuleApi": [
     "def build_.package_$soc$#compileModuleDepsChecked()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#bspCompileClassesPath(boolean)mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#bspCompileClasspath(boolean)mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#javacOptions()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$#mandatoryJavacOptions()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$test$#mandatoryJavacOptions()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$test$#bspJavaModule()scala.Function0",
     "def build_.package_$soc$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#bspBuildTargetCompile(boolean)mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#genEclipseInternal()scala.Function0",
     "def build_.package_$soc$test$#bspBuildTargetCompile(boolean)mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$test$#compileModuleDepsChecked()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#genEclipseInternal()scala.Function0",
+    "def build_.package_$cpu$#bspBuildTargetCompile(boolean)mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$#javacOptions()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$#bspCompileClassesPath(boolean)mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#mandatoryJavacOptions()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$test$#bspCompileClasspath(boolean)mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#recursiveModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#bspBuildTargetCompile(boolean)mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#bspCompileClassesPath(boolean)mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#mandatoryJavacOptions()mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#javacOptions()mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#bspCompileClasspath(boolean)mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#bspJavaModule()scala.Function0",
+    "def build_.package_$cpu$#compileModuleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#bspCompileClassesPath(boolean)mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$test$#javacOptions()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$#bspJavaModule()scala.Function0",
-    "def build_.package_$dependencies$#bspJavaModule()scala.Function0",
     "def build_.package_$soc$#genIdeaInternal()scala.Function0",
     "def build_.package_$soc$test$#recursiveModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#genIdeaInternal()scala.Function0",
-    "def build_.package_$soc$#bspCompileClasspath(boolean)mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#recursiveModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#recursiveModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#bspCompileClasspath(boolean)mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$#genEclipseInternal()scala.Function0",
-    "def build_.package_$dependencies$#compileModuleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#genIdeaInternal()scala.Function0",
     "def build_.package_$soc$test$#genIdeaInternal()scala.Function0",
     "def build_.package_$soc$test$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#genEclipseInternal()scala.Function0",
-    "def build_.package_$dependencies$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
     "external mill.api.daemon.internal.ModuleApi",
     "external mill.api.daemon.internal.idea.GenIdeaModuleApi",
     "external java.lang.Object"
@@ -7626,11 +7626,11 @@
     "external java.lang.Object"
   ],
   "external mill.api.daemon.internal.ModuleApi": [
-    "def build_.package_$dependencies$#moduleSegments()mill.api.daemon.Segments",
-    "def build_.package_$dependencies$#moduleDirectChildren()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#moduleDirJava()java.nio.file.Path",
+    "def build_.package_$cpu$#moduleSegments()mill.api.daemon.Segments",
     "def build_.package_$soc$test$#moduleSegments()mill.api.daemon.Segments",
-    "def build_.package_$dependencies$#moduleDirJava()java.nio.file.Path",
     "def build_.package_$soc$#moduleDirJava()java.nio.file.Path",
+    "def build_.package_$cpu$#moduleDirectChildren()scala.collection.immutable.Seq",
     "def build_.package_$soc$#moduleSegments()mill.api.daemon.Segments",
     "def build_.package_$soc$test$#moduleDirectChildren()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#moduleDirJava()java.nio.file.Path",
@@ -7656,10 +7656,10 @@
     "external mill.api.daemon.internal.JavaModuleApi"
   ],
   "external mill.api.daemon.internal.SemanticDbJavaModuleApi": [
-    "def build_.package_$dependencies$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$test$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#bspCompiledClassesAndSemanticDbFiles()mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#bspCompiledClassesAndSemanticDbFiles()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$test$#bspCompiledClassesAndSemanticDbFiles()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$#bspCompiledClassesAndSemanticDbFiles()mill.api.daemon.internal.TaskApi",
     "external java.lang.Object"
@@ -7674,14 +7674,14 @@
     "external java.lang.Object"
   ],
   "external mill.api.daemon.internal.bsp.BspModuleApi": [
-    "def build_.package_$dependencies$#bspBuildTargetData()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$test$#bspBuildTargetData()mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#bspDisplayName()java.lang.String",
+    "def build_.package_$cpu$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$#bspDisplayName()java.lang.String",
+    "def build_.package_$cpu$#bspDisplayName()java.lang.String",
     "def build_.package_$soc$#bspBuildTargetData()mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$test$#bspDisplayName()java.lang.String",
     "def build_.package_$soc$test$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
+    "def build_.package_$cpu$#bspBuildTargetData()mill.api.daemon.internal.TaskApi",
     "def build_.package_$soc$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "external mill.api.daemon.internal.ModuleApi",
     "external java.lang.Object"
@@ -7689,10 +7689,10 @@
   "external mill.api.daemon.internal.idea.GenIdeaModuleApi": [
     "def build_.package_$soc$#skipIdea()boolean",
     "def build_.package_$soc$test$#skipIdea()boolean",
-    "def build_.package_$dependencies$#skipIdea()boolean",
+    "def build_.package_$cpu$#intellijModulePathJava()java.nio.file.Path",
     "def build_.package_$soc$test$#intellijModulePathJava()java.nio.file.Path",
-    "def build_.package_$dependencies$#intellijModulePathJava()java.nio.file.Path",
     "def build_.package_$soc$#intellijModulePathJava()java.nio.file.Path",
+    "def build_.package_$cpu$#skipIdea()boolean",
     "external java.lang.Object"
   ],
   "external mill.api.exports$package$": [
@@ -7728,10 +7728,10 @@
   ],
   "external mill.javalib.AssemblyModule": [
     "def build_.package_$soc$#assemblyRules0()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#assemblyRules()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#assemblyRules0()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#assemblyRules0()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#assemblyRules0()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#assemblyRules()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#assemblyRules()scala.collection.immutable.Seq",
     "def build_.package_$soc$#assemblyRules()scala.collection.immutable.Seq",
     "external mill.api.Module",
     "external java.lang.Object"
@@ -7745,36 +7745,36 @@
     "def build_.package_$soc$#resolutionParams()mill.api.Task",
     "def build_.package_$soc$test$#resolutionCustomizer()mill.api.Task",
     "def build_.package_$soc$test$#allRepositories()mill.api.Task",
+    "def build_.package_$cpu$#resolutionParams()mill.api.Task",
+    "def build_.package_$cpu$#coursierCacheCustomizer()mill.api.Task",
     "def build_.package_$soc$test$#repositoriesTask0()mill.api.Task",
     "def build_.package_$soc$#repositoriesTask()mill.api.Task",
+    "def build_.package_$cpu$#allRepositories()mill.api.Task",
     "def build_.package_$soc$#repositoriesTask0()mill.api.Task",
     "def build_.package_$soc$#bindDependency()mill.api.Task",
     "def build_.package_$soc$#coursierCacheCustomizer()mill.api.Task",
     "def build_.package_$soc$#mapDependencies()mill.api.Task",
     "def build_.package_$soc$#defaultResolver()mill.api.Task",
     "def build_.package_$soc$test$#coursierCacheCustomizer()mill.api.Task",
-    "def build_.package_$dependencies$#resolutionCustomizer()mill.api.Task",
-    "def build_.package_$dependencies$#repositoriesTask0()mill.api.Task",
-    "def build_.package_$soc$test$#resolutionParams()mill.api.Task",
+    "def build_.package_$cpu$#resolutionCustomizer()mill.api.Task",
     "def build_.package_$soc$test$#repositoriesTask()mill.api.Task",
+    "def build_.package_$cpu$#internalRepositories()mill.api.Task",
+    "def build_.package_$soc$test$#resolutionParams()mill.api.Task",
     "def build_.package_$soc$#resolutionCustomizer()mill.api.Task",
-    "def build_.package_$dependencies$#resolutionParams()mill.api.Task",
-    "def build_.package_$dependencies$#repositoriesTask()mill.api.Task",
     "def build_.package_$soc$#millResolver()mill.api.Task",
-    "def build_.package_$dependencies$#internalRepositories()mill.api.Task",
-    "def build_.package_$dependencies$#allRepositories()mill.api.Task",
     "def build_.package_$soc$test$#bindDependency()mill.api.Task",
+    "def build_.package_$cpu$#repositoriesTask0()mill.api.Task",
     "def build_.package_$soc$test$#mapDependencies()mill.api.Task",
     "def build_.package_$soc$#allRepositories()mill.api.Task",
-    "def build_.package_$dependencies$#bindDependency()mill.api.Task",
-    "def build_.package_$dependencies$#defaultResolver()mill.api.Task",
+    "def build_.package_$cpu$#millResolver()mill.api.Task",
+    "def build_.package_$cpu$#mapDependencies()mill.api.Task",
+    "def build_.package_$cpu$#repositoriesTask()mill.api.Task",
     "def build_.package_$soc$#internalRepositories()mill.api.Task",
-    "def build_.package_$dependencies$#millResolver()mill.api.Task",
     "def build_.package_$soc$test$#defaultResolver()mill.api.Task",
     "def build_.package_$soc$test$#internalRepositories()mill.api.Task",
+    "def build_.package_$cpu$#bindDependency()mill.api.Task",
     "def build_.package_$soc$test$#millResolver()mill.api.Task",
-    "def build_.package_$dependencies$#mapDependencies()mill.api.Task",
-    "def build_.package_$dependencies$#coursierCacheCustomizer()mill.api.Task",
+    "def build_.package_$cpu$#defaultResolver()mill.api.Task",
     "external mill.api.Module",
     "external java.lang.Object"
   ],
@@ -7784,212 +7784,212 @@
     "external scala.deriving.Mirror$Product"
   ],
   "external mill.javalib.GenIdeaModule": [
-    "def build_.package_$dependencies$#ideaConfigFiles(int)mill.api.Task",
     "def build_.package_$soc$#skipIdea()boolean",
+    "def build_.package_$cpu$#ideaConfigFiles(int)mill.api.Task",
     "def build_.package_$soc$test$#skipIdea()boolean",
-    "def build_.package_$dependencies$#skipIdea()boolean",
+    "def build_.package_$cpu$#intellijModulePathJava()java.nio.file.Path",
     "def build_.package_$soc$test$#intellijModulePathJava()java.nio.file.Path",
     "def build_.package_$soc$test$#ideaJavaModuleFacets(int)mill.api.Task",
-    "def build_.package_$dependencies$#intellijModulePathJava()java.nio.file.Path",
     "def build_.package_$soc$#ideaConfigFiles(int)mill.api.Task",
     "def build_.package_$soc$#ideaJavaModuleFacets(int)mill.api.Task",
-    "def build_.package_$dependencies$#ideaJavaModuleFacets(int)mill.api.Task",
     "def build_.package_$soc$#intellijModulePathJava()java.nio.file.Path",
+    "def build_.package_$cpu$#skipIdea()boolean",
+    "def build_.package_$cpu$#ideaJavaModuleFacets(int)mill.api.Task",
     "def build_.package_$soc$test$#ideaConfigFiles(int)mill.api.Task",
     "external mill.api.Module",
     "external mill.api.daemon.internal.idea.GenIdeaModuleApi",
     "external java.lang.Object"
   ],
   "external mill.javalib.JavaHomeModule": [
+    "def build_.package_$cpu$#useShortJvmPath(java.lang.String)boolean",
     "def build_.package_$soc$test$#useShortJvmPath(java.lang.String)boolean",
     "def build_.package_$soc$#useShortJvmPath(java.lang.String)boolean",
-    "def build_.package_$dependencies$#useShortJvmPath(java.lang.String)boolean",
     "external mill.javalib.CoursierModule",
     "external java.lang.Object"
   ],
   "external mill.javalib.JavaModule": [
-    "def build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef",
-    "def build_.package_$soc$test$#sourcesFolders()scala.collection.immutable.Seq",
-    "def build_.package_$soc$#bspCompileClassesPath(boolean)mill.api.Task",
-    "def build_.package_$soc$#sanitizeUri(java.lang.String)java.lang.String",
-    "def build_.package_$dependencies$#moduleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#mvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task",
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$recModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#compileClassesPath()mill.javalib.UnresolvedPath$DestPath",
+    "def build_.package_$soc$#bspCompileClassesPath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#runModuleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$soc$test$#sourcesFolders()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#moduleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#sanitizeUri(java.lang.String)java.lang.String",
+    "def build_.package_$cpu$#bspBuildTargetCompile(boolean)mill.api.Task",
     "def build_.package_$soc$#compileModuleDepsChecked()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#sanitizeUri(os.Path)java.lang.String",
-    "def build_.package_$dependencies$#bspBuildTargetCompile(boolean)mill.api.Task",
-    "def build_.package_$dependencies$#transitiveModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$soc$test$#resolvePublishDependency()mill.api.Task",
+    "def build_.package_$cpu$#bspCompileClassesPath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#recursiveRunModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#genIdeaInternalExt()mill.api.ModuleRef",
     "def build_.package_$soc$test$#compileModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#jvmWorker()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#bspTransitiveCompileClasspath(boolean)mill.api.Task",
-    "def build_.package_$soc$#showModuleDeps$default$1()boolean",
     "def build_.package_$soc$#jvmWorker()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#bspLocalRunClasspath(boolean)mill.api.Task",
-    "def build_.package_$dependencies$#resolvePublishDependency()mill.api.Task",
-    "def build_.package_$soc$#compileModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$test$#resolvePublishDependency()mill.api.Task",
+    "def build_.package_$soc$#showModuleDeps$default$1()boolean",
+    "def build_.package_$cpu$#sourcesFolders()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#transitiveCoursierProjects()mill.api.Task",
     "def build_.package_$soc$test$#transitiveCompileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$#coursierProject()mill.api.Task",
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$recBomModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#compileModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$recCompileModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#runModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#transitiveRunModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#bspJavaModule()scala.Function0",
-    "def build_.package_$soc$#bspLocalRunClasspath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#transitiveCompileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
+    "def build_.package_$soc$#moduleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#resolveRelativeToOut$default$2()scala.Function1",
-    "def build_.package_$dependencies$#resolveRelativeToOut$default$2()scala.Function1",
     "def build_.package_$soc$test$#mill$javalib$JavaModule$$recModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#bspLocalRunClasspath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$#sourcesFolders()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
-    "def build_.package_$soc$#moduleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$repositoriesTaskStable()mill.api.Task",
-    "def build_.package_$dependencies$#assemblyRules()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
+    "def build_.package_$soc$#bspLocalRunClasspath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
+    "def build_.package_$cpu$#genEclipseInternal()scala.Function0",
     "def build_.package_$soc$#repositoriesTask()mill.api.Task",
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$recModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#compileModuleDepsChecked()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#genEclipseInternal()scala.Function0",
-    "def build_.package_$dependencies$#moduleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#bspExt()mill.api.ModuleRef",
+    "def build_.package_$cpu$#processedDependencyManagement(scala.collection.immutable.Seq)scala.collection.immutable.Seq",
     "def build_.package_$soc$#sanitizeUri(mill.api.PathRef)java.lang.String",
     "def build_.package_$soc$#coursierDependency()coursier.core.Dependency",
-    "def build_.package_$dependencies$#recursiveModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$soc$#bspJvmBuildTargetTask()mill.api.Task",
-    "def build_.package_$dependencies$#genIdeaInternalExt()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#compileClassesPath()mill.javalib.UnresolvedPath$DestPath",
+    "def build_.package_$cpu$#coursierProject0()mill.api.Task",
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$recRunModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#bspLocalClasspath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#jvmWorker()mill.api.ModuleRef",
     "def build_.package_$soc$#transitiveCoursierProjects()mill.api.Task",
-    "def build_.package_$dependencies$#coursierDependency()coursier.core.Dependency",
-    "def build_.package_$soc$#coursierProject0()mill.api.Task",
+    "def build_.package_$soc$#bspJvmBuildTargetTask()mill.api.Task",
     "def build_.package_$soc$test$#bspBuildTargetData()mill.api.Task",
-    "def build_.package_$dependencies$#transitiveModuleRunModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#transitiveRunModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#coursierProject0()mill.api.Task",
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$super$jvmWorker()mill.api.ModuleRef",
     "def build_.package_$soc$#mvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task",
     "def build_.package_$soc$test$#repositoriesTask()mill.api.Task",
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$recCompileModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#bspCompileClasspath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#internalRepositories()mill.api.Task",
+    "def build_.package_$cpu$#transitiveModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#moduleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#mvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task",
     "def build_.package_$soc$#bspCompileClasspath(boolean)mill.api.Task",
-    "def build_.package_$soc$test$#mill$javalib$JavaModule$$repositoriesTaskStable()mill.api.Task",
+    "def build_.package_$soc$#compileClassesPath()mill.javalib.UnresolvedPath$DestPath",
     "def build_.package_$soc$#mill$javalib$JavaModule$$recRunModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#processedDependencyManagement(scala.collection.immutable.Seq)scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#mill$javalib$JavaModule$$recCompileModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#mill$javalib$JavaModule$$recRunModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$soc$#compileClassesPath()mill.javalib.UnresolvedPath$DestPath",
-    "def build_.package_$dependencies$#internalDependenciesRepository()mill.api.Task",
-    "def build_.package_$dependencies$#recursiveRunModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#repositoriesTask()mill.api.Task",
-    "def build_.package_$dependencies$#bomModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$super$jvmWorker()mill.api.ModuleRef",
+    "def build_.package_$soc$test$#mill$javalib$JavaModule$$repositoriesTaskStable()mill.api.Task",
+    "def build_.package_$cpu$#bspJavaModule()scala.Function0",
+    "def build_.package_$cpu$#coursierDependency()coursier.core.Dependency",
+    "def build_.package_$cpu$#transitiveRunModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#mill$javalib$JavaModule$$repositoriesTaskStable()mill.api.Task",
+    "def build_.package_$cpu$#sanitizeUri(os.Path)java.lang.String",
+    "def build_.package_$cpu$#compileModuleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#bomModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#bspCompileClassesPath(boolean)mill.api.Task",
-    "def build_.package_$soc$#resolveRelativeToOut(mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath",
     "def build_.package_$soc$#runModuleDepsChecked()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#coursierProject0()mill.api.Task",
-    "def build_.package_$dependencies$#showModuleDeps$default$1()boolean",
+    "def build_.package_$cpu$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
+    "def build_.package_$soc$#resolveRelativeToOut(mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath",
+    "def build_.package_$cpu$#internalDependenciesRepository()mill.api.Task",
+    "def build_.package_$cpu$#sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result",
     "def build_.package_$soc$test$#moduleDepsChecked()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$#genIdeaInternalExt()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#internalRepositories()mill.api.Task",
-    "def build_.package_$dependencies$#bomModuleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#resolvePublishDependency()mill.api.Task",
     "def build_.package_$soc$#mill$javalib$JavaModule$$recCompileModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#bspExt()mill.api.ModuleRef",
     "def build_.package_$soc$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
-    "def build_.package_$soc$#resolvePublishDependency()mill.api.Task",
-    "def build_.package_$soc$#moduleDepsChecked()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#sources$$anonfun$1$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result",
+    "def build_.package_$cpu$#compileClassesPath()mill.javalib.UnresolvedPath$DestPath",
+    "def build_.package_$cpu$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$test$#runModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#bspJavaModule()scala.Function0",
+    "def build_.package_$soc$#moduleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#resolvePublishDependency()mill.api.Task",
     "def build_.package_$soc$test$#showModuleDeps$default$1()boolean",
     "def build_.package_$soc$test$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
-    "def build_.package_$dependencies$#bspJvmBuildTargetTask()mill.api.Task",
-    "def build_.package_$dependencies$#bspJavaModule()scala.Function0",
-    "def build_.package_$soc$test$#bspTransitiveCompileClasspath(boolean)mill.api.Task",
-    "def build_.package_$dependencies$#allBomDeps()mill.api.Task",
     "def build_.package_$soc$test$#mill$javalib$JavaModule$$super$jvmWorker()mill.api.ModuleRef",
+    "def build_.package_$soc$test$#bspTransitiveCompileClasspath(boolean)mill.api.Task",
     "def build_.package_$soc$test$#bomModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$soc$test$#resolveRelativeToOut(mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath",
     "def build_.package_$soc$test$#runModuleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#allBomDeps()mill.api.Task",
     "def build_.package_$soc$test$#mvnDepsTree(mill.javalib.MvnDepsTreeArgs)mill.api.Task",
     "def build_.package_$soc$#transitiveCompileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$#bspTransitiveCompileClasspath(boolean)mill.api.Task",
+    "def build_.package_$soc$test$#resolveRelativeToOut(mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath",
     "def build_.package_$soc$test$#internalDependenciesRepository()mill.api.Task",
-    "def build_.package_$soc$#allBomDeps()mill.api.Task",
-    "def build_.package_$dependencies$#resolveRelativeToOut(mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath",
-    "def build_.package_$dependencies$#bspBuildTargetData()mill.api.Task",
-    "def build_.package_$dependencies$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$#genIdeaInternal()scala.Function0",
     "def build_.package_$soc$test$#allBomDeps()mill.api.Task",
-    "def build_.package_$soc$test$#recursiveModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$soc$test$#sanitizeUri(mill.api.PathRef)java.lang.String",
-    "def build_.package_$soc$#bspExt()mill.api.ModuleRef",
     "def build_.package_$soc$#processedDependencyManagement(scala.collection.immutable.Seq)scala.collection.immutable.Seq",
+    "def build_.package_$soc$test$#recursiveModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#bspExt()mill.api.ModuleRef",
     "def build_.package_$soc$test$#assemblyRules()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#genEclipseInternalExt()mill.api.ModuleRef",
+    "def build_.package_$soc$test$#sanitizeUri(mill.api.PathRef)java.lang.String",
     "def build_.package_$soc$test$#genIdeaInternalExt()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#compileModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#sourcesFolders()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#resolveRelativeToOut(mill.api.Task$Named,scala.Function1)mill.javalib.UnresolvedPath$DestPath",
+    "def build_.package_$cpu$#transitiveModuleRunModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#showModuleDeps$default$1()boolean",
     "def build_.package_$soc$#bomModuleDepsChecked()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#genIdeaInternal()scala.Function0",
-    "def build_.package_$dependencies$#transitiveCoursierProjects()mill.api.Task",
-    "def build_.package_$dependencies$#bspLocalClasspath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#recursiveModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#coursierProject()mill.api.Task",
     "def build_.package_$soc$test$#processedDependencyManagement(scala.collection.immutable.Seq)scala.collection.immutable.Seq",
-    "def build_.package_$soc$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
     "def build_.package_$soc$#transitiveRunModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
     "def build_.package_$soc$test$#bspLocalRunClasspath(boolean)mill.api.Task",
-    "def build_.package_$soc$#mill$javalib$JavaModule$$recBomModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#mill$javalib$JavaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
+    "def build_.package_$cpu$#repositoriesTask()mill.api.Task",
+    "def build_.package_$soc$test$#sanitizeUri(java.lang.String)java.lang.String",
+    "def build_.package_$soc$#mill$javalib$JavaModule$$recBomModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$test$#coursierDependency()coursier.core.Dependency",
+    "def build_.package_$soc$#recursiveModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#bspJvmBuildTargetTask()mill.api.Task",
     "def build_.package_$soc$#mill$javalib$JavaModule$$super$jvmWorker()mill.api.ModuleRef",
     "def build_.package_$soc$test$#jvmWorker()mill.api.ModuleRef",
-    "def build_.package_$soc$test$#sanitizeUri(java.lang.String)java.lang.String",
-    "def build_.package_$dependencies$#sanitizeUri(java.lang.String)java.lang.String",
-    "def build_.package_$soc$test$#coursierDependency()coursier.core.Dependency",
-    "def build_.package_$dependencies$#genEclipseInternalExt()mill.api.ModuleRef",
-    "def build_.package_$soc$#recursiveModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#mill$javalib$JavaModule$$recBomModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#transitiveCompileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
+    "def build_.package_$cpu$#bspTransitiveCompileClasspath(boolean)mill.api.Task",
     "def build_.package_$soc$#internalRepositories()mill.api.Task",
     "def build_.package_$soc$#genEclipseInternal()scala.Function0",
-    "def build_.package_$soc$#mill$javalib$JavaModule$$recModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#transitiveModuleRunModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#runModuleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#resolveRelativeToOut$default$2()scala.Function1",
+    "def build_.package_$soc$#mill$javalib$JavaModule$$recModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#genEclipseInternalExt()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#coursierProject()mill.api.Task",
     "def build_.package_$soc$#bspLocalClasspath(boolean)mill.api.Task",
     "def build_.package_$soc$test$#sanitizeUri(os.Path)java.lang.String",
     "def build_.package_$soc$#genEclipseInternalExt()mill.api.ModuleRef",
     "def build_.package_$soc$#transitiveModuleRunModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#compileModuleDepsChecked()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#compileModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#bspBuildTargetData()mill.api.Task",
     "def build_.package_$soc$test$#bspBuildTargetCompile(boolean)mill.api.Task",
-    "def build_.package_$dependencies$#sanitizeUri(mill.api.PathRef)java.lang.String",
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$recRunModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#sources$$anonfun$1$$anonfun$1$$anonfun$1(os.FilePath)mill.api.PathRef",
+    "def build_.package_$cpu$#genIdeaInternal()scala.Function0",
+    "def build_.package_$cpu$#assemblyRules()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$test$#genIdeaInternal()scala.Function0",
     "def build_.package_$soc$#mill$javalib$JavaModule$$repositoriesTaskStable()mill.api.Task",
     "def build_.package_$soc$test$#internalRepositories()mill.api.Task",
-    "def build_.package_$dependencies$#runModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#transitiveModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#mill$javalib$JavaModule$$recBomModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#assemblyRules()scala.collection.immutable.Seq",
-    "def build_.package_$soc$#sanitizeUri(os.Path)java.lang.String",
     "def build_.package_$soc$#bspBuildTargetData()mill.api.Task",
+    "def build_.package_$soc$#sanitizeUri(os.Path)java.lang.String",
     "def build_.package_$soc$test$#coursierProject0()mill.api.Task",
+    "def build_.package_$cpu$#bspCompileClasspath(boolean)mill.api.Task",
     "def build_.package_$soc$test$#bspLocalClasspath(boolean)mill.api.Task",
     "def build_.package_$soc$test$#transitiveCoursierProjects()mill.api.Task",
     "def build_.package_$soc$test$#bspJvmBuildTargetTask()mill.api.Task",
-    "def build_.package_$dependencies$#bspExt()mill.api.ModuleRef",
+    "def build_.package_$cpu$#sanitizeUri(mill.api.PathRef)java.lang.String",
     "def build_.package_$soc$#mill$javalib$JavaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
+    "def build_.package_$cpu$#bomModuleDepsChecked()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#moduleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#recursiveRunModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#bspCompileClassesPath(boolean)mill.api.Task",
     "def build_.package_$soc$#resolveRelativeToOut$default$2()scala.Function1",
     "def build_.package_$soc$#recursiveRunModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#bspBuildTargetCompile(boolean)mill.api.Task",
     "def build_.package_$soc$test$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#bomModuleDepsChecked()scala.collection.immutable.Seq",
-    "def build_.package_$soc$#bomModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#coursierProject()mill.api.Task",
-    "def build_.package_$dependencies$#genEclipseInternal()scala.Function0",
     "def build_.package_$soc$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
-    "def build_.package_$dependencies$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$soc$test$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
+    "def build_.package_$cpu$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#bomModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#sanitizeUri(java.lang.String)java.lang.String",
     "def build_.package_$soc$#internalDependenciesRepository()mill.api.Task",
     "def build_.package_$soc$test$#transitiveModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#runModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#bspCompileClasspath(boolean)mill.api.Task",
+    "def build_.package_$cpu$#allBomDeps()mill.api.Task",
+    "def build_.package_$soc$test$#showMvnDepsTree$default$1()mill.javalib.MvnDepsTreeArgs",
     "external mill.javalib.TestModule$JavaModuleBase",
     "external mill.javalib.GenIdeaModule",
     "external mill.javalib.AssemblyModule",
@@ -8039,71 +8039,71 @@
     "def build_.package_$soc$#run$default$1()mill.api.Task",
     "def build_.package_$soc$#runBackgroundLogToConsole()boolean",
     "def build_.package_$soc$test$#launcher0()mill.api.Task",
-    "def build_.package_$dependencies$#runBackgroundTask$default$2()mill.api.Task",
-    "def build_.package_$dependencies$#runLocalTask(mill.api.Task,mill.api.Task)mill.api.Task",
+    "def build_.package_$cpu$#mill$javalib$RunModule$$bspExt()mill.api.ModuleRef",
     "def build_.package_$soc$test$#runForkedTask$default$2()mill.api.Task",
-    "def build_.package_$soc$#launcher0()mill.api.Task",
-    "def build_.package_$dependencies$#runLocal$default$1()mill.api.Task",
+    "def build_.package_$cpu$#classgraphWorkerModule()mill.api.ModuleRef",
     "def build_.package_$soc$#runLocal$default$1()mill.api.Task",
-    "def build_.package_$dependencies$#runForkedTask$default$2()mill.api.Task",
+    "def build_.package_$soc$#launcher0()mill.api.Task",
+    "def build_.package_$cpu$#launcher0()mill.api.Task",
+    "def build_.package_$cpu$#runLocalTask(mill.api.Task,mill.api.Task)mill.api.Task",
     "def build_.package_$soc$test$#runLocalTask(mill.api.Task,mill.api.Task)mill.api.Task",
+    "def build_.package_$cpu$#runForkedTask(mill.api.Task,mill.api.Task)mill.api.Task",
     "def build_.package_$soc$#runBackgroundTask(mill.api.Task,mill.api.Task)mill.api.Task",
     "def build_.package_$soc$test$#runLocal$default$1()mill.api.Task",
-    "def build_.package_$dependencies$#runLocalTask$default$2()mill.api.Task",
-    "def build_.package_$soc$#runForkedTask$default$2()mill.api.Task",
+    "def build_.package_$cpu$#runLocalTask$default$2()mill.api.Task",
     "def build_.package_$soc$test$#run$default$1()mill.api.Task",
-    "def build_.package_$dependencies$#runForkedTask(mill.api.Task,mill.api.Task)mill.api.Task",
-    "def build_.package_$dependencies$#run$default$1()mill.api.Task",
+    "def build_.package_$cpu$#runForkedTask$default$2()mill.api.Task",
+    "def build_.package_$soc$#runForkedTask$default$2()mill.api.Task",
+    "def build_.package_$cpu$#runLocal$default$1()mill.api.Task",
+    "def build_.package_$cpu$#runBackgroundLogToConsole()boolean",
     "def build_.package_$soc$test$#runner()mill.api.Task",
     "def build_.package_$soc$test$#runForkedTask(mill.api.Task,mill.api.Task)mill.api.Task",
+    "def build_.package_$cpu$#runBackgroundTask$default$2()mill.api.Task",
     "def build_.package_$soc$test$#classgraphWorkerModule()mill.api.ModuleRef",
     "def build_.package_$soc$#runner()mill.api.Task",
     "def build_.package_$soc$#runLocalTask$default$2()mill.api.Task",
     "def build_.package_$soc$test$#runLocalTask$default$2()mill.api.Task",
+    "def build_.package_$cpu$#runner()mill.api.Task",
     "def build_.package_$soc$#runBackgroundTask$default$2()mill.api.Task",
-    "def build_.package_$dependencies$#runBackgroundTask(mill.api.Task,mill.api.Task)mill.api.Task",
-    "def build_.package_$dependencies$#mill$javalib$RunModule$$bspExt()mill.api.ModuleRef",
     "def build_.package_$soc$test$#runBackgroundLogToConsole()boolean",
     "def build_.package_$soc$#mill$javalib$RunModule$$bspExt()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#launcher0()mill.api.Task",
     "def build_.package_$soc$test$#mill$javalib$RunModule$$bspExt()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#classgraphWorkerModule()mill.api.ModuleRef",
     "def build_.package_$soc$test$#runBackgroundTask$default$2()mill.api.Task",
     "def build_.package_$soc$#runLocalTask(mill.api.Task,mill.api.Task)mill.api.Task",
-    "def build_.package_$dependencies$#runBackgroundLogToConsole()boolean",
-    "def build_.package_$dependencies$#runner()mill.api.Task",
     "def build_.package_$soc$#classgraphWorkerModule()mill.api.ModuleRef",
+    "def build_.package_$cpu$#runBackgroundTask(mill.api.Task,mill.api.Task)mill.api.Task",
     "def build_.package_$soc$#runForkedTask(mill.api.Task,mill.api.Task)mill.api.Task",
     "def build_.package_$soc$test$#runBackgroundTask(mill.api.Task,mill.api.Task)mill.api.Task",
+    "def build_.package_$cpu$#run$default$1()mill.api.Task",
     "external mill.api.daemon.internal.RunModuleApi",
     "external mill.javalib.WithJvmWorkerModule",
     "external java.lang.Object"
   ],
   "external mill.javalib.SemanticDbJavaModule": [
     "def build_.package_$soc$#compileFor(mill.javalib.CompileFor)mill.api.Task",
-    "def build_.package_$dependencies$#moduleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#upstreamSemanticDbDatas()mill.api.Task",
-    "def build_.package_$dependencies$#jvmWorker()mill.api.ModuleRef",
+    "def build_.package_$cpu$#upstreamSemanticDbDatas()mill.api.Task",
     "def build_.package_$soc$#jvmWorker()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi",
-    "def build_.package_$soc$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#compileFor(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$#moduleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$soc$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
+    "def build_.package_$cpu$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$test$#compileFor(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#jvmWorker()mill.api.ModuleRef",
+    "def build_.package_$cpu$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi",
+    "def build_.package_$cpu$#moduleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#upstreamSemanticDbDatas()mill.api.Task",
-    "def build_.package_$dependencies$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
+    "def build_.package_$cpu$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$test$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$test$#bspBuildTargetCompileSemanticDb()mill.api.daemon.internal.TaskApi",
-    "def build_.package_$dependencies$#compileClasspathTask(mill.javalib.CompileFor)mill.api.Task",
     "def build_.package_$soc$test$#jvmWorker()mill.api.ModuleRef",
     "def build_.package_$soc$test$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$#upstreamSemanticDbDatas()mill.api.Task",
     "def build_.package_$soc$test$#moduleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$test$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
     "def build_.package_$soc$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
-    "def build_.package_$dependencies$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
-    "def build_.package_$dependencies$#compileFor(mill.javalib.CompileFor)mill.api.Task",
+    "def build_.package_$cpu$#transitiveModuleCompileModuleDeps()scala.collection.immutable.Seq",
     "external mill.javalib.WithJvmWorkerModule",
     "external java.lang.Object",
     "external mill.api.daemon.internal.SemanticDbJavaModuleApi"
@@ -8132,25 +8132,25 @@
     "external java.lang.Object"
   ],
   "external mill.javalib.WithJvmWorkerModule": [
-    "def build_.package_$dependencies$#jvmWorker()mill.api.ModuleRef",
     "def build_.package_$soc$#jvmWorker()mill.api.ModuleRef",
+    "def build_.package_$cpu$#jvmWorker()mill.api.ModuleRef",
     "def build_.package_$soc$test$#jvmWorker()mill.api.ModuleRef",
     "external mill.javalib.JavaHomeModule",
     "external java.lang.Object"
   ],
   "external mill.javalib.bsp.BspModule": [
-    "def build_.package_$dependencies$#bspDisplayName()java.lang.String",
+    "def build_.package_$cpu$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$#bspDisplayName()java.lang.String",
-    "def build_.package_$soc$test$#bspDisplayName0()java.lang.String",
     "def build_.package_$soc$test$#bspBuildTargetData()mill.api.Task",
+    "def build_.package_$soc$test$#bspDisplayName0()java.lang.String",
     "def build_.package_$soc$#bspDisplayName0()java.lang.String",
-    "def build_.package_$dependencies$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
-    "def build_.package_$dependencies$#bspBuildTargetData()mill.api.Task",
+    "def build_.package_$cpu$#bspDisplayName()java.lang.String",
+    "def build_.package_$cpu$#bspBuildTargetData()mill.api.Task",
     "def build_.package_$soc$test$#bspDisplayName()java.lang.String",
     "def build_.package_$soc$test$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$#bspBuildTargetData()mill.api.Task",
     "def build_.package_$soc$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
-    "def build_.package_$dependencies$#bspDisplayName0()java.lang.String",
+    "def build_.package_$cpu$#bspDisplayName0()java.lang.String",
     "external mill.api.Module",
     "external mill.api.daemon.internal.bsp.BspModuleApi",
     "external java.lang.Object"
@@ -8173,36 +8173,36 @@
     "external mill.javalib.MavenModule$MavenTests"
   ],
   "external mill.scalalib.ScalaModule": [
+    "def build_.package_$cpu$#genIdeaInternalExt()mill.api.ModuleRef",
     "def build_.package_$soc$test$#resolvePublishDependency()mill.api.Task",
     "def build_.package_$soc$#mill$scalalib$ScalaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
-    "def build_.package_$dependencies$#resolvePublishDependency()mill.api.Task",
     "def build_.package_$soc$test$#mill$scalalib$ScalaModule$$super$mapDependencies()mill.api.Task",
-    "def build_.package_$dependencies$#ammoniteMainClass()mill.api.Task",
+    "def build_.package_$cpu$#ammoniteMainClass()mill.api.Task",
+    "def build_.package_$cpu$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
+    "def build_.package_$cpu$#bspExt()mill.api.ModuleRef",
     "def build_.package_$soc$#bindDependency()mill.api.Task",
     "def build_.package_$soc$#mapDependencies()mill.api.Task",
-    "def build_.package_$dependencies$#genIdeaInternalExt()mill.api.ModuleRef",
     "def build_.package_$soc$test$#bspBuildTargetData()mill.api.Task",
-    "def build_.package_$dependencies$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$#genIdeaInternalExt()mill.api.ModuleRef",
+    "def build_.package_$cpu$#resolvePublishDependency()mill.api.Task",
     "def build_.package_$soc$test$#bspExt()mill.api.ModuleRef",
-    "def build_.package_$soc$#resolvePublishDependency()mill.api.Task",
     "def build_.package_$soc$test$#bindDependency()mill.api.Task",
+    "def build_.package_$soc$#resolvePublishDependency()mill.api.Task",
     "def build_.package_$soc$test$#mapDependencies()mill.api.Task",
-    "def build_.package_$dependencies$#bspBuildTargetData()mill.api.Task",
-    "def build_.package_$dependencies$#bindDependency()mill.api.Task",
+    "def build_.package_$cpu$#mill$scalalib$ScalaModule$$super$mapDependencies()mill.api.Task",
     "def build_.package_$soc$#bspExt()mill.api.ModuleRef",
     "def build_.package_$soc$test$#genIdeaInternalExt()mill.api.ModuleRef",
-    "def build_.package_$dependencies$#mill$scalalib$ScalaModule$$super$mapDependencies()mill.api.Task",
-    "def build_.package_$dependencies$#mill$scalalib$ScalaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
+    "def build_.package_$cpu$#mapDependencies()mill.api.Task",
     "def build_.package_$soc$#mill$scalalib$ScalaModule$$super$mapDependencies()mill.api.Task",
     "def build_.package_$soc$#ammoniteMainClass()mill.api.Task",
+    "def build_.package_$cpu$#bspBuildTargetData()mill.api.Task",
     "def build_.package_$soc$test$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$test$#mill$scalalib$ScalaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
+    "def build_.package_$cpu$#bindDependency()mill.api.Task",
     "def build_.package_$soc$#bspBuildTargetData()mill.api.Task",
-    "def build_.package_$dependencies$#bspExt()mill.api.ModuleRef",
-    "def build_.package_$soc$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
+    "def build_.package_$cpu$#mill$scalalib$ScalaModule$$super$bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "def build_.package_$soc$test$#ammoniteMainClass()mill.api.Task",
-    "def build_.package_$dependencies$#mapDependencies()mill.api.Task",
+    "def build_.package_$soc$#bspBuildTarget()mill.api.daemon.internal.bsp.BspBuildTarget",
     "external mill.javalib.JavaModule",
     "external mill.api.daemon.internal.ScalaModuleApi",
     "external mill.javalib.TestModule$ScalaModuleBase",

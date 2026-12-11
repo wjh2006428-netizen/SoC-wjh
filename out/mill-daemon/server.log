@@ -1,0 +1,21 @@
+pid:3093 2026-12-11T10:40:58.293435309 [t3] running server in /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon
+pid:3093 2026-12-11T10:40:58.305498913 [t3] acceptTimeout=Some(30 minutes)
+pid:3093 2026-12-11T10:40:58.31240251 [t3] server file locked
+pid:3093 2026-12-11T10:40:58.355845332 [t3] listening on port 45391
+pid:3093 2026-12-11T10:40:58.359581693 [t3] handling run for Socket[addr=/127.0.0.1,port=38924,localport=45391]
+pid:3093 2026-12-11T10:40:58.363414142 [t37] prepareConnection Socket[addr=/127.0.0.1,port=38924,localport=45391]
+pid:3093 2026-12-11T10:40:58.366193367 [t37] 1 active connections
+pid:3093 2026-12-11T10:40:58.370233694 [t38] handleConnection: starting RPC server
+pid:3093 2026-12-11T10:40:58.3897997 [t38] handleConnection: running RPC server
+pid:3093 2026-12-11T10:40:58.390979774 [t38] [MillDaemon-Socket[addr=/127.0.0.1,port=38924,localport=45391]] Initializing Mill RPC server... Waiting for the `initialize` message.
+pid:3093 2026-12-11T10:40:58.460589392 [t38] [MillDaemon-Socket[addr=/127.0.0.1,port=38924,localport=45391]] Initialized, waiting for messages.
+pid:3093 2026-12-11T10:40:59.031296462 [t38] [MillDaemon-Socket[addr=/127.0.0.1,port=38924,localport=45391]] Transport wire broken.
+pid:3093 2026-12-11T10:40:59.031813277 [t38] handleConnection: RPC server finished normally, exitCode=1
+pid:3093 2026-12-11T10:40:59.034331494 [t37] done=true, idle=true, lastClientAlive=true
+pid:3093 2026-12-11T10:40:59.037123188 [t37] 0 active connections
+pid:3093 2026-12-11T11:10:59.044400106 [t36] shutting down due inactivity
+pid:3093 2026-12-11T11:10:59.091546047 [t3] removing /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/socketPort
+pid:3093 2026-12-11T11:10:59.092498402 [t3] removed /home/wjh_mamaa/digital-ic-proj/ysyx_learning/out/mill-daemon/socketPort
+pid:3093 2026-12-11T11:10:59.093037762 [t3] releasing daemonLock
+pid:3093 2026-12-11T11:10:59.109763704 [t3] daemonLock released
+pid:3093 2026-12-11T11:10:59.110332797 [t3] exiting server

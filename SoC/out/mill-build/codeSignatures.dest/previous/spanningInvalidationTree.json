@@ -1,12 +1,1 @@
-{
-  "def build_.package_.build_$package_$soc$test$$$_$mvnDeps$$anonfun$2$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": {
-    "call build_.package_.build_$package_$soc$test$$$_$mvnDeps$$anonfun$2$$anonfun$1(scala.collection.immutable.Seq,mill.api.TaskCtx)mill.api.daemon.Result": {
-      "def build_.package_$soc$test$#mvnDeps$$anonfun$2()mill.api.Task$Simple": {
-        "call build_.package_$soc$test$!mvnDeps$$anonfun$2()mill.api.Task$Simple": {
-          "def build_.package_$soc$test$#mvnDeps()mill.api.Task$Simple": {}
-        }
-      },
-      "def build_.package_$soc$test$.$deserializeLambda$(java.lang.invoke.SerializedLambda)java.lang.Object": {}
-    }
-  }
-}
+{}
