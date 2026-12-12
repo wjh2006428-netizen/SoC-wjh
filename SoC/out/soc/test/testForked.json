@@ -1,15 +1,15 @@
 {
     "value": {
-        "msg": "\u001b[36mRun completed in 3 seconds, 662 milliseconds.\u001b[0m\n\u001b[36mTotal number of tests run: 1\u001b[0m\n\u001b[36mSuites: completed 1, aborted 0\u001b[0m\n\u001b[36mTests: succeeded 1, failed 0, canceled 0, ignored 0, pending 0\u001b[0m\n\u001b[32mAll tests passed.\u001b[0m",
+        "msg": "\u001b[36mRun completed in 3 seconds, 480 milliseconds.\u001b[0m\n\u001b[36mTotal number of tests run: 1\u001b[0m\n\u001b[36mSuites: completed 1, aborted 0\u001b[0m\n\u001b[36mTests: succeeded 1, failed 0, canceled 0, ignored 0, pending 0\u001b[0m\n\u001b[32mAll tests passed.\u001b[0m",
         "results": [
             {
                 "fullyQualifiedName": "maincode.SoCTest",
                 "selector": "SoC should 正确执行 3 + 5 = 8",
-                "duration": 3508,
+                "duration": 3322,
                 "status": "Success"
             }
         ]
     },
-    "valueHash": 549711016,
-    "inputsHash": -1164757534
+    "valueHash": -520788688,
+    "inputsHash": -1848894154
 }

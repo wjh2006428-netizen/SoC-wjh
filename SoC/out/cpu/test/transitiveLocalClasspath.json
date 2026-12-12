@@ -1,0 +1,9 @@
+{
+    "value": [
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/compile-resources",
+        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/resources",
+        "ref:v0:cd2fc630:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/compile.dest/classes"
+    ],
+    "valueHash": -253612492,
+    "inputsHash": 934536982
+}

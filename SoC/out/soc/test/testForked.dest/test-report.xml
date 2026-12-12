@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<testsuites tests="1" failures="0" errors="0" skipped="0" time="3.508">
-        <testsuite name="maincode.SoCTest" tests="1" failures="0" errors="0" skipped="0" time="3.508" timestamp="2026-12-11T02:42:42">
+<testsuites tests="1" failures="0" errors="0" skipped="0" time="3.322">
+        <testsuite name="maincode.SoCTest" tests="1" failures="0" errors="0" skipped="0" time="3.322" timestamp="2026-12-11T16:26:24">
         <properties>
         
       </properties>
-        <testcase classname="maincode.SoCTest" name="SoC should 正确执行 3 + 5 = 8" time="3.508">
+        <testcase classname="maincode.SoCTest" name="SoC should 正确执行 3 + 5 = 8" time="3.322">
           
         </testcase>
       </testsuite>

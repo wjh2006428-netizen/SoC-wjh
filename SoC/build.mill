@@ -23,6 +23,13 @@ object cpu extends ChiselBase {
   override def sources = Task.Sources { 
     moduleDir / "src" 
   }
+  object test extends ScalaTests with TestModule.ScalaTest {
+    override def mvnDeps = cpu.mvnDeps() ++ Seq(
+      mvn"org.scalatest::scalatest:3.2.19"
+    )
+    override def scalacPluginMvnDeps = cpu.scalacPluginMvnDeps()
+    def testFramework = "org.scalatest.tools.Framework"
+  }
 }
 object soc extends SbtModule with ChiselBase {
   override def moduleDeps = super.moduleDeps ++ Seq(cpu)

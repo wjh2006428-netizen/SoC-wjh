@@ -1,2 +1,9 @@
-[0m[[0m[0minfo[0m] [0m[0mcompiling 1 Scala source to /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/compile.dest/classes ...[0m
-[0m[[0m[0minfo[0m] [0m[0mdone compiling[0m
+[info] compiling 7 Scala sources to /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/compile.dest/classes ...
+[info] /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/src/MEM.scala:1:1: 
+[info] Found names but no class, trait or object is defined in the compilation unit.
+[info] The incremental compiler cannot record the dependency information in such case.
+[info] Some errors like unused import referring to a non-existent class might not be reported.
+[info]     
+[info] package cpu
+[info] ^
+[info] done compiling

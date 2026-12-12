@@ -1,3 +1,7 @@
+package cpu
+import chisel3._
+import chisel3.util._
+
 class read_interface(var data_width: Int, var addr_width: Int) extends Bundle {
   val data = Flipped(Decoupled(UInt(data_width.W)))
   val addr = Decoupled(UInt(addr_width.W))

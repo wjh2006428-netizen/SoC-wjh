@@ -1,1096 +1,769 @@
 [
   {
-    "label": "soc.test.runClasspath.super.RunModule",
-    "millis": 38,
+    "label": "cpu.test.scalaTestStyles",
+    "millis": 74,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 880191584
-  },
-  {
-    "label": "soc.test.testFramework",
-    "millis": 38,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 424107268
-  },
-  {
-    "label": "mill.javalib.JvmWorkerModule.checkGradleModules",
-    "millis": 37,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1308656005
-  },
-  {
-    "label": "cpu.mandatoryMvnDeps.super.javalib.JavaModule",
-    "millis": 37,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1525634371
-  },
-  {
-    "label": "soc.test.scalaTestStyles",
-    "millis": 37,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 59954688
-  },
-  {
-    "label": "soc.test.compileMvnDeps",
-    "millis": 37,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1035552769
-  },
-  {
-    "label": "soc.test.mvnDeps.super.mill.javalib.JavaModule",
-    "millis": 37,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -903982933
-  },
-  {
-    "label": "mill.javalib.JvmWorkerModule.repositories",
-    "millis": 37,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1308656005
-  },
-  {
-    "label": "cpu.transitiveCoursierProjects",
-    "millis": 37,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 581062653
-  },
-  {
-    "label": "cpu.platformSuffix",
-    "millis": 37,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -255970758
-  },
-  {
-    "label": "soc.test.depManagement.super.JavaModule",
-    "millis": 39,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1939619794
-  },
-  {
-    "label": "soc.test.mandatoryMvnDeps.super.javalib.JavaModule",
-    "millis": 38,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1217579727
-  },
-  {
-    "label": "soc.test.scalaTestVersion",
-    "millis": 38,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1861661953
-  },
-  {
-    "label": "soc.test.bomMvnDeps.super.JavaModule",
-    "millis": 38,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1244263757
-  },
-  {
-    "label": "soc.depManagement",
-    "millis": 38,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -521684637
+    "inputsHash": -2044321739
   },
   {
     "label": "cpu.runMvnDeps",
-    "millis": 0,
+    "millis": 76,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -144614732
+    "inputsHash": -460249342
   },
   {
-    "label": "cpu.scalaVersion",
-    "millis": 40,
+    "label": "cpu.test.testFramework",
+    "millis": 75,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 619343837
-  },
-  {
-    "label": "soc.mandatoryMvnDeps.super.javalib.JavaModule",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1327373924
-  },
-  {
-    "label": "soc.runMvnDeps",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -754590945
-  },
-  {
-    "label": "soc.compileMvnDeps",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1763239273
-  },
-  {
-    "label": "soc.test.forkArgs",
-    "millis": 41,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 97891791
-  },
-  {
-    "label": "cpu.mvnDeps.super.mill.javalib.JavaModule",
-    "millis": 41,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1030486229
-  },
-  {
-    "label": "soc.test.platformSuffix",
-    "millis": 42,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -412865264
-  },
-  {
-    "label": "soc.test.runMvnDeps",
-    "millis": 41,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1018738588
-  },
-  {
-    "label": "soc.runUseArgsFile",
-    "millis": 41,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1231892691
-  },
-  {
-    "label": "soc.scalaVersion",
-    "millis": 42,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1252899321
-  },
-  {
-    "label": "soc.bomMvnDeps",
-    "millis": 42,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1089502685
-  },
-  {
-    "label": "cpu.javacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1916633257
-  },
-  {
-    "label": "cpu.bomMvnDeps",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1690721378
-  },
-  {
-    "label": "cpu.compileMvnDeps",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 2013599184
+    "inputsHash": -259760578
   },
   {
     "label": "cpu.depManagement",
-    "millis": 0,
+    "millis": 73,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 1083077351
+    "inputsHash": 1699407984
   },
   {
-    "label": "soc.platformSuffix",
-    "millis": 2,
+    "label": "cpu.mvnDeps.super.mill.javalib.JavaModule",
+    "millis": 78,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -1954449866
+    "inputsHash": -81219860
   },
   {
-    "label": "cpu.generatedSources",
-    "millis": 0,
+    "label": "cpu.test.platformSuffix",
+    "millis": 74,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 932646661
+    "inputsHash": 21391106
   },
   {
-    "label": "cpu.localRunClasspath.super.RunModule",
-    "millis": 0,
+    "label": "cpu.platformSuffix",
+    "millis": 73,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 1397027730
+    "inputsHash": 2114223895
   },
   {
-    "label": "cpu.scalacPluginMvnDeps.super.mill.scalalib.ScalaModule",
-    "millis": 0,
+    "label": "cpu.transitiveCoursierProjects",
+    "millis": 72,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 936894063
+    "inputsHash": -2143172257
   },
   {
-    "label": "soc.mvnDeps.super.mill.javalib.JavaModule",
-    "millis": 0,
+    "label": "cpu.test.runClasspath.super.RunModule",
+    "millis": 74,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -1029531798
+    "inputsHash": 1062846552
+  },
+  {
+    "label": "cpu.test.scalaTestVersion",
+    "millis": 74,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 62506625
+  },
+  {
+    "label": "cpu.test.runMvnDeps",
+    "millis": 75,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -1400689152
+  },
+  {
+    "label": "cpu.test.bomMvnDeps.super.JavaModule",
+    "millis": 75,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -1835693692
+  },
+  {
+    "label": "cpu.test.compileMvnDeps",
+    "millis": 74,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 270972906
+  },
+  {
+    "label": "mill.javalib.JvmWorkerModule.checkGradleModules",
+    "millis": 72,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -1308656005
+  },
+  {
+    "label": "cpu.test.forkArgs",
+    "millis": 76,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -1035634723
+  },
+  {
+    "label": "cpu.bomMvnDeps",
+    "millis": 73,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 1957302679
+  },
+  {
+    "label": "cpu.test.depManagement.super.JavaModule",
+    "millis": 74,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -344987931
+  },
+  {
+    "label": "cpu.mandatoryMvnDeps.super.javalib.JavaModule",
+    "millis": 77,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -368342852
+  },
+  {
+    "label": "cpu.compileMvnDeps",
+    "millis": 75,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -1851973470
+  },
+  {
+    "label": "cpu.runUseArgsFile",
+    "millis": 75,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -478240677
+  },
+  {
+    "label": "cpu.scalaVersion",
+    "millis": 74,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 1361166276
+  },
+  {
+    "label": "cpu.test.mandatoryMvnDeps.super.javalib.JavaModule",
+    "millis": 74,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -946974110
+  },
+  {
+    "label": "cpu.javacOptions",
+    "millis": 1,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -853002203
   },
   {
     "label": "cpu.repositories",
-    "millis": 0,
+    "millis": 2,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 48426697
-  },
-  {
-    "label": "cpu.jvmId",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -874332506
-  },
-  {
-    "label": "soc.test.checkGradleModules",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -631464304
-  },
-  {
-    "label": "cpu.jvmIndexVersion",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1006792753
-  },
-  {
-    "label": "cpu.unmanagedClasspath",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1658550374
-  },
-  {
-    "label": "cpu.mandatoryScalacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 5495639
+    "inputsHash": -322042953
   },
   {
     "label": "cpu.mandatoryJavacOptions",
-    "millis": 3,
+    "millis": 0,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -459640604
+    "inputsHash": -361375962
+  },
+  {
+    "label": "mill.javalib.JvmWorkerModule.repositories",
+    "millis": 81,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -1308656005
   },
   {
     "label": "cpu.checkGradleModules",
-    "millis": 0,
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 1483947490
+    "inputsHash": -60808018
+  },
+  {
+    "label": "cpu.localRunClasspath.super.RunModule",
+    "millis": 1,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 1188676527
+  },
+  {
+    "label": "cpu.jvmIndexVersion",
+    "millis": 2,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 1490332105
   },
   {
     "label": "cpu.scalacOptions.super.mill.scalalib.ScalaModule",
-    "millis": 6,
+    "millis": 2,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 1562565214
-  },
-  {
-    "label": "soc.localRunClasspath.super.RunModule",
-    "millis": 4,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 467266153
-  },
-  {
-    "label": "soc.unmanagedClasspath",
-    "millis": 4,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 93186376
-  },
-  {
-    "label": "cpu.zincIncrementalCompilation",
-    "millis": 6,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -618857547
+    "inputsHash": 462948042
   },
   {
     "label": "cpu.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule",
+    "millis": 3,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -2005097583
+  },
+  {
+    "label": "cpu.zincIncrementalCompilation",
+    "millis": 3,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 901456715
+  },
+  {
+    "label": "cpu.jvmId",
+    "millis": 4,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 1762589512
+  },
+  {
+    "label": "cpu.generatedSources",
+    "millis": 1,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -1185748360
+  },
+  {
+    "label": "cpu.test.checkGradleModules",
     "millis": 6,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -813938244
+    "inputsHash": -584059793
   },
   {
-    "label": "soc.repositories",
-    "millis": 7,
+    "label": "cpu.unmanagedClasspath",
+    "millis": 6,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -1132707407
-  },
-  {
-    "label": "soc.javacOptions",
-    "millis": 7,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1479465286
+    "inputsHash": -346671994
   },
   {
     "label": "cpu.upstreamCompileOutput",
-    "millis": 7,
+    "millis": 8,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -997539321
+    "inputsHash": -1086066551
   },
   {
-    "label": "soc.checkGradleModules",
+    "label": "cpu.test.mandatoryJavacOptions",
     "millis": 1,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -1913519509
+    "inputsHash": 1515868647
   },
   {
-    "label": "soc.scalacOptions.super.mill.scalalib.ScalaModule",
+    "label": "cpu.mandatoryScalacOptions",
+    "millis": 5,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -757545910
+  },
+  {
+    "label": "cpu.test.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule",
+    "millis": 1,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 619939973
+  },
+  {
+    "label": "cpu.scalacPluginMvnDeps.super.mill.scalalib.ScalaModule",
+    "millis": 3,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -1566571670
+  },
+  {
+    "label": "cpu.test.unmanagedClasspath",
     "millis": 2,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -1110781246
+    "inputsHash": -1626262783
   },
   {
-    "label": "soc.zincIncrementalCompilation",
+    "label": "cpu.test.generatedSources",
+    "millis": 4,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": -2044012167
+  },
+  {
+    "label": "cpu.test.localRunClasspath.super.RunModule",
     "millis": 2,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 1393577826
+    "inputsHash": -354861610
   },
   {
-    "label": "soc.jvmId",
-    "millis": 0,
+    "label": "cpu.test.zincIncrementalCompilation",
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -102823367
+    "inputsHash": -1209553214
   },
   {
-    "label": "soc.scalacPluginMvnDeps.super.mill.scalalib.ScalaModule",
+    "label": "cpu.test.artifactTypes",
+    "millis": 21,
+    "cached": true,
+    "valueHashChanged": false,
+    "inputsHash": 868656256
+  },
+  {
+    "label": "cpu.test.forkWorkingDir",
     "millis": 2,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 761485389
+    "inputsHash": -743473850
   },
   {
     "label": "cpu.artifactTypes",
-    "millis": 9,
+    "millis": 14,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -1079879130
+    "inputsHash": -729879975
   },
   {
-    "label": "soc.test.artifactTypes",
-    "millis": 11,
+    "label": "cpu.test.testReportXml",
+    "millis": 6,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -755013021
+    "inputsHash": -1218440659
   },
   {
-    "label": "soc.mandatoryScalacOptions",
-    "millis": 3,
+    "label": "cpu.test.testParallelism",
+    "millis": 8,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -411782229
+    "inputsHash": -2005295141
   },
   {
-    "label": "soc.mandatoryJavacOptions",
-    "millis": 0,
+    "label": "cpu.test.forkEnv",
+    "millis": 12,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -2084713118
+    "inputsHash": -668234942
   },
   {
-    "label": "soc.generatedSources",
-    "millis": 1,
+    "label": "cpu.test.mandatoryScalacOptions.super.ScalaModule",
+    "millis": 12,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": -613501624
+    "inputsHash": 1190439118
   },
   {
-    "label": "soc.jvmIndexVersion",
-    "millis": 1,
+    "label": "cpu.test.testSandboxWorkingDir",
+    "millis": 13,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 529168436
+    "inputsHash": 798459418
   },
   {
-    "label": "soc.test.localRunClasspath.super.RunModule",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 353964887
-  },
-  {
-    "label": "soc.artifactTypes",
-    "millis": 3,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1056785459
-  },
-  {
-    "label": "soc.test.unmanagedClasspath",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 759933504
-  },
-  {
-    "label": "soc.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule",
+    "label": "cpu.test.propagateEnv",
     "millis": 2,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 1443415377
-  },
-  {
-    "label": "soc.test.mandatoryJavacOptions",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1721314872
-  },
-  {
-    "label": "soc.test.zincIncrementalCompilation",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1529392944
-  },
-  {
-    "label": "soc.test.mandatoryScalacOptions.super.ScalaModule",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -2070817760
-  },
-  {
-    "label": "soc.test.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -383415297
-  },
-  {
-    "label": "soc.test.forkWorkingDir",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1040684098
-  },
-  {
-    "label": "soc.test.generatedSources",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1024720623
-  },
-  {
-    "label": "soc.test.testReportXml",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 1603551248
-  },
-  {
-    "label": "soc.test.propagateEnv",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -45169632
-  },
-  {
-    "label": "soc.test.testParallelism",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -1018791178
-  },
-  {
-    "label": "soc.test.testSandboxWorkingDir",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": -53868381
-  },
-  {
-    "label": "soc.test.forkEnv",
-    "millis": 3,
-    "cached": true,
-    "valueHashChanged": false,
-    "inputsHash": 112615819
-  },
-  {
-    "label": "soc.test.scalaVersion",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.scalaVersion"
-    ],
-    "inputsHash": 504339691
-  },
-  {
-    "label": "cpu.scalacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "cpu.scalacOptions.super.mill.scalalib.ScalaModule"
-    ],
-    "inputsHash": -788265986
-  },
-  {
-    "label": "soc.scalaOrganization",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.scalaVersion"
-    ],
-    "inputsHash": -2128174174
-  },
-  {
-    "label": "soc.scalacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.scalacOptions.super.mill.scalalib.ScalaModule"
-    ],
-    "inputsHash": 833354850
+    "inputsHash": -996443521
   },
   {
     "label": "cpu.scalaOrganization",
-    "millis": 1,
+    "millis": 3,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.scalaVersion"
     ],
-    "inputsHash": -1329292136
+    "inputsHash": 827295919
   },
   {
-    "label": "soc.test.testLogLevel",
-    "millis": 4,
+    "label": "cpu.test.testLogLevel",
+    "millis": 14,
     "cached": true,
     "valueHashChanged": false,
-    "inputsHash": 1693110165
+    "inputsHash": -1091935704
   },
   {
-    "label": "soc.test.runUseArgsFile",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.runUseArgsFile"
-    ],
-    "inputsHash": 156241735
-  },
-  {
-    "label": "soc.test.javacOptions",
-    "millis": 0,
+    "label": "cpu.test.scalaVersion",
+    "millis": 5,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.javacOptions"
+      "cpu.scalaVersion"
     ],
-    "inputsHash": 1356026985
+    "inputsHash": -415590126
   },
   {
-    "label": "cpu.compileResources",
-    "millis": 22,
-    "valueHashChanged": false,
-    "inputsHash": 1486250204,
-    "previousInputsHash": 1994073335
-  },
-  {
-    "label": "soc.resources",
-    "millis": 10,
-    "valueHashChanged": false,
-    "inputsHash": -405312721,
-    "previousInputsHash": 1967344333
-  },
-  {
-    "label": "soc.test.mandatoryScalacOptions",
-    "millis": 0,
+    "label": "cpu.test.depManagement",
+    "millis": 2,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.test.mandatoryScalacOptions.super.ScalaModule"
+      "cpu.test.depManagement.super.JavaModule",
+      "cpu.depManagement"
     ],
-    "inputsHash": -126681664
+    "inputsHash": 725122561
   },
   {
-    "label": "mill.javalib.JvmWorkerModule.zincLogDebug",
-    "millis": 21,
-    "valueHashChanged": false,
-    "inputsHash": 1728928451,
-    "previousInputsHash": -1365754687
-  },
-  {
-    "label": "soc.test.bomMvnDeps",
-    "millis": 0,
+    "label": "cpu.scalacOptions",
+    "millis": 6,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.test.bomMvnDeps.super.JavaModule",
-      "soc.bomMvnDeps"
+      "cpu.scalacOptions.super.mill.scalalib.ScalaModule"
     ],
-    "inputsHash": -174153265
+    "inputsHash": -1887883158
   },
   {
-    "label": "soc.test.resources",
-    "millis": 65,
-    "valueHashChanged": false,
-    "inputsHash": 775088948,
-    "previousInputsHash": -1237669825
-  },
-  {
-    "label": "cpu.zincReportCachedProblems",
-    "millis": 12,
-    "valueHashChanged": false,
-    "inputsHash": -1184541454,
-    "previousInputsHash": -839973431
-  },
-  {
-    "label": "soc.zincAuxiliaryClassFileExtensions",
-    "millis": 0,
+    "label": "cpu.test.runUseArgsFile",
+    "millis": 6,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule",
-      "soc.scalaVersion"
+      "cpu.runUseArgsFile"
     ],
-    "inputsHash": 367339332
+    "inputsHash": -1370073151
   },
   {
-    "label": "soc.zincReportCachedProblems",
-    "millis": 10,
-    "valueHashChanged": false,
-    "inputsHash": -1972771205,
-    "previousInputsHash": -999625012
-  },
-  {
-    "label": "soc.test.depManagement",
-    "millis": 0,
+    "label": "cpu.test.bomMvnDeps",
+    "millis": 7,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.test.depManagement.super.JavaModule",
-      "soc.depManagement"
+      "cpu.test.bomMvnDeps.super.JavaModule",
+      "cpu.bomMvnDeps"
     ],
-    "inputsHash": -869509302
-  },
-  {
-    "label": "cpu.javaHome",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "cpu.jvmId",
-      "cpu.jvmIndexVersion"
-    ],
-    "inputsHash": 171606241
-  },
-  {
-    "label": "soc.test.zincReportCachedProblems",
-    "millis": 8,
-    "valueHashChanged": false,
-    "inputsHash": -2065730000,
-    "previousInputsHash": -2144704503
-  },
-  {
-    "label": "soc.compileResources",
-    "millis": 20,
-    "valueHashChanged": false,
-    "inputsHash": 164834805,
-    "previousInputsHash": -280495243
+    "inputsHash": -765583200
   },
   {
     "label": "cpu.zincAuxiliaryClassFileExtensions",
-    "millis": 0,
+    "millis": 3,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule",
       "cpu.scalaVersion"
     ],
-    "inputsHash": -1890014289
+    "inputsHash": 1213793668
+  },
+  {
+    "label": "cpu.javaHome",
+    "millis": 3,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.jvmId",
+      "cpu.jvmIndexVersion"
+    ],
+    "inputsHash": 781090603
+  },
+  {
+    "label": "cpu.test.scalaOrganization",
+    "millis": 2,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.scalaOrganization"
+    ],
+    "inputsHash": -1869119813
+  },
+  {
+    "label": "cpu.test.javacOptions",
+    "millis": 10,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.javacOptions"
+    ],
+    "inputsHash": 555966725
+  },
+  {
+    "label": "cpu.test.mandatoryScalacOptions",
+    "millis": 3,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.test.mandatoryScalacOptions.super.ScalaModule"
+    ],
+    "inputsHash": -1160392082
+  },
+  {
+    "label": "cpu.test.zincAuxiliaryClassFileExtensions",
+    "millis": 1,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.test.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule",
+      "cpu.test.scalaVersion"
+    ],
+    "inputsHash": -456136072
+  },
+  {
+    "label": "cpu.test.allForkEnv.super.RunModule",
+    "millis": 3,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.test.forkEnv"
+    ],
+    "inputsHash": 1734338254
+  },
+  {
+    "label": "cpu.test.testUseArgsFile",
+    "millis": 1,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.test.runUseArgsFile"
+    ],
+    "inputsHash": -120391138
+  },
+  {
+    "label": "cpu.test.scalacOptions",
+    "millis": 2,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.scalacOptions"
+    ],
+    "inputsHash": 256339411
+  },
+  {
+    "label": "mill.javalib.JvmWorkerModule.zincLogDebug",
+    "millis": 48,
+    "valueHashChanged": false,
+    "inputsHash": -454037892,
+    "previousInputsHash": 2039343325
+  },
+  {
+    "label": "cpu.test.zincReportCachedProblems",
+    "millis": 35,
+    "valueHashChanged": false,
+    "inputsHash": 1921515864,
+    "previousInputsHash": 178189018
+  },
+  {
+    "label": "cpu.test.compileResources",
+    "millis": 40,
+    "valueHashChanged": false,
+    "inputsHash": 681267261,
+    "previousInputsHash": -1279519401
+  },
+  {
+    "label": "cpu.compileResources",
+    "millis": 50,
+    "valueHashChanged": false,
+    "inputsHash": -1516975208,
+    "previousInputsHash": -1270351913
   },
   {
     "label": "cpu.resources",
-    "millis": 23,
+    "millis": 48,
     "valueHashChanged": false,
-    "inputsHash": 1561929826,
-    "previousInputsHash": -1689030900
+    "inputsHash": 399190656,
+    "previousInputsHash": 1188721262
   },
   {
-    "label": "soc.test.compileResources",
-    "millis": 10,
+    "label": "cpu.test.resources.super.JavaModule",
+    "millis": 129,
     "valueHashChanged": false,
-    "inputsHash": -1520834757,
-    "previousInputsHash": -418201749
+    "inputsHash": 2023368572,
+    "previousInputsHash": 1302177451
   },
   {
-    "label": "soc.test.zincAuxiliaryClassFileExtensions",
-    "millis": 1,
+    "label": "cpu.zincReportCachedProblems",
+    "millis": 49,
+    "valueHashChanged": false,
+    "inputsHash": -681895286,
+    "previousInputsHash": 1827206085
+  },
+  {
+    "label": "cpu.test.localCompileClasspath",
+    "millis": 2,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.test.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule",
-      "soc.test.scalaVersion"
+      "cpu.test.compileResources",
+      "cpu.test.unmanagedClasspath"
     ],
-    "inputsHash": -1459491342
-  },
-  {
-    "label": "soc.test.allForkEnv.super.RunModule",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.forkEnv"
-    ],
-    "inputsHash": 1835065974
-  },
-  {
-    "label": "soc.javaHome",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.jvmId",
-      "soc.jvmIndexVersion"
-    ],
-    "inputsHash": 375092048
-  },
-  {
-    "label": "soc.test.testUseArgsFile",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.runUseArgsFile"
-    ],
-    "inputsHash": 400969128
-  },
-  {
-    "label": "soc.test.scalaOrganization",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.scalaOrganization"
-    ],
-    "inputsHash": 1402129249
-  },
-  {
-    "label": "soc.test.scalacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.scalacOptions"
-    ],
-    "inputsHash": -794750647
+    "inputsHash": -683822781
   },
   {
     "label": "cpu.localCompileClasspath",
-    "millis": 0,
+    "millis": 2,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.compileResources",
       "cpu.unmanagedClasspath"
     ],
-    "inputsHash": -1184543726
+    "inputsHash": 716841246
   },
   {
-    "label": "soc.test.allForkEnv",
-    "millis": 0,
+    "label": "cpu.test.allForkEnv",
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.test.allForkEnv.super.RunModule",
-      "soc.test.resources"
+      "cpu.test.allForkEnv.super.RunModule",
+      "cpu.test.resources.super.JavaModule"
     ],
-    "inputsHash": 918550566
-  },
-  {
-    "label": "soc.localCompileClasspath",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.compileResources",
-      "soc.unmanagedClasspath"
-    ],
-    "inputsHash": -501703068
-  },
-  {
-    "label": "soc.test.localCompileClasspath",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.compileResources",
-      "soc.test.unmanagedClasspath"
-    ],
-    "inputsHash": 343980105
+    "inputsHash": 1435189168
   },
   {
     "label": "mill.javalib.JvmWorkerModule.testrunnerEntrypointClasspath",
-    "millis": 9,
+    "millis": 39,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "mill.javalib.JvmWorkerModule.checkGradleModules",
-      "mill.javalib.JvmWorkerModule.repositories"
+      "mill.javalib.JvmWorkerModule.repositories",
+      "mill.javalib.JvmWorkerModule.checkGradleModules"
     ],
     "inputsHash": 190029602
   },
   {
-    "label": "cpu.sources",
-    "millis": 28,
-    "valueHashChanged": false,
-    "inputsHash": -1859176393,
-    "previousInputsHash": -1512097125
-  },
-  {
-    "label": "soc.test.sources",
-    "millis": 19,
+    "label": "cpu.test.sources",
+    "millis": 59,
     "valueHashChanged": true,
-    "inputsHash": -2091080575,
-    "previousInputsHash": 311230386
+    "inputsHash": 1970661676,
+    "previousInputsHash": 1091168471
   },
   {
-    "label": "soc.sources",
-    "millis": 21,
+    "label": "cpu.sources",
+    "millis": 71,
     "valueHashChanged": false,
-    "inputsHash": 255302737,
-    "previousInputsHash": 1406892199
+    "inputsHash": -1634720405,
+    "previousInputsHash": -1972167690
+  },
+  {
+    "label": "cpu.test.allSources",
+    "millis": 6,
+    "cached": false,
+    "valueHashChanged": true,
+    "dependencies": [
+      "cpu.test.sources",
+      "cpu.test.generatedSources"
+    ],
+    "inputsHash": -1861671771,
+    "previousInputsHash": 1745414871
   },
   {
     "label": "cpu.allSources",
-    "millis": 1,
+    "millis": 2,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.sources",
       "cpu.generatedSources"
     ],
-    "inputsHash": -706793439
+    "inputsHash": -817199529
   },
   {
     "label": "cpu.allSourceFiles",
-    "millis": 0,
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.allSources"
     ],
-    "inputsHash": 1007677550
-  },
-  {
-    "label": "soc.allSources",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.sources",
-      "soc.generatedSources"
-    ],
-    "inputsHash": 1743345776
-  },
-  {
-    "label": "soc.test.allSources",
-    "millis": 2,
-    "cached": false,
-    "valueHashChanged": true,
-    "dependencies": [
-      "soc.test.sources",
-      "soc.test.generatedSources"
-    ],
-    "inputsHash": -959899997,
-    "previousInputsHash": 1447142998
-  },
-  {
-    "label": "soc.allSourceFiles",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.allSources"
-    ],
-    "inputsHash": 1869603219
-  },
-  {
-    "label": "mill.javalib.JvmWorkerModule.scalalibClasspath",
-    "millis": 20,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "mill.javalib.JvmWorkerModule.checkGradleModules",
-      "mill.javalib.JvmWorkerModule.repositories"
-    ],
-    "inputsHash": 190029602
+    "inputsHash": -53681494
   },
   {
     "label": "mill.javalib.JvmWorkerModule.classpath",
-    "millis": 21,
+    "millis": 57,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "mill.javalib.JvmWorkerModule.checkGradleModules",
-      "mill.javalib.JvmWorkerModule.repositories"
+      "mill.javalib.JvmWorkerModule.repositories",
+      "mill.javalib.JvmWorkerModule.checkGradleModules"
     ],
     "inputsHash": 190029602
   },
   {
-    "label": "soc.test.allSourceFiles",
-    "millis": 8,
-    "cached": false,
-    "valueHashChanged": true,
-    "dependencies": [
-      "soc.test.allSources"
-    ],
-    "inputsHash": 1578312100,
-    "previousInputsHash": 403314217
-  },
-  {
-    "label": "soc.scalacPluginMvnDeps",
-    "millis": 37,
+    "label": "mill.javalib.JvmWorkerModule.scalalibClasspath",
+    "millis": 59,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.scalacPluginMvnDeps.super.mill.scalalib.ScalaModule"
+      "mill.javalib.JvmWorkerModule.repositories",
+      "mill.javalib.JvmWorkerModule.checkGradleModules"
     ],
-    "inputsHash": -1589345811
+    "inputsHash": 190029602
+  },
+  {
+    "label": "cpu.test.allSourceFiles",
+    "millis": 15,
+    "cached": false,
+    "valueHashChanged": true,
+    "dependencies": [
+      "cpu.test.allSources"
+    ],
+    "inputsHash": -128297955,
+    "previousInputsHash": -1054209097
+  },
+  {
+    "label": "cpu.test.scalaLibraryMvnDeps",
+    "millis": 72,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.test.scalaOrganization",
+      "cpu.test.scalaVersion"
+    ],
+    "inputsHash": 845695651
   },
   {
     "label": "cpu.scalaLibraryMvnDeps",
-    "millis": 33,
+    "millis": 75,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.scalaOrganization",
       "cpu.scalaVersion"
     ],
-    "inputsHash": 843926462
+    "inputsHash": -328045968
   },
   {
     "label": "cpu.scalacPluginMvnDeps",
-    "millis": 38,
+    "millis": 81,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.scalacPluginMvnDeps.super.mill.scalalib.ScalaModule"
     ],
-    "inputsHash": -1413937137
-  },
-  {
-    "label": "soc.scalaLibraryMvnDeps",
-    "millis": 33,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.scalaOrganization",
-      "soc.scalaVersion"
-    ],
-    "inputsHash": 2006254283
-  },
-  {
-    "label": "soc.test.mvnDeps",
-    "millis": 38,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.mvnDeps.super.mill.javalib.JavaModule"
-    ],
-    "inputsHash": 1040153163
+    "inputsHash": 377564426
   },
   {
     "label": "cpu.mvnDeps",
-    "millis": 39,
+    "millis": 83,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.mvnDeps.super.mill.javalib.JavaModule"
     ],
-    "inputsHash": -1320344971
-  },
-  {
-    "label": "soc.mvnDeps",
-    "millis": 39,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.mvnDeps.super.mill.javalib.JavaModule"
-    ],
-    "inputsHash": 914604298
+    "inputsHash": 1862916236
   },
   {
     "label": "cpu.mandatoryMvnDeps",
-    "millis": 0,
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.mandatoryMvnDeps.super.javalib.JavaModule",
       "cpu.scalaLibraryMvnDeps"
     ],
-    "inputsHash": -239298755
-  },
-  {
-    "label": "soc.enablePluginScalacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.platformSuffix",
-      "soc.scalaVersion",
-      "soc.repositories",
-      "soc.checkGradleModules",
-      "soc.scalaOrganization",
-      "soc.scalacPluginMvnDeps",
-      "cpu.repositories"
-    ],
-    "inputsHash": 681572011
-  },
-  {
-    "label": "soc.test.scalaLibraryMvnDeps",
-    "millis": 33,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.scalaOrganization",
-      "soc.test.scalaVersion"
-    ],
-    "inputsHash": -509844119
+    "inputsHash": 647470043
   },
   {
     "label": "cpu.enablePluginScalacOptions",
@@ -1098,56 +771,45 @@
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "cpu.scalaOrganization",
-      "cpu.scalaVersion",
+      "cpu.repositories",
       "cpu.scalacPluginMvnDeps",
-      "cpu.checkGradleModules",
       "cpu.platformSuffix",
-      "cpu.repositories"
+      "cpu.checkGradleModules",
+      "cpu.scalaVersion",
+      "cpu.scalaOrganization"
     ],
-    "inputsHash": 166920583
+    "inputsHash": -452110164
   },
   {
-    "label": "soc.test.scalacPluginMvnDeps",
+    "label": "cpu.test.scalacPluginMvnDeps",
+    "millis": 1,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.scalacPluginMvnDeps"
+    ],
+    "inputsHash": -778755707
+  },
+  {
+    "label": "cpu.test.mandatoryMvnDeps.super.scalalib.ScalaModule",
     "millis": 2,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.scalacPluginMvnDeps"
+      "cpu.test.mandatoryMvnDeps.super.javalib.JavaModule",
+      "cpu.test.scalaLibraryMvnDeps"
     ],
-    "inputsHash": 1330317779
+    "inputsHash": 68838785
   },
   {
-    "label": "soc.scalacPluginClasspath",
-    "millis": 3,
+    "label": "cpu.test.mvnDeps",
+    "millis": 2,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.platformSuffix",
-      "soc.scalaVersion",
-      "soc.repositories",
-      "soc.checkGradleModules",
-      "soc.scalaOrganization",
-      "soc.scalacPluginMvnDeps",
-      "cpu.repositories"
+      "cpu.mvnDeps"
     ],
-    "inputsHash": -34748763
-  },
-  {
-    "label": "soc.scalaCompilerClasspath",
-    "millis": 4,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.platformSuffix",
-      "soc.scalaVersion",
-      "soc.repositories",
-      "soc.checkGradleModules",
-      "soc.scalaOrganization",
-      "soc.scalaLibraryMvnDeps",
-      "cpu.repositories"
-    ],
-    "inputsHash": 221589978
+    "inputsHash": -2040472449
   },
   {
     "label": "cpu.scalaCompilerClasspath",
@@ -1155,72 +817,33 @@
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "cpu.scalaOrganization",
-      "cpu.scalaVersion",
-      "cpu.checkGradleModules",
+      "cpu.repositories",
       "cpu.scalaLibraryMvnDeps",
       "cpu.platformSuffix",
-      "cpu.repositories"
-    ],
-    "inputsHash": -1680016687
-  },
-  {
-    "label": "soc.allScalacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.mandatoryScalacOptions",
-      "soc.enablePluginScalacOptions",
-      "soc.scalacOptions"
-    ],
-    "inputsHash": 1783059553
-  },
-  {
-    "label": "cpu.scalacPluginClasspath",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "cpu.scalaOrganization",
-      "cpu.scalaVersion",
-      "cpu.scalacPluginMvnDeps",
       "cpu.checkGradleModules",
-      "cpu.platformSuffix",
-      "cpu.repositories"
+      "cpu.scalaVersion",
+      "cpu.scalaOrganization"
     ],
-    "inputsHash": 433012863
+    "inputsHash": -968009885
   },
   {
-    "label": "soc.mandatoryMvnDeps",
-    "millis": 4,
+    "label": "cpu.test.scalaCompilerClasspath",
+    "millis": 3,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.mandatoryMvnDeps.super.javalib.JavaModule",
-      "soc.scalaLibraryMvnDeps"
-    ],
-    "inputsHash": -41038308
-  },
-  {
-    "label": "soc.test.enablePluginScalacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.scalacPluginMvnDeps",
-      "soc.test.platformSuffix",
-      "soc.repositories",
-      "soc.test.scalaVersion",
+      "cpu.test.checkGradleModules",
+      "cpu.test.platformSuffix",
+      "cpu.test.scalaVersion",
       "cpu.repositories",
-      "soc.test.checkGradleModules",
-      "soc.test.scalaOrganization"
+      "cpu.test.scalaOrganization",
+      "cpu.test.scalaLibraryMvnDeps"
     ],
-    "inputsHash": 334834934
+    "inputsHash": -1161602595
   },
   {
     "label": "cpu.allScalacOptions",
-    "millis": 0,
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
@@ -1228,258 +851,208 @@
       "cpu.enablePluginScalacOptions",
       "cpu.scalacOptions"
     ],
-    "inputsHash": 450331192
+    "inputsHash": -1817015601
   },
   {
-    "label": "soc.test.scalaCompilerClasspath",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.scalaLibraryMvnDeps",
-      "soc.test.platformSuffix",
-      "soc.repositories",
-      "soc.test.scalaVersion",
-      "cpu.repositories",
-      "soc.test.checkGradleModules",
-      "soc.test.scalaOrganization"
-    ],
-    "inputsHash": -265429939
-  },
-  {
-    "label": "soc.test.mandatoryMvnDeps.super.scalalib.ScalaModule",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.mandatoryMvnDeps.super.javalib.JavaModule",
-      "soc.test.scalaLibraryMvnDeps"
-    ],
-    "inputsHash": 68755889
-  },
-  {
-    "label": "soc.test.allScalacOptions",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.mandatoryScalacOptions",
-      "soc.test.enablePluginScalacOptions",
-      "soc.test.scalacOptions"
-    ],
-    "inputsHash": 1273977506
-  },
-  {
-    "label": "soc.test.scalacPluginClasspath",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.scalacPluginClasspath"
-    ],
-    "inputsHash": 1007581715
-  },
-  {
-    "label": "cpu.resolvedMvnDeps",
+    "label": "cpu.test.enablePluginScalacOptions",
     "millis": 2,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "cpu.scalaVersion",
-      "cpu.compileMvnDeps",
-      "cpu.transitiveCoursierProjects",
-      "cpu.runMvnDeps",
-      "cpu.checkGradleModules",
-      "cpu.bomMvnDeps",
-      "cpu.mandatoryMvnDeps",
-      "cpu.depManagement",
-      "cpu.platformSuffix",
-      "cpu.artifactTypes",
+      "cpu.test.checkGradleModules",
+      "cpu.test.platformSuffix",
+      "cpu.test.scalaVersion",
       "cpu.repositories",
-      "cpu.scalaOrganization",
-      "cpu.mvnDeps"
+      "cpu.test.scalaOrganization",
+      "cpu.test.scalacPluginMvnDeps"
     ],
-    "inputsHash": 555895149
+    "inputsHash": -453701742
   },
   {
-    "label": "soc.test.mandatoryMvnDeps",
-    "millis": 0,
+    "label": "cpu.scalacPluginClasspath",
+    "millis": 4,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.test.mandatoryMvnDeps.super.scalalib.ScalaModule",
-      "soc.test.scalaTestVersion",
-      "soc.test.scalaTestStyles"
+      "cpu.repositories",
+      "cpu.scalacPluginMvnDeps",
+      "cpu.platformSuffix",
+      "cpu.checkGradleModules",
+      "cpu.scalaVersion",
+      "cpu.scalaOrganization"
     ],
-    "inputsHash": -309400177
+    "inputsHash": 1667606420
+  },
+  {
+    "label": "cpu.test.mandatoryMvnDeps",
+    "millis": 2,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.test.mandatoryMvnDeps.super.scalalib.ScalaModule",
+      "cpu.test.scalaTestVersion",
+      "cpu.test.scalaTestStyles"
+    ],
+    "inputsHash": -1594601507
+  },
+  {
+    "label": "cpu.test.allScalacOptions",
+    "millis": 2,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.test.mandatoryScalacOptions",
+      "cpu.test.enablePluginScalacOptions",
+      "cpu.test.scalacOptions"
+    ],
+    "inputsHash": -1393320490
+  },
+  {
+    "label": "cpu.test.scalacPluginClasspath",
+    "millis": 3,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.scalacPluginClasspath"
+    ],
+    "inputsHash": 1549218602
+  },
+  {
+    "label": "cpu.resolvedMvnDeps",
+    "millis": 31,
+    "cached": true,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.bomMvnDeps",
+      "cpu.repositories",
+      "cpu.compileMvnDeps",
+      "cpu.mvnDeps",
+      "cpu.transitiveCoursierProjects",
+      "cpu.runMvnDeps",
+      "cpu.platformSuffix",
+      "cpu.depManagement",
+      "cpu.checkGradleModules",
+      "cpu.scalaVersion",
+      "cpu.artifactTypes",
+      "cpu.scalaOrganization",
+      "cpu.mandatoryMvnDeps"
+    ],
+    "inputsHash": 1802257262
   },
   {
     "label": "cpu.compileClasspath",
-    "millis": 1,
+    "millis": 5,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.resolvedMvnDeps",
       "cpu.localCompileClasspath"
     ],
-    "inputsHash": 356445388
+    "inputsHash": -1874952385
   },
   {
-    "label": "soc.transitiveCoursierProjects",
-    "millis": 57,
+    "label": "cpu.test.transitiveCoursierProjects",
+    "millis": 126,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "cpu.mvnDeps",
-      "cpu.scalaVersion",
+      "cpu.bomMvnDeps",
       "cpu.compileMvnDeps",
+      "cpu.mvnDeps",
       "cpu.transitiveCoursierProjects",
       "cpu.runMvnDeps",
-      "cpu.bomMvnDeps",
-      "cpu.mandatoryMvnDeps",
+      "cpu.platformSuffix",
       "cpu.depManagement",
-      "cpu.platformSuffix"
+      "cpu.scalaVersion",
+      "cpu.mandatoryMvnDeps"
     ],
-    "inputsHash": 1322940459
+    "inputsHash": 709104373
   },
   {
-    "label": "soc.resolvedMvnDeps",
-    "millis": 3,
+    "label": "cpu.test.resolvedMvnDeps",
+    "millis": 27,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.runMvnDeps",
-      "soc.platformSuffix",
-      "soc.scalaVersion",
-      "soc.repositories",
-      "soc.scalaOrganization",
-      "soc.bomMvnDeps",
-      "soc.transitiveCoursierProjects",
+      "cpu.test.checkGradleModules",
+      "cpu.test.platformSuffix",
+      "cpu.test.scalaOrganization",
+      "cpu.test.depManagement",
+      "cpu.test.bomMvnDeps",
+      "cpu.test.mvnDeps",
+      "cpu.test.transitiveCoursierProjects",
+      "cpu.test.artifactTypes",
+      "cpu.test.scalaVersion",
+      "cpu.test.runMvnDeps",
       "cpu.repositories",
-      "soc.mvnDeps",
-      "soc.artifactTypes",
-      "soc.checkGradleModules",
-      "soc.mandatoryMvnDeps",
-      "soc.depManagement",
-      "soc.compileMvnDeps"
+      "cpu.test.compileMvnDeps",
+      "cpu.test.mandatoryMvnDeps"
     ],
-    "inputsHash": -188658143
+    "inputsHash": 461976596
   },
   {
-    "label": "soc.test.transitiveCoursierProjects",
-    "millis": 6,
+    "label": "cpu.test.resolvedRunMvnDeps",
+    "millis": 29,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.runMvnDeps",
-      "soc.mvnDeps",
-      "soc.platformSuffix",
-      "soc.scalaVersion",
-      "soc.mandatoryMvnDeps",
-      "soc.bomMvnDeps",
-      "soc.transitiveCoursierProjects",
-      "soc.depManagement",
-      "soc.compileMvnDeps"
-    ],
-    "inputsHash": -685583756
-  },
-  {
-    "label": "soc.test.resolvedMvnDeps",
-    "millis": 4,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.mandatoryMvnDeps",
-      "soc.test.runMvnDeps",
-      "soc.test.platformSuffix",
-      "soc.repositories",
-      "soc.test.mvnDeps",
-      "soc.test.artifactTypes",
-      "soc.test.scalaVersion",
-      "soc.test.compileMvnDeps",
+      "cpu.test.checkGradleModules",
+      "cpu.test.platformSuffix",
+      "cpu.test.scalaOrganization",
+      "cpu.test.depManagement",
+      "cpu.test.bomMvnDeps",
+      "cpu.test.mvnDeps",
+      "cpu.test.transitiveCoursierProjects",
+      "cpu.test.artifactTypes",
+      "cpu.test.scalaVersion",
+      "cpu.test.runMvnDeps",
       "cpu.repositories",
-      "soc.test.transitiveCoursierProjects",
-      "soc.test.checkGradleModules",
-      "soc.test.scalaOrganization",
-      "soc.test.depManagement",
-      "soc.test.bomMvnDeps"
+      "cpu.test.compileMvnDeps",
+      "cpu.test.mandatoryMvnDeps"
     ],
-    "inputsHash": 58020532
-  },
-  {
-    "label": "soc.test.resolvedRunMvnDeps",
-    "millis": 6,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.mandatoryMvnDeps",
-      "soc.test.runMvnDeps",
-      "soc.test.platformSuffix",
-      "soc.repositories",
-      "soc.test.mvnDeps",
-      "soc.test.artifactTypes",
-      "soc.test.scalaVersion",
-      "soc.test.compileMvnDeps",
-      "cpu.repositories",
-      "soc.test.transitiveCoursierProjects",
-      "soc.test.checkGradleModules",
-      "soc.test.scalaOrganization",
-      "soc.test.depManagement",
-      "soc.test.bomMvnDeps"
-    ],
-    "inputsHash": 163015520
+    "inputsHash": 1359203787
   },
   {
     "label": "mill.javalib.JvmWorkerModule.internalWorker",
-    "millis": 107,
+    "millis": 192,
     "cached": false,
     "valueHashChanged": false,
     "dependencies": [
-      "mill.javalib.JvmWorkerModule.zincLogDebug",
-      "mill.javalib.JvmWorkerModule.repositories",
       "mill.javalib.JvmWorkerModule.classpath",
-      "mill.javalib.JvmWorkerModule.checkGradleModules"
+      "mill.javalib.JvmWorkerModule.repositories",
+      "mill.javalib.JvmWorkerModule.checkGradleModules",
+      "mill.javalib.JvmWorkerModule.zincLogDebug"
     ],
     "inputsHash": 1044010523,
     "previousInputsHash": 1044010523
   },
   {
     "label": "cpu.compile",
-    "millis": 0,
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "cpu.compileClasspath",
-      "cpu.zincIncrementalCompilation",
-      "cpu.mandatoryJavacOptions",
-      "cpu.javaHome",
-      "cpu.scalaCompilerClasspath",
-      "cpu.allSourceFiles",
-      "cpu.zincReportCachedProblems",
-      "mill.javalib.JvmWorkerModule.internalWorker",
-      "cpu.javacOptions",
       "cpu.allScalacOptions",
-      "cpu.zincAuxiliaryClassFileExtensions",
-      "cpu.scalaOrganization",
       "cpu.upstreamCompileOutput",
+      "cpu.javaHome",
+      "cpu.compileClasspath",
+      "cpu.mandatoryJavacOptions",
+      "cpu.scalaOrganization",
+      "cpu.allSourceFiles",
+      "cpu.zincAuxiliaryClassFileExtensions",
       "cpu.scalacPluginClasspath",
+      "cpu.javacOptions",
+      "cpu.zincIncrementalCompilation",
+      "cpu.scalaCompilerClasspath",
+      "mill.javalib.JvmWorkerModule.internalWorker",
+      "cpu.zincReportCachedProblems",
       "cpu.scalaVersion"
     ],
-    "inputsHash": -1394814624
-  },
-  {
-    "label": "soc.upstreamCompileOutput",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "cpu.compile"
-    ],
-    "inputsHash": 1743091870
+    "inputsHash": 1081925577
   },
   {
     "label": "cpu.localRunClasspath",
-    "millis": 0,
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
@@ -1487,241 +1060,177 @@
       "cpu.resources",
       "cpu.compile"
     ],
-    "inputsHash": -958169593
+    "inputsHash": -618198467
   },
   {
-    "label": "soc.compileClasspath",
+    "label": "cpu.test.upstreamCompileOutput",
     "millis": 1,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.resolvedMvnDeps",
-      "cpu.localCompileClasspath",
-      "soc.localCompileClasspath",
       "cpu.compile"
     ],
-    "inputsHash": -1870240541
+    "inputsHash": 1719527358
   },
   {
     "label": "cpu.localClasspath",
-    "millis": 0,
+    "millis": 1,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
       "cpu.localCompileClasspath",
       "cpu.localRunClasspath"
     ],
-    "inputsHash": 1100986640
+    "inputsHash": 461070748
   },
   {
-    "label": "soc.compile",
+    "label": "cpu.test.transitiveLocalClasspath",
     "millis": 0,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.javaHome",
-      "soc.scalaVersion",
-      "soc.javacOptions",
-      "soc.scalaOrganization",
-      "soc.zincReportCachedProblems",
-      "soc.scalacPluginClasspath",
-      "mill.javalib.JvmWorkerModule.internalWorker",
-      "soc.allScalacOptions",
-      "soc.allSourceFiles",
-      "soc.scalaCompilerClasspath",
-      "soc.compileClasspath",
-      "soc.zincIncrementalCompilation",
-      "soc.upstreamCompileOutput",
-      "soc.mandatoryJavacOptions",
-      "soc.zincAuxiliaryClassFileExtensions"
+      "cpu.localClasspath"
     ],
-    "inputsHash": -1457555820
+    "inputsHash": 934536982
   },
   {
-    "label": "soc.localRunClasspath",
-    "millis": 0,
+    "label": "cpu.test.compileClasspath",
+    "millis": 4,
     "cached": true,
     "valueHashChanged": false,
     "dependencies": [
-      "soc.localRunClasspath.super.RunModule",
-      "soc.resources",
-      "soc.compile"
-    ],
-    "inputsHash": -1022998659
-  },
-  {
-    "label": "soc.localClasspath",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.localCompileClasspath",
-      "soc.localRunClasspath"
-    ],
-    "inputsHash": 1474160620
-  },
-  {
-    "label": "soc.test.upstreamCompileOutput",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "cpu.compile",
-      "soc.compile"
-    ],
-    "inputsHash": 1139128483
-  },
-  {
-    "label": "soc.test.transitiveLocalClasspath",
-    "millis": 0,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "cpu.localClasspath",
-      "soc.localClasspath"
-    ],
-    "inputsHash": -270285644
-  },
-  {
-    "label": "soc.test.compileClasspath",
-    "millis": 1,
-    "cached": true,
-    "valueHashChanged": false,
-    "dependencies": [
-      "soc.test.resolvedMvnDeps",
-      "soc.compile",
-      "soc.test.localCompileClasspath",
+      "cpu.test.localCompileClasspath",
       "cpu.localCompileClasspath",
-      "soc.localCompileClasspath",
-      "cpu.compile"
+      "cpu.compile",
+      "cpu.test.resolvedMvnDeps"
     ],
-    "inputsHash": 876099947
+    "inputsHash": -2042498274
   },
   {
-    "label": "soc.test.compile",
-    "millis": 7636,
+    "label": "cpu.test.compile",
+    "millis": 13865,
     "cached": false,
     "valueHashChanged": true,
     "dependencies": [
-      "soc.test.upstreamCompileOutput",
-      "soc.test.allSourceFiles",
-      "soc.test.scalaCompilerClasspath",
-      "soc.test.scalaOrganization",
-      "soc.test.allScalacOptions",
-      "soc.test.zincIncrementalCompilation",
-      "soc.test.javacOptions",
-      "soc.test.scalaVersion",
-      "soc.test.zincAuxiliaryClassFileExtensions",
-      "soc.test.zincReportCachedProblems",
-      "soc.javaHome",
-      "soc.test.mandatoryJavacOptions",
-      "soc.test.scalacPluginClasspath",
+      "cpu.test.zincIncrementalCompilation",
+      "cpu.test.scalacPluginClasspath",
+      "cpu.test.javacOptions",
+      "cpu.test.scalaOrganization",
+      "cpu.test.zincReportCachedProblems",
       "mill.javalib.JvmWorkerModule.internalWorker",
-      "soc.test.compileClasspath"
+      "cpu.test.compileClasspath",
+      "cpu.test.upstreamCompileOutput",
+      "cpu.test.allScalacOptions",
+      "cpu.test.allSourceFiles",
+      "cpu.test.zincAuxiliaryClassFileExtensions",
+      "cpu.test.scalaCompilerClasspath",
+      "cpu.test.scalaVersion",
+      "cpu.test.mandatoryJavacOptions",
+      "cpu.javaHome"
     ],
-    "inputsHash": -1657030862
+    "inputsHash": 659447070,
+    "previousInputsHash": 1147184742
   },
   {
-    "label": "soc.test.localRunClasspath",
-    "millis": 1,
+    "label": "cpu.test.localRunClasspath",
+    "millis": 8,
     "cached": false,
     "valueHashChanged": true,
     "dependencies": [
-      "soc.test.localRunClasspath.super.RunModule",
-      "soc.test.resources",
-      "soc.test.compile"
+      "cpu.test.localRunClasspath.super.RunModule",
+      "cpu.test.resources.super.JavaModule",
+      "cpu.test.compile"
     ],
-    "inputsHash": -218376029,
-    "previousInputsHash": -2025667509
+    "inputsHash": 1229975050,
+    "previousInputsHash": -1595847088
   },
   {
-    "label": "soc.test.localClasspath",
-    "millis": 1,
+    "label": "cpu.test.localClasspath",
+    "millis": 3,
     "cached": false,
     "valueHashChanged": true,
     "dependencies": [
-      "soc.test.localCompileClasspath",
-      "soc.test.localRunClasspath"
+      "cpu.test.localCompileClasspath",
+      "cpu.test.localRunClasspath"
     ],
-    "inputsHash": 1419325184,
-    "previousInputsHash": 1543810236
+    "inputsHash": -1042842959,
+    "previousInputsHash": 507472526
   },
   {
-    "label": "soc.test.testClasspath",
-    "millis": 1,
+    "label": "cpu.test.testClasspath",
+    "millis": 8,
     "cached": false,
     "valueHashChanged": true,
     "dependencies": [
-      "soc.test.localRunClasspath"
+      "cpu.test.localRunClasspath"
     ],
-    "inputsHash": -1602674761,
-    "previousInputsHash": 1129552111
+    "inputsHash": -1395717758,
+    "previousInputsHash": 1086082506
   },
   {
-    "label": "soc.test.runClasspath",
+    "label": "cpu.test.runClasspath",
+    "millis": 7,
+    "cached": false,
+    "valueHashChanged": true,
+    "dependencies": [
+      "cpu.test.runClasspath.super.RunModule",
+      "cpu.test.resolvedRunMvnDeps",
+      "cpu.test.transitiveLocalClasspath",
+      "cpu.test.localClasspath"
+    ],
+    "inputsHash": 1690798122,
+    "previousInputsHash": 2117015011
+  },
+  {
+    "label": "cpu.test.discoveredTestClasses",
+    "millis": 86,
+    "cached": false,
+    "valueHashChanged": false,
+    "dependencies": [
+      "cpu.test.testClasspath",
+      "cpu.javaHome",
+      "mill.javalib.JvmWorkerModule.scalalibClasspath",
+      "cpu.test.runClasspath",
+      "cpu.test.testFramework"
+    ],
+    "inputsHash": 11176468,
+    "previousInputsHash": -1860055990
+  },
+  {
+    "label": "cpu.test.testForkGrouping",
     "millis": 2,
-    "cached": false,
-    "valueHashChanged": true,
+    "cached": true,
+    "valueHashChanged": false,
     "dependencies": [
-      "soc.test.runClasspath.super.RunModule",
-      "soc.test.resolvedRunMvnDeps",
-      "soc.test.transitiveLocalClasspath",
-      "soc.test.localClasspath"
+      "cpu.test.discoveredTestClasses"
     ],
-    "inputsHash": -626590931,
-    "previousInputsHash": -464044501
+    "inputsHash": 1365629131
   },
   {
-    "label": "soc.test.discoveredTestClasses",
-    "millis": 62,
+    "label": "cpu.test.testForked",
+    "millis": 23652,
     "cached": false,
     "valueHashChanged": true,
     "dependencies": [
+      "cpu.test.testReportXml",
+      "cpu.test.testForkGrouping",
+      "cpu.test.testParallelism",
+      "cpu.test.testSandboxWorkingDir",
+      "cpu.javaHome",
       "mill.javalib.JvmWorkerModule.scalalibClasspath",
-      "soc.javaHome",
-      "soc.test.testFramework",
-      "soc.test.testClasspath",
-      "soc.test.runClasspath"
+      "cpu.test.allForkEnv",
+      "cpu.test.testLogLevel",
+      "cpu.test.propagateEnv",
+      "cpu.test.testClasspath",
+      "cpu.test.runClasspath",
+      "cpu.test.testFramework",
+      "cpu.test.testUseArgsFile",
+      "cpu.test.forkWorkingDir",
+      "cpu.test.resources.super.JavaModule",
+      "cpu.test.forkArgs",
+      "mill.javalib.JvmWorkerModule.testrunnerEntrypointClasspath"
     ],
-    "inputsHash": 2037684007,
-    "previousInputsHash": -2062258280
-  },
-  {
-    "label": "soc.test.testForkGrouping",
-    "millis": 1,
-    "cached": false,
-    "valueHashChanged": true,
-    "dependencies": [
-      "soc.test.discoveredTestClasses"
-    ],
-    "inputsHash": 81543503,
-    "previousInputsHash": 644882866
-  },
-  {
-    "label": "soc.test.testForked",
-    "millis": 4217,
-    "cached": false,
-    "valueHashChanged": true,
-    "dependencies": [
-      "soc.test.testLogLevel",
-      "soc.test.testParallelism",
-      "soc.test.forkArgs",
-      "soc.javaHome",
-      "soc.test.testFramework",
-      "soc.test.testClasspath",
-      "soc.test.resources",
-      "soc.test.testUseArgsFile",
-      "soc.test.allForkEnv",
-      "mill.javalib.JvmWorkerModule.scalalibClasspath",
-      "soc.test.forkWorkingDir",
-      "soc.test.testReportXml",
-      "soc.test.propagateEnv",
-      "soc.test.testSandboxWorkingDir",
-      "mill.javalib.JvmWorkerModule.testrunnerEntrypointClasspath",
-      "soc.test.testForkGrouping",
-      "soc.test.runClasspath"
-    ],
-    "inputsHash": -1164757534,
-    "previousInputsHash": -1559513478
+    "inputsHash": 830452807,
+    "previousInputsHash": -525063683
   }
 ]

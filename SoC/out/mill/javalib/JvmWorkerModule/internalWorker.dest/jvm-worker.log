@@ -1,32 +1,30 @@
-[2026-12-11T10:42:30.242195556|req#0] [33mZincCompileMixed[39m(
+[2026-12-12T16:38:08.084531186|req#0] [33mZincCompileMixed[39m(
   upstreamCompileOutput = [33mList[39m(
     [33mCompilationResult[39m(
       analysisFile = /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/compile.dest/zinc,
       classes = [33mPathRef[39m(
         path = /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/compile.dest/classes,
         quick = [32mfalse[39m,
-        sig = [32m824519470[39m,
-        revalidate = Never
-      )
-    ),
-    [33mCompilationResult[39m(
-      analysisFile = /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/soc/compile.dest/zinc,
-      classes = [33mPathRef[39m(
-        path = /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/soc/compile.dest/classes,
-        quick = [32mfalse[39m,
-        sig = [32m1864893958[39m,
+        sig = [32m-852507088[39m,
         revalidate = Never
       )
     )
   ),
-  sources = [33mArraySeq[39m(
-    /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/test/scala/SoCTest.scala
-  ),
+  sources = [33mList[39m(/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/test/src/IFTest.scala),
   compileClasspath = [33mList[39m(
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.18/scala-library-2.13.18.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest_2.13/3.2.19/scalatest_2.13-3.2.19.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/chipsalliance/chisel_2.13/7.9.0/chisel_2.13-7.9.0.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/mainargs_2.13/0.5.0/mainargs_2.13-0.5.0.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest_2.13/3.2.19/scalatest_2.13-3.2.19.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/github/scopt/scopt_2.13/4.1.0/scopt_2.13-4.1.0.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/os-lib_2.13/0.10.7/os-lib_2.13-0.10.7.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/json4s/json4s-native_2.13/4.1.0/json4s-native_2.13-4.1.0.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/alexarchambault/data-class_2.13/0.2.7/data-class_2.13-0.2.7.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.13.18/scala-reflect-2.13.18.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/upickle_2.13/3.3.1/upickle_2.13-3.3.1.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/chipsalliance/firtool-resolver_2.13/2.0.1/firtool-resolver_2.13-2.0.1.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_2.13/2.11.0/scala-collection-compat_2.13-2.11.0.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest-core_2.13/3.2.19/scalatest-core_2.13-3.2.19.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest-featurespec_2.13/3.2.19/scalatest-featurespec_2.13-3.2.19.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest-flatspec_2.13/3.2.19/scalatest-flatspec_2.13-3.2.19.jar,
@@ -40,18 +38,6 @@
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest-matchers-core_2.13/3.2.19/scalatest-matchers-core_2.13-3.2.19.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest-shouldmatchers_2.13/3.2.19/scalatest-shouldmatchers_2.13-3.2.19.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest-mustmatchers_2.13/3.2.19/scalatest-mustmatchers_2.13-3.2.19.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.13.18/scala-reflect-2.13.18.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/github/scopt/scopt_2.13/4.1.0/scopt_2.13-4.1.0.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/os-lib_2.13/0.10.7/os-lib_2.13-0.10.7.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/json4s/json4s-native_2.13/4.1.0/json4s-native_2.13-4.1.0.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/alexarchambault/data-class_2.13/0.2.7/data-class_2.13-0.2.7.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/upickle_2.13/3.3.1/upickle_2.13-3.3.1.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/chipsalliance/firtool-resolver_2.13/2.0.1/firtool-resolver_2.13-2.0.1.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_2.13/2.11.0/scala-collection-compat_2.13-2.11.0.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest-compatible/3.2.19/scalatest-compatible-3.2.19.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalactic/scalactic_2.13/3.2.19/scalactic_2.13-3.2.19.jar,
-    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-xml_2.13/2.2.0/scala-xml_2.13-2.2.0.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/geny_2.13/1.1.1/geny_2.13-1.1.1.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/json4s/json4s-core_2.13/4.1.0/json4s-core_2.13-4.1.0.jar,
@@ -59,14 +45,15 @@
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/ujson_2.13/3.3.1/ujson_2.13-3.3.1.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/upack_2.13/3.3.1/upack_2.13-3.3.1.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/upickle-implicits_2.13/3.3.1/upickle-implicits_2.13-3.3.1.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-xml_2.13/2.2.0/scala-xml_2.13-2.2.0.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalatest/scalatest-compatible/3.2.19/scalatest-compatible-3.2.19.jar,
+    /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scalactic/scalactic_2.13/3.2.19/scalactic_2.13-3.2.19.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/json4s/json4s-ast_2.13/4.1.0/json4s-ast_2.13-4.1.0.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/json4s/json4s-scalap_2.13/4.1.0/json4s-scalap_2.13-4.1.0.jar,
     /home/wjh_mamaa/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/upickle-core_2.13/3.3.1/upickle-core_2.13-3.3.1.jar,
     /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/compile-resources,
     /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/compile.dest/classes,
-    /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources,
-    /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/soc/compile.dest/classes,
-    /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources
+    /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/test/compile-resources
   ),
   javacOptions = [33mJavaCompilerOptions[39m([33mList[39m()),
   scalaVersion = [32m"2.13.18"[39m,
@@ -152,5 +139,5 @@
   incrementalCompilation = [32mtrue[39m,
   auxiliaryClassFileExtensions = [33mList[39m()
 )
-[2026-12-11T10:42:30.245895359|req#0] Using local Zinc instance
-[2026-12-11T10:42:37.820349299|req#0] Compilation took 7571ms
+[2026-12-12T16:38:08.087031877|req#0] Using local Zinc instance
+[2026-12-12T16:38:21.866224336|req#0] Compilation took 13773ms

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites tests="6" failures="0" errors="0" skipped="0" time="15.569">
+        <testsuite name="cpu.IFTest" tests="6" failures="0" errors="0" skipped="0" time="15.569" timestamp="2026-12-11T16:31:03">
+        <properties>
+        
+      </properties>
+        <testcase classname="cpu.IFTest" name="IF should L=0 顺序取指" time="3.47">
+          
+        </testcase><testcase classname="cpu.IFTest" name="IF should L=1 顺序取指" time="2.512">
+          
+        </testcase><testcase classname="cpu.IFTest" name="IF should L=2 顺序取指" time="2.438">
+          
+        </testcase><testcase classname="cpu.IFTest" name="IF should stall 期间不丢不重" time="2.373">
+          
+        </testcase><testcase classname="cpu.IFTest" name="IF should 地址反压时不丢不重" time="2.366">
+          
+        </testcase><testcase classname="cpu.IFTest" name="IF should 跳转后不交付错路指令" time="2.41">
+          
+        </testcase>
+      </testsuite>
+      </testsuites>

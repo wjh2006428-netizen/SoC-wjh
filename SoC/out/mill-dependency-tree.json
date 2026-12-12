@@ -1,87 +1,70 @@
 {
-  "soc.test.testForked": {
+  "cpu.test.testForked": {
     "mill.javalib.JvmWorkerModule.scalalibClasspath": {
       "mill.javalib.JvmWorkerModule.repositories": {},
       "mill.javalib.JvmWorkerModule.checkGradleModules": {}
     },
-    "soc.test.testLogLevel": {},
-    "soc.test.testSandboxWorkingDir": {},
-    "soc.test.allForkEnv": {
-      "soc.test.allForkEnv.super.RunModule": {
-        "soc.test.forkEnv": {}
-      }
-    },
+    "cpu.test.resources.super.JavaModule": {},
+    "cpu.test.forkWorkingDir": {},
+    "cpu.test.testReportXml": {},
     "mill.javalib.JvmWorkerModule.testrunnerEntrypointClasspath": {},
-    "soc.test.forkArgs": {},
-    "soc.test.testFramework": {},
-    "soc.test.testForkGrouping": {
-      "soc.test.discoveredTestClasses": {}
+    "cpu.test.forkArgs": {},
+    "cpu.test.testFramework": {},
+    "cpu.javaHome": {
+      "cpu.jvmIndexVersion": {},
+      "cpu.jvmId": {}
     },
-    "soc.test.testParallelism": {},
-    "soc.test.forkWorkingDir": {},
-    "soc.test.runClasspath": {
-      "soc.test.resolvedRunMvnDeps": {
-        "soc.test.scalaOrganization": {
-          "soc.scalaOrganization": {}
-        },
-        "soc.test.artifactTypes": {},
+    "cpu.test.runClasspath": {
+      "cpu.test.resolvedRunMvnDeps": {
+        "cpu.test.runMvnDeps": {},
         "cpu.repositories": {},
-        "soc.test.runMvnDeps": {},
-        "soc.test.checkGradleModules": {},
-        "soc.test.scalaVersion": {
-          "soc.scalaVersion": {}
+        "cpu.test.depManagement": {
+          "cpu.depManagement": {},
+          "cpu.test.depManagement.super.JavaModule": {}
         },
-        "soc.test.platformSuffix": {},
-        "soc.test.mvnDeps": {
-          "soc.test.mvnDeps.super.mill.javalib.JavaModule": {}
-        },
-        "soc.test.compileMvnDeps": {},
-        "soc.test.transitiveCoursierProjects": {
-          "soc.mvnDeps": {
-            "soc.mvnDeps.super.mill.javalib.JavaModule": {}
-          },
-          "soc.bomMvnDeps": {},
-          "soc.runMvnDeps": {},
-          "soc.depManagement": {},
-          "soc.compileMvnDeps": {},
-          "soc.transitiveCoursierProjects": {
-            "cpu.mandatoryMvnDeps": {
-              "cpu.scalaLibraryMvnDeps": {},
-              "cpu.mandatoryMvnDeps.super.javalib.JavaModule": {}
-            },
-            "cpu.mvnDeps": {
-              "cpu.mvnDeps.super.mill.javalib.JavaModule": {}
-            },
-            "cpu.runMvnDeps": {},
-            "cpu.depManagement": {},
-            "cpu.compileMvnDeps": {},
-            "cpu.transitiveCoursierProjects": {},
-            "cpu.scalaVersion": {},
-            "cpu.bomMvnDeps": {},
-            "cpu.platformSuffix": {}
-          },
-          "soc.mandatoryMvnDeps": {
-            "soc.mandatoryMvnDeps.super.javalib.JavaModule": {},
-            "soc.scalaLibraryMvnDeps": {}
-          },
-          "soc.platformSuffix": {}
-        },
-        "soc.repositories": {},
-        "soc.test.mandatoryMvnDeps": {
-          "soc.test.scalaTestStyles": {},
-          "soc.test.scalaTestVersion": {},
-          "soc.test.mandatoryMvnDeps.super.scalalib.ScalaModule": {
-            "soc.test.mandatoryMvnDeps.super.javalib.JavaModule": {}
+        "cpu.test.mvnDeps": {
+          "cpu.mvnDeps": {
+            "cpu.mvnDeps.super.mill.javalib.JavaModule": {}
           }
         },
-        "soc.test.bomMvnDeps": {
-          "soc.test.bomMvnDeps.super.JavaModule": {}
+        "cpu.test.compileMvnDeps": {},
+        "cpu.test.mandatoryMvnDeps": {
+          "cpu.test.scalaTestStyles": {},
+          "cpu.test.mandatoryMvnDeps.super.scalalib.ScalaModule": {
+            "cpu.test.mandatoryMvnDeps.super.javalib.JavaModule": {}
+          },
+          "cpu.test.scalaTestVersion": {}
         },
-        "soc.test.depManagement": {
-          "soc.test.depManagement.super.JavaModule": {}
+        "cpu.test.scalaVersion": {},
+        "cpu.test.transitiveCoursierProjects": {
+          "cpu.mandatoryMvnDeps": {
+            "cpu.scalaLibraryMvnDeps": {},
+            "cpu.mandatoryMvnDeps.super.javalib.JavaModule": {}
+          },
+          "cpu.runMvnDeps": {},
+          "cpu.compileMvnDeps": {},
+          "cpu.transitiveCoursierProjects": {},
+          "cpu.scalaVersion": {},
+          "cpu.platformSuffix": {}
+        },
+        "cpu.test.platformSuffix": {},
+        "cpu.test.checkGradleModules": {},
+        "cpu.test.bomMvnDeps": {
+          "cpu.test.bomMvnDeps.super.JavaModule": {},
+          "cpu.bomMvnDeps": {}
+        },
+        "cpu.test.scalaOrganization": {
+          "cpu.scalaOrganization": {}
+        },
+        "cpu.test.artifactTypes": {}
+      },
+      "cpu.test.localClasspath": {
+        "cpu.test.localCompileClasspath": {
+          "cpu.test.compileResources": {},
+          "cpu.test.unmanagedClasspath": {}
         }
       },
-      "soc.test.transitiveLocalClasspath": {
+      "cpu.test.transitiveLocalClasspath": {
         "cpu.localClasspath": {
           "cpu.localRunClasspath": {
             "cpu.resources": {},
@@ -91,104 +74,40 @@
             "cpu.compileResources": {},
             "cpu.unmanagedClasspath": {}
           }
-        },
-        "soc.localClasspath": {
-          "soc.localRunClasspath": {
-            "soc.resources": {},
-            "soc.localRunClasspath.super.RunModule": {}
-          },
-          "soc.localCompileClasspath": {
-            "soc.compileResources": {},
-            "soc.unmanagedClasspath": {}
-          }
         }
       },
-      "soc.test.runClasspath.super.RunModule": {},
-      "soc.test.localClasspath": {
-        "soc.test.localCompileClasspath": {
-          "soc.test.compileResources": {},
-          "soc.test.unmanagedClasspath": {}
-        }
-      }
+      "cpu.test.runClasspath.super.RunModule": {}
     },
-    "soc.test.testUseArgsFile": {
-      "soc.test.runUseArgsFile": {
-        "soc.runUseArgsFile": {}
-      }
+    "cpu.test.testParallelism": {},
+    "cpu.test.testForkGrouping": {
+      "cpu.test.discoveredTestClasses": {}
     },
-    "soc.test.resources": {},
-    "soc.test.propagateEnv": {},
-    "soc.test.testReportXml": {},
-    "soc.test.testClasspath": {
-      "soc.test.localRunClasspath": {
-        "soc.test.localRunClasspath.super.RunModule": {},
-        "soc.test.compile": {
-          "soc.test.allSourceFiles": {
-            "soc.test.allSources": {
-              "soc.test.generatedSources": {},
-              "soc.test.sources": {}
-            }
+    "cpu.test.testClasspath": {
+      "cpu.test.localRunClasspath": {
+        "cpu.test.compile": {
+          "cpu.test.zincAuxiliaryClassFileExtensions": {
+            "cpu.test.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule": {}
           },
-          "soc.test.upstreamCompileOutput": {
-            "soc.compile": {
-              "soc.upstreamCompileOutput": {},
-              "soc.zincIncrementalCompilation": {},
-              "soc.allSourceFiles": {
-                "soc.allSources": {
-                  "soc.generatedSources": {},
-                  "soc.sources": {}
-                }
-              },
-              "soc.scalaCompilerClasspath": {},
-              "soc.allScalacOptions": {
-                "soc.mandatoryScalacOptions": {},
-                "soc.enablePluginScalacOptions": {}
-              },
-              "soc.mandatoryJavacOptions": {},
-              "soc.zincAuxiliaryClassFileExtensions": {
-                "soc.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule": {}
-              },
-              "soc.zincReportCachedProblems": {},
-              "soc.compileClasspath": {
-                "soc.resolvedMvnDeps": {
-                  "soc.artifactTypes": {}
-                }
-              }
-            },
+          "cpu.test.compileClasspath": {
+            "cpu.test.resolvedMvnDeps": {},
             "cpu.compile": {
-              "cpu.javacOptions": {},
               "cpu.zincReportCachedProblems": {},
               "cpu.upstreamCompileOutput": {},
               "cpu.allScalacOptions": {
                 "cpu.enablePluginScalacOptions": {},
-                "cpu.mandatoryScalacOptions": {},
-                "cpu.scalacOptions": {
-                  "cpu.scalacOptions.super.mill.scalalib.ScalaModule": {}
-                }
+                "cpu.mandatoryScalacOptions": {}
               },
               "cpu.mandatoryJavacOptions": {},
-              "cpu.javaHome": {
-                "cpu.jvmIndexVersion": {},
-                "cpu.jvmId": {}
-              },
               "cpu.allSourceFiles": {
                 "cpu.allSources": {
                   "cpu.generatedSources": {},
                   "cpu.sources": {}
                 }
               },
-              "cpu.scalaCompilerClasspath": {
-                "cpu.checkGradleModules": {}
-              },
+              "cpu.scalaCompilerClasspath": {},
               "cpu.compileClasspath": {
                 "cpu.resolvedMvnDeps": {
                   "cpu.artifactTypes": {}
-                }
-              },
-              "cpu.scalaOrganization": {},
-              "cpu.scalacPluginClasspath": {
-                "cpu.scalacPluginMvnDeps": {
-                  "cpu.scalacPluginMvnDeps.super.mill.scalalib.ScalaModule": {}
                 }
               },
               "cpu.zincIncrementalCompilation": {},
@@ -197,52 +116,63 @@
               }
             }
           },
-          "soc.test.mandatoryJavacOptions": {},
-          "soc.test.zincReportCachedProblems": {},
-          "soc.test.compileClasspath": {
-            "soc.test.resolvedMvnDeps": {}
+          "cpu.test.allScalacOptions": {
+            "cpu.test.enablePluginScalacOptions": {
+              "cpu.test.scalacPluginMvnDeps": {}
+            },
+            "cpu.test.mandatoryScalacOptions": {
+              "cpu.test.mandatoryScalacOptions.super.ScalaModule": {}
+            },
+            "cpu.test.scalacOptions": {
+              "cpu.scalacOptions": {
+                "cpu.scalacOptions.super.mill.scalalib.ScalaModule": {}
+              }
+            }
+          },
+          "cpu.test.allSourceFiles": {
+            "cpu.test.allSources": {
+              "cpu.test.sources": {},
+              "cpu.test.generatedSources": {}
+            }
+          },
+          "cpu.test.javacOptions": {
+            "cpu.javacOptions": {}
           },
           "mill.javalib.JvmWorkerModule.internalWorker": {
             "mill.javalib.JvmWorkerModule.classpath": {},
             "mill.javalib.JvmWorkerModule.zincLogDebug": {}
           },
-          "soc.test.scalacPluginClasspath": {
-            "soc.scalacPluginClasspath": {
-              "soc.scalacPluginMvnDeps": {
-                "soc.scalacPluginMvnDeps.super.mill.scalalib.ScalaModule": {}
+          "cpu.test.zincReportCachedProblems": {},
+          "cpu.test.scalacPluginClasspath": {
+            "cpu.scalacPluginClasspath": {
+              "cpu.scalacPluginMvnDeps": {
+                "cpu.scalacPluginMvnDeps.super.mill.scalalib.ScalaModule": {}
               },
-              "soc.checkGradleModules": {}
+              "cpu.checkGradleModules": {}
             }
           },
-          "soc.test.zincAuxiliaryClassFileExtensions": {
-            "soc.test.zincAuxiliaryClassFileExtensions.super.javalib.JavaModule": {}
+          "cpu.test.zincIncrementalCompilation": {},
+          "cpu.test.mandatoryJavacOptions": {},
+          "cpu.test.scalaCompilerClasspath": {
+            "cpu.test.scalaLibraryMvnDeps": {}
           },
-          "soc.test.allScalacOptions": {
-            "soc.test.scalacOptions": {
-              "soc.scalacOptions": {
-                "soc.scalacOptions.super.mill.scalalib.ScalaModule": {}
-              }
-            },
-            "soc.test.mandatoryScalacOptions": {
-              "soc.test.mandatoryScalacOptions.super.ScalaModule": {}
-            },
-            "soc.test.enablePluginScalacOptions": {
-              "soc.test.scalacPluginMvnDeps": {}
-            }
-          },
-          "soc.test.scalaCompilerClasspath": {
-            "soc.test.scalaLibraryMvnDeps": {}
-          },
-          "soc.test.javacOptions": {
-            "soc.javacOptions": {}
-          },
-          "soc.test.zincIncrementalCompilation": {}
-        }
+          "cpu.test.upstreamCompileOutput": {}
+        },
+        "cpu.test.localRunClasspath.super.RunModule": {}
       }
     },
-    "soc.javaHome": {
-      "soc.jvmId": {},
-      "soc.jvmIndexVersion": {}
-    }
+    "cpu.test.testSandboxWorkingDir": {},
+    "cpu.test.testUseArgsFile": {
+      "cpu.test.runUseArgsFile": {
+        "cpu.runUseArgsFile": {}
+      }
+    },
+    "cpu.test.propagateEnv": {},
+    "cpu.test.allForkEnv": {
+      "cpu.test.allForkEnv.super.RunModule": {
+        "cpu.test.forkEnv": {}
+      }
+    },
+    "cpu.test.testLogLevel": {}
   }
 }

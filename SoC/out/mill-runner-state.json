@@ -1,22 +1,17 @@
 {
     "workerCache": {
         "mill.javalib.JvmWorkerModule.internalWorker": {
-            "identityHashCode": 68866931,
-            "inputHash": -1888520893
+            "identityHashCode": 836903727,
+            "inputHash": 1282665226
         }
     },
     "evalWatched": [
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/src",
         "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/compile-resources",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/test/resources",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/scala",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/java",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/test/java",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/test/scala",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/compile-resources",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/resources",
-        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/resources"
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/resources",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/test/resources",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/test/compile-resources",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/test/src",
+        "/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/src"
     ],
     "moduleWatched": [],
     "classLoaderIdentity": null,

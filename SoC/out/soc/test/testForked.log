@@ -5,6 +5,7 @@ maincode.SoCTest
 maincode.SoCTest
 maincode.SoCTest
 maincode.SoCTest
+maincode.SoCTest
 [32mSoCTest:[0m
 maincode.SoCTest
 [32mSoC[0m
@@ -96,8 +97,6 @@ maincode.SoCTest
 maincode.SoCTest
 maincode.SoCTest
 maincode.SoCTest
-maincode.SoCTest
-maincode.SoCTest
 maincode.SoCTest 1s
 maincode.SoCTest 1s
 maincode.SoCTest 1s
@@ -193,7 +192,6 @@ maincode.SoCTest 1s
 maincode.SoCTest 1s
 maincode.SoCTest 1s
 maincode.SoCTest 1s
-maincode.SoCTest 1s
 maincode.SoCTest 2s
 maincode.SoCTest 2s
 maincode.SoCTest 2s
@@ -290,24 +288,6 @@ maincode.SoCTest 2s
 maincode.SoCTest 2s
 maincode.SoCTest 2s
 maincode.SoCTest 2s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
-maincode.SoCTest 3s
 maincode.SoCTest 3s
 maincode.SoCTest 3s
 maincode.SoCTest 3s
@@ -351,8 +331,7 @@ maincode.SoCTest 3s
 maincode.SoCTest 3s
 [32m- should 正确执行 3 + 5 = 8[0m
 maincode.SoCTest 3s
-maincode.SoCTest 3s
-[36mRun completed in 3 seconds, 662 milliseconds.[0m
+[36mRun completed in 3 seconds, 480 milliseconds.[0m
 [36mTotal number of tests run: 1[0m
 [36mSuites: completed 1, aborted 0[0m
 [36mTests: succeeded 1, failed 0, canceled 0, ignored 0, pending 0[0m

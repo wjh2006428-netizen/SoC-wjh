@@ -1,0 +1,57 @@
+make: Entering directory '/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator'
+ls . | grep -v Makefile | grep -v execution-script.txt | grep -v sourceFiles.F | xargs rm -rf
+\
+/usr/bin/verilator \
+	'--cc' \
+	'--exe' \
+	'--build' \
+	'-o' \
+	'../simulation' \
+	'--top-module' \
+	'svsimTestbench' \
+	'--Mdir' \
+	'verilated-sources' \
+	'--assert' \
+	'-j' \
+	'0' \
+	'+incdir+/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/primary-sources/verification/assume' \
+	'+incdir+/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/primary-sources/verification/cover' \
+	'+incdir+/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/primary-sources/verification/assert' \
+	'+incdir+/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/primary-sources/verification' \
+	'+incdir+/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/primary-sources' \
+	'--timescale' \
+	'1ns/100ps' \
+	'--trace' \
+	'--trace-structs' \
+	'-CFLAGS' \
+	'-std=c++17 -I/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT -DSVSIM_VERILATOR_TRACE_ENABLED' \
+	'+define+ASSERT_VERBOSE_COND=!svsimTestbench.reset' \
+	'+define+PRINTF_COND=!svsimTestbench.reset' \
+	'+define+STOP_COND=!svsimTestbench.reset' \
+	'+define+layer$Verification$Assert$Temporal' \
+	'+define+layer$Verification$Assume$Temporal' \
+	'+define+layer$Verification$Cover$Temporal' \
+	'+define+RANDOMIZE_REG_INIT' \
+	'+define+RANDOMIZE_MEM_INIT' \
+	'+define+RANDOMIZE_DELAY=1' \
+	'+define+RANDOM=$urandom' \
+	'+define+SVSIM_ENABLE_VCD_TRACING_SUPPORT' \
+'-F' \
+	'/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator/sourceFiles.F'
+make[1]: Entering directory '/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator/verilated-sources'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -I/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT -DSVSIM_VERILATOR_TRACE_ENABLED   -Os  -c -o c-dpi-bridge.o /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilatorc-dpi-bridge.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -I/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT -DSVSIM_VERILATOR_TRACE_ENABLED   -Os  -c -o simulation-driver.o /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilatorsimulation-driver.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -I/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT -DSVSIM_VERILATOR_TRACE_ENABLED   -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -I/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT -DSVSIM_VERILATOR_TRACE_ENABLED   -c -o verilated_dpi.o /usr/share/verilator/include/verilated_dpi.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -I/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT -DSVSIM_VERILATOR_TRACE_ENABLED   -c -o verilated_vcd_c.o /usr/share/verilator/include/verilated_vcd_c.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -I/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT -DSVSIM_VERILATOR_TRACE_ENABLED   -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+python3 /usr/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include VsvsimTestbench.cpp VsvsimTestbench__Dpi_Export__0.cpp VsvsimTestbench___024root__DepSet_hb8c279e6__0.cpp VsvsimTestbench___024root__DepSet_h80ae70f8__0.cpp VsvsimTestbench__Dpi.cpp VsvsimTestbench__Trace__0.cpp VsvsimTestbench___024root__Slow.cpp VsvsimTestbench___024root__DepSet_hb8c279e6__0__Slow.cpp VsvsimTestbench___024root__DepSet_h80ae70f8__0__Slow.cpp VsvsimTestbench__Syms.cpp VsvsimTestbench__Trace__0__Slow.cpp VsvsimTestbench__TraceDecls__0__Slow.cpp > VsvsimTestbench__ALL.cpp
+echo "" > VsvsimTestbench__ALL.verilator_deplist.tmp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -I/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator -DSVSIM_ENABLE_VERILATOR_SUPPORT -DSVSIM_VERILATOR_TRACE_ENABLED   -c -o VsvsimTestbench__ALL.o VsvsimTestbench__ALL.cpp
+g++    c-dpi-bridge.o simulation-driver.o verilated.o verilated_dpi.o verilated_vcd_c.o verilated_threads.o VsvsimTestbench__ALL.a    -pthread -lpthread -latomic   -o ../simulation
+rm VsvsimTestbench__ALL.verilator_deplist.tmp
+make[1]: Leaving directory '/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator/verilated-sources'
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+- Verilator: Built from 0.152 MB sources in 4 modules, into 0.176 MB in 12 C++ files needing 0.000 MB
+- Verilator: Walltime 3.275 s (elab=0.001, cvt=0.012, bld=3.254); cpu 0.036 s on 24 threads; alloced 50.199 MB
+make: Leaving directory '/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---stall-buffers-the-instruction-once/workdir-verilator'
