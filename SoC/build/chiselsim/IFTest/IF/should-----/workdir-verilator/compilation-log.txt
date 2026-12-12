@@ -53,5 +53,5 @@ rm VsvsimTestbench__ALL.verilator_deplist.tmp
 make[1]: Leaving directory '/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-----/workdir-verilator/verilated-sources'
 - V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
 - Verilator: Built from 0.142 MB sources in 4 modules, into 0.172 MB in 12 C++ files needing 0.000 MB
-- Verilator: Walltime 3.688 s (elab=0.001, cvt=0.015, bld=3.661); cpu 0.050 s on 24 threads; alloced 50.074 MB
+- Verilator: Walltime 2.472 s (elab=0.001, cvt=0.008, bld=2.457); cpu 0.020 s on 24 threads; alloced 50.211 MB
 make: Leaving directory '/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-----/workdir-verilator'

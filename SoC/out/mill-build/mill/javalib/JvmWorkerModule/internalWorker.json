@@ -1,7 +1,7 @@
 {
     "value": {
         "worker": "mill.javalib.JvmWorkerModule.internalWorker",
-        "toString": "mill.javalib.worker.JvmWorkerImpl@52961b89",
+        "toString": "mill.javalib.worker.JvmWorkerImpl@636427e2",
         "inputsHash": 1044010523
     },
     "valueHash": 1044010523,

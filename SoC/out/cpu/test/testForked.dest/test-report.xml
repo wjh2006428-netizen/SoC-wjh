@@ -1,20 +1,22 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<testsuites tests="6" failures="0" errors="0" skipped="0" time="22.645">
-        <testsuite name="cpu.IFTest" tests="6" failures="0" errors="0" skipped="0" time="22.645" timestamp="2026-12-12T08:38:45">
+<testsuites tests="7" failures="0" errors="0" skipped="0" time="17.564">
+        <testsuite name="cpu.IFTest" tests="7" failures="0" errors="0" skipped="0" time="17.564" timestamp="2026-12-12T14:11:28">
         <properties>
         
       </properties>
-        <testcase classname="cpu.IFTest" name="IF should 取指测试" time="4.576">
+        <testcase classname="cpu.IFTest" name="IF should 取指测试" time="3.056">
           
-        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - sequential fetch" time="3.571">
+        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - sequential fetch" time="2.386">
           
-        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - addr.ready low blocks both" time="3.784">
+        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - addr.ready low blocks both" time="2.447">
           
-        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - stall buffers the instruction once" time="3.432">
+        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - stall buffers the instruction once" time="2.437">
           
-        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - jump discards the fetched instruction" time="3.814">
+        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - jump discards the fetched instruction" time="2.414">
           
-        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - jump while addr.ready low holds old address" time="3.468">
+        </testcase><testcase classname="cpu.IFTest" name="IF should same-cycle fire - jump while addr.ready low holds old address" time="2.438">
+          
+        </testcase><testcase classname="cpu.IFTest" name="IF should properly fetch instructions when I-Cache is stalled and when jump is asserted" time="2.386">
           
         </testcase>
       </testsuite>

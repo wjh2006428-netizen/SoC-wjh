@@ -53,5 +53,5 @@ rm VsvsimTestbench__ALL.verilator_deplist.tmp
 make[1]: Leaving directory '/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---jump-discards-the-fetched-instruction/workdir-verilator/verilated-sources'
 - V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
 - Verilator: Built from 0.153 MB sources in 4 modules, into 0.176 MB in 12 C++ files needing 0.000 MB
-- Verilator: Walltime 3.633 s (elab=0.001, cvt=0.012, bld=3.613); cpu 0.035 s on 24 threads; alloced 50.223 MB
+- Verilator: Walltime 2.313 s (elab=0.001, cvt=0.009, bld=2.298); cpu 0.023 s on 24 threads; alloced 50.223 MB
 make: Leaving directory '/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build/chiselsim/IFTest/IF/should-same-cycle-fire---jump-discards-the-fetched-instruction/workdir-verilator'

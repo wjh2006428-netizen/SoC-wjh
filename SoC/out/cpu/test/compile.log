@@ -1,6 +1,6 @@
-[info] compiling 1 Scala source to /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/test/compile.dest/classes ...
-[warn] /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/test/src/IFTest.scala:12:49: method apply in object CompilationSettings is deprecated (since Chisel 7.1.0): use 'CompilationSettings.default' and 'with<name>' helpers
-[warn]     verilatorSettings = svsim.verilator.Backend.CompilationSettings(
-[warn]                                                 ^
-[warn] one warning found
-[info] done compiling
+[0m[[0m[0minfo[0m] [0m[0mcompiling 1 Scala source to /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/test/compile.dest/classes ...[0m
+[0m[[0m[33mwarn[0m] [0m[0m/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/cpu/test/src/IFTest.scala:12:49: method apply in object CompilationSettings is deprecated (since Chisel 7.1.0): use 'CompilationSettings.default' and 'with<name>' helpers[0m
+[0m[[0m[33mwarn[0m] [0m[0m    verilatorSettings = svsim.verilator.Backend.CompilationSettings([0m
+[0m[[0m[33mwarn[0m] [0m[0m                                                ^[0m
+[0m[[0m[33mwarn[0m] [0m[0mone warning found[0m
+[0m[[0m[0minfo[0m] [0m[0mdone compiling[0m

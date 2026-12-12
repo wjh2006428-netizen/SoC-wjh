@@ -1,4 +1,4 @@
-[2026-12-12T16:38:08.084531186|req#0] [33mZincCompileMixed[39m(
+[2026-12-12T22:11:01.103278074|req#0] [33mZincCompileMixed[39m(
   upstreamCompileOutput = [33mList[39m(
     [33mCompilationResult[39m(
       analysisFile = /home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/cpu/compile.dest/zinc,
@@ -139,5 +139,5 @@
   incrementalCompilation = [32mtrue[39m,
   auxiliaryClassFileExtensions = [33mList[39m()
 )
-[2026-12-12T16:38:08.087031877|req#0] Using local Zinc instance
-[2026-12-12T16:38:21.866224336|req#0] Compilation took 13773ms
+[2026-12-12T22:11:01.104813672|req#0] Using local Zinc instance
+[2026-12-12T22:11:09.679300224|req#0] Compilation took 8570ms
