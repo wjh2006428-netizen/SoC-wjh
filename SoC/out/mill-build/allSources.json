@@ -1,9 +1,0 @@
-{
-    "value": [
-        "ref:v0:e929006f:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/build.mill",
-        "ref:v0:c984eca8:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/mill-build/src",
-        "ref:v0:171a3749:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/out/mill-build/generatedScriptSources.dest/support"
-    ],
-    "valueHash": -1070014679,
-    "inputsHash": -1270959712
-}

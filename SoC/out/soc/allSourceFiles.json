@@ -1,9 +1,0 @@
-{
-    "value": [
-        "ref:v0:ae3a6863:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/scala/SoCElaborate.scala",
-        "ref:v0:f2185a8b:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/scala/SoC.scala",
-        "ref:v0:a92c5172:/home/wjh_mamaa/digital-ic-proj/ysyx_learning/SoC/soc/src/main/scala/RV32I.scala"
-    ],
-    "valueHash": 1144710487,
-    "inputsHash": 1176740099
-}
