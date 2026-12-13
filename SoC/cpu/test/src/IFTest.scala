@@ -18,6 +18,9 @@ class IFTest extends AnyFlatSpec with Matchers with ChiselSim {
     )
   )
 
+  private val NOP     = 0x00000013
+  private val FENCE_I = 0x0000100F
+
   private var dut: IF = _
 
   private def poke_jump(jump: Boolean, next_pc: Int): Unit = {
@@ -40,6 +43,16 @@ class IFTest extends AnyFlatSpec with Matchers with ChiselSim {
     I_Cache_answer_data(addr_bits, addr_valid && addr_ready)
     I_Cache_answer_addr(addr_ready)
   }
+  // 新增：按地址表返回指令的组合 memory（未定义地址当 NOP）
+  private def I_Cache_answer_comb_mem(mem: Map[Int, Int], addr_ready: Boolean): Unit = {
+    val addr_valid = dut.io.if_interface.read.addr.valid.peekBoolean()
+    val addr_bits  = dut.io.if_interface.read.addr.bits.peek().litValue.toInt
+    I_Cache_answer_data(mem.getOrElse(addr_bits, NOP), addr_valid && addr_ready)
+    I_Cache_answer_addr(addr_ready)
+  }
+  // 新增：FENCE.I 握手信号
+  private def poke_pipe_drained(v: Boolean): Unit   = { dut.io.pipe_drained.poke(v.B) }
+  private def poke_invalidate_done(v: Boolean): Unit = { dut.io.icache_invalidate_done.poke(v.B) }
 
   private def runIF(waves: Boolean = true)(body: => Unit): Unit = {
     simulate(new IF) { d =>
@@ -49,6 +62,9 @@ class IFTest extends AnyFlatSpec with Matchers with ChiselSim {
       poke_stall(false)
       I_Cache_answer_addr(true)
       I_Cache_answer_data(0, false)
+      // 新增：FENCE.I 相关输入的默认值
+      poke_pipe_drained(false)
+      poke_invalidate_done(false)
       dut.reset.poke(true)
       dut.clock.step(4)
       dut.reset.poke(false)
@@ -59,6 +75,7 @@ class IFTest extends AnyFlatSpec with Matchers with ChiselSim {
   "IF" should "取指测试" in runIF() {
     dut.io.if_interface.read.addr.valid.expect(true.B)
     dut.io.if_interface.read.addr.bits.expect(0.U)
+    dut.io.inst_pc.expect(0.U)
     dut.clock.step(1)
 
     I_Cache_answer_data(0x13, true)
@@ -76,6 +93,7 @@ class IFTest extends AnyFlatSpec with Matchers with ChiselSim {
       I_Cache_answer_comb(addr_ready = true)
       dut.io.if_interface.read.addr.valid.expect(true.B)
       dut.io.if_interface.read.addr.bits.expect(pc.U(32.W))
+      dut.io.inst_pc.expect(pc.U(32.W))
       dut.io.inst_valid_o.expect(true.B)
       dut.io.inst_out.expect(pc.U(32.W))
       dut.clock.step(1)
@@ -203,5 +221,88 @@ class IFTest extends AnyFlatSpec with Matchers with ChiselSim {
     dut.clock.step(1)
     poke_stall(true)
     dut.clock.step(10)
+  }
+
+  // FENCE.I 用例
+  "IF" should "fence.i - stops fetch, emits NOP, invalidates after drain" in runIF() {
+    val mem = Map(0 -> NOP, 4 -> NOP, 8 -> FENCE_I, 12 -> NOP, 16 -> NOP)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.inst_pc.expect(0.U)
+    dut.clock.step(1)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.inst_pc.expect(4.U)
+    dut.clock.step(1)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.inst_out.expect(NOP.U(32.W))
+    dut.io.inst_valid_o.expect(true.B)
+    dut.io.inst_pc.expect(8.U)
+    dut.clock.step(1)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.if_interface.read.addr.valid.expect(false.B)
+    dut.io.inst_out.expect(NOP.U(32.W))
+    dut.io.inst_valid_o.expect(true.B)
+    dut.io.inst_pc.expect(8.U)
+    dut.io.icache_invalidate.expect(false.B)
+    dut.clock.step(1)
+    poke_pipe_drained(true)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.icache_invalidate.expect(false.B)
+    dut.clock.step(1)
+    dut.io.icache_invalidate.expect(true.B)
+    poke_pipe_drained(false)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.if_interface.read.addr.valid.expect(false.B)
+    dut.io.inst_pc.expect(8.U)
+    dut.clock.step(1)
+    dut.io.icache_invalidate.expect(true.B)
+    poke_invalidate_done(true)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.clock.step(1)
+    poke_invalidate_done(false)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.if_interface.read.addr.valid.expect(true.B)
+    dut.io.if_interface.read.addr.bits.expect(12.U)
+    dut.io.inst_pc.expect(12.U)
+    dut.io.inst_out.expect(NOP.U(32.W))
+    dut.io.icache_invalidate.expect(false.B)
+  }
+
+  "IF" should "fence.i - no invalidate before pipeline drains" in runIF() {
+    val mem = Map(0 -> NOP, 4 -> NOP, 8 -> FENCE_I)
+    I_Cache_answer_comb_mem(mem, true); dut.clock.step(1)
+    I_Cache_answer_comb_mem(mem, true); dut.clock.step(1)
+    I_Cache_answer_comb_mem(mem, true); dut.clock.step(1)
+    for (_ <- 0 until 5) {
+      I_Cache_answer_comb_mem(mem, true)
+      dut.io.icache_invalidate.expect(false.B)
+      dut.io.inst_valid_o.expect(true.B)
+      dut.clock.step(1)
+    }
+    poke_pipe_drained(true)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.clock.step(1)
+    dut.io.icache_invalidate.expect(true.B)
+  }
+  "IF" should "fence.i - jump during fence cancels invalidation" in runIF() {
+    val mem = Map(0 -> NOP, 4 -> NOP, 8 -> FENCE_I)
+    I_Cache_answer_comb_mem(mem, true); dut.clock.step(1)
+    I_Cache_answer_comb_mem(mem, true); dut.clock.step(1)
+    I_Cache_answer_comb_mem(mem, true); dut.clock.step(1)
+    poke_pipe_drained(true)
+    poke_jump(true, 0x100)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.inst_valid_o.expect(false.B)
+    dut.io.icache_invalidate.expect(false.B)
+    dut.clock.step(1)
+    poke_jump(false, 0)
+    poke_pipe_drained(false)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.if_interface.read.addr.valid.expect(true.B)
+    dut.io.if_interface.read.addr.bits.expect(0x100.U)
+    dut.io.icache_invalidate.expect(false.B)
+    dut.clock.step(1)
+    I_Cache_answer_comb_mem(mem, true)
+    dut.io.if_interface.read.addr.bits.expect(0x104.U)
+    dut.io.icache_invalidate.expect(false.B)
   }
 }
