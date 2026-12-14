@@ -1,6 +1,9 @@
 package cpu
 import chisel3._
 import chisel3.util._
+object RAS_TYPE extends ChiselEnum {
+  val NONE,  PUSH, POP ,POP_PUSH= Value
+}
 class IF extends Module {
   val io = IO(
     new Bundle {
@@ -16,6 +19,8 @@ class IF extends Module {
       val pipe_drained = Input(Bool())              // 后端“全级都是 NOP”
       val icache_invalidate = Output(Bool())        // 通知 I-Cache 全无效
       val icache_invalidate_done = Input(Bool())    // I-Cache 完成无效化
+      val ras_type = Output(RAS_TYPE())
+      val btb_bht_en = Output(Bool())
     }
   )
   val req  = io.if_interface.read.addr
@@ -92,4 +97,29 @@ class IF extends Module {
     buf_inst  := resp.bits
     buf_valid := true.B
   }
+// 预译码
+ val is_jal = io.inst_out(6,0) === "b1101111".U
+ val is_jalr = io.inst_out(6,0) === "b1100111".U
+ val ras_type = WireInit(RAS_TYPE.NONE)
+when(is_jal){
+  ras_type := Mux(io.inst_out(11,7)===1.U || io.inst_out(11,7)===5.U, RAS_TYPE.PUSH, RAS_TYPE.NONE)
+} .elsewhen(is_jalr){
+  when(io.inst_out(11,7)===1.U || io.inst_out(11,7)===5.U){
+    when(io.inst_out(19,15)===1.U || io.inst_out(19,15)===5.U){
+      ras_type := Mux(io.inst_out(19,15)===io.inst_out(11,7), RAS_TYPE.PUSH, RAS_TYPE.POP_PUSH)
+    } .otherwise {
+      ras_type := RAS_TYPE.PUSH
+    }
+  } .otherwise {
+    ras_type := Mux(io.inst_out(19,15)===1.U || io.inst_out(19,15)===5.U, RAS_TYPE.POP, RAS_TYPE.NONE)
+  }
+} .otherwise {
+  ras_type := RAS_TYPE.NONE
+}
+when(ras_type === RAS_TYPE.NONE){
+  io.btb_bht_en := true.B
+}.otherwise {
+  io.btb_bht_en := false.B
+}
+io.ras_type := ras_type
 }
