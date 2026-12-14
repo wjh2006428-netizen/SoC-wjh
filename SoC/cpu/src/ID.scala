@@ -1,109 +1,155 @@
 package cpu
 import chisel3._
 import chisel3.util._
-// ===== 暂时注释：ID 是半成品（op1/op2/addr 未驱动，无法 elaborate），先做 IF 的 FENCE.I 验证 =====
-package cpu
-import chisel3._
-import chisel3.util._
-// 改：Value 不带参数（编码按声明顺序）；新增 NOP 作为未知指令的默认类型
+
+// 指令的功能分类：按格式粗分，具体操作由 alu_op 等信号区分
 object INSTR_TYPE extends ChiselEnum{
     val U_TYPE, J_TYPE, I_TYPE, B_TYPE, S_TYPE, R_TYPE, NOP = Value
 }
+// ALU 操作码
 object ALU_OP extends ChiselEnum{
     val ADD,SUB,AND,OR,LSL,LSR,ASR,XOR,EQ,SLT,SLTU,PASS = Value
 }
+// 访存宽度
 object LS_OP extends ChiselEnum{
     val WORD,HW,BYTE = Value
 }
+// CSR 读改写方式
 object CSR_OP extends ChiselEnum{
     val CSRRW,CSRRS,CSRRC,CSRRWI,CSRRSI,CSRRCI = Value
 }
 class ID extends Module{
-    // 改：补 val；改：新增 pc_i 预留
     val io = IO(new Bundle{
+        // 架构寄存器读端口
         val id_interface = new ID_interface
+        // IF 送来的指令与握手
         val stall_i = Input(Bool())
         val inst_i = Input(UInt(32.W))
         val inst_valid = Input(Bool())
         val flush = Input(Bool())
+        // 当前指令 PC：AUIPC / JAL 用
         val pc_i = Input(UInt(32.W))
+        // 送给 EX 的译码结果
         val alu_op = Output(ALU_OP())
         val op1 = Output(UInt(32.W))
         val op2 = Output(UInt(32.W))
-        val addr = Output(UInt(32.W))
+        // [新改] addr 改为 rd：写回架构寄存器的地址（5 位）
+        val rd = Output(UInt(5.W))
+        // [新改] 以下控制输出为新增
+        val rd_wen = Output(Bool())
+        val imm = Output(UInt(32.W))
+        val store_data = Output(UInt(32.W))
+        val b_type = Output(Bool())//是否反转比大小结果
+        val is_branch = Output(Bool())
+        val is_jal = Output(Bool())
+        val is_jalr = Output(Bool())
+        val is_ecall = Output(Bool())
+        val is_ebreak = Output(Bool())
+        val is_mret = Output(Bool())
+        val is_csr = Output(Bool())
+        val csr_addr = Output(UInt(12.W))
+        val csr_op = Output(CSR_OP())
+        val csr_wdata = Output(UInt(32.W))
+        val load = Output(Bool())
+        val load_type = Output(LS_OP())
+        val store = Output(Bool())
+        val store_type = Output(LS_OP())
+        val ls_ext = Output(Bool())//load/store按何种方式扩展
+        // [新改] 指令 PC 直通给 EX（JAL/JALR 的 pc+4、分支目标、mepc 都要用）
+        val pc = Output(UInt(32.W))
     })
-    // ===== 改：新增 opcode，替掉文件里所有 io.inst_i(6,0) 的重复切片 =====
-    val opcode = WireInit(0.U(7.W))
-    opcode := io.inst_i(6,0)
 
-    // 改：op_help 提前到所有使用者之前，并补 val
-    val op_help = WireInit(0.U(3.W))
-    op_help := io.inst_i(14,12)
+    // ===== [新改] 所有内部信号统一先在这里声明，后面再驱动（避免“先用后定义”）=====
+    val inst         = Wire(UInt(32.W))            // 本拍参与译码的指令
+    val opcode       = WireInit(0.U(7.W))
+    val op_help      = WireInit(0.U(3.W))
+    val rd_idx       = WireInit(0.U(5.W))
+    val rs1          = WireInit(0.U(5.W))
+    val rs2          = WireInit(0.U(5.W))
+    val read_instr   = WireInit(false.B)
+    val decode_en    = WireInit(false.B)
+    val instr_type   = Wire(INSTR_TYPE())
+    val imm          = WireInit(0.U(32.W))
+    val alu_op       = WireInit(ALU_OP.PASS)
+    val b_type       = WireInit(true.B)
+    val load         = WireInit(0.B)
+    val load_type    = WireInit(LS_OP.WORD)
+    val store        = WireInit(0.B)
+    val store_type   = WireInit(LS_OP.WORD)
+    val ls_ext       = WireInit(0.B)
+    val is_csr       = WireInit(0.B)
+    val is_ecall     = WireInit(0.B)
+    val is_ebreak    = WireInit(0.B)
+    val is_mret      = WireInit(0.B)
+    val csr_op       = WireInit(CSR_OP.CSRRW)
+    val csr_addr     = WireInit(0.U(12.W))
+    val csr_uimm     = WireInit(0.U(32.W))
+    val sys_000      = WireInit(false.B)
+    val is_jal       = WireInit(0.B)
+    val is_jalr      = WireInit(0.B)
+    val is_branch    = WireInit(0.B)
+    val ren_1        = WireInit(0.B)
+    val ren_2        = WireInit(0.B)
+    val rs1_data     = WireInit(0.U(32.W))
+    val rs2_data     = WireInit(0.U(32.W))
+    val use_pc       = WireInit(false.B)
+    val use_imm      = WireInit(false.B)
+    val csr_wdata    = WireInit(0.U(32.W))
+    val rd_wen       = WireInit(0.B)
 
-    // ===== 改：decode_en 去掉 stall_i（stall 由 IF/EX 的流水线寄存器保持）=====
-    val decode_en = WireInit(false.B)
+    // ===== [新改] 指令字段与读指令握手（MUX -> Mux）=====
+    read_instr := io.inst_valid && !io.stall_i
+    inst := Mux(read_instr, io.inst_i, 0.U(32.W))
+    opcode := inst(6,0)
+    op_help := inst(14,12)
+    rd_idx := inst(11,7)
+    rs1 := inst(19,15)
+    rs2 := inst(24,20)
+
+    // 译码使能：指令有效且没被冲刷；否则所有控制按 NOP 处理
     decode_en := io.inst_valid && !io.flush
 
-    // 改：补 val
-    val read_instr = WireInit(0.B)
-    read_instr := io.inst_valid && !io.stall_i
-
-    // 改：补 val；改：默认值 U_TYPE -> NOP
-    val instr_type = Wire(INSTR_TYPE())
-
-    // 改：decode_en 无效时压成 NOP
+    // opcode -> 指令类型；未识别或冲刷时按 NOP
     when(!decode_en){
         instr_type := INSTR_TYPE.NOP
     }.otherwise{
         instr_type := MuxLookup(opcode, INSTR_TYPE.NOP)(Seq(
-        "b0110111".U -> INSTR_TYPE.U_TYPE,
-        "b0010111".U -> INSTR_TYPE.U_TYPE,
-        "b1101111".U -> INSTR_TYPE.J_TYPE,
-        "b1100111".U -> INSTR_TYPE.I_TYPE,
-        "b1100011".U -> INSTR_TYPE.B_TYPE,
-        "b0000011".U -> INSTR_TYPE.I_TYPE,
-        "b0100011".U -> INSTR_TYPE.S_TYPE,
-        "b0010011".U -> INSTR_TYPE.I_TYPE,
-        "b0110011".U -> INSTR_TYPE.R_TYPE,
-        "b0001111".U -> INSTR_TYPE.I_TYPE,
-        "b1110011".U -> INSTR_TYPE.I_TYPE
-    ))
+            "b0110111".U -> INSTR_TYPE.U_TYPE,
+            "b0010111".U -> INSTR_TYPE.U_TYPE,
+            "b1101111".U -> INSTR_TYPE.J_TYPE,
+            "b1100111".U -> INSTR_TYPE.I_TYPE,
+            "b1100011".U -> INSTR_TYPE.B_TYPE,
+            "b0000011".U -> INSTR_TYPE.I_TYPE,
+            "b0100011".U -> INSTR_TYPE.S_TYPE,
+            "b0010011".U -> INSTR_TYPE.I_TYPE,
+            "b0110011".U -> INSTR_TYPE.R_TYPE,
+            "b0001111".U -> INSTR_TYPE.I_TYPE,
+            "b1110011".U -> INSTR_TYPE.I_TYPE
+        ))
     }
 
-    // 改：补 val
-    val rd = WireInit(0.U(5.W))
-    rd := io.inst_i(11,7)
-    val rs1 = WireInit(0.U(5.W))
-    rs1 := io.inst_i(19,15)
-    val rs2 = WireInit(0.U(5.W))
-    rs2 := io.inst_i(24,20)
-
-    // 改：补 val；改：MuxLookup -> MuxCase（选择器是枚举）；改：Cat 写法、U 型位宽、I 型扩展方向
-    val imm = WireInit(0.U(32.W))
+    // 立即数：U/J/B/S 拼接后符号扩展；
+    // I 型里只有 OP-IMM 的移位用 5 位 shamt（零扩展），其余 I 型（ADDI/LW/LHU/JALR…）符号扩展
     imm := MuxCase(0.U, Seq(
-        (instr_type === INSTR_TYPE.U_TYPE) -> Cat(io.inst_i(31,12), 0.U(12.W)),
+        (instr_type === INSTR_TYPE.U_TYPE) -> Cat(inst(31,12), 0.U(12.W)),
         (instr_type === INSTR_TYPE.J_TYPE) -> sign_ext(
-            Cat(io.inst_i(31),io.inst_i(19,12),io.inst_i(20),io.inst_i(30,21),0.U(1.W)),32),
+            Cat(inst(31),inst(19,12),inst(20),inst(30,21),0.U(1.W)),32),
         (instr_type === INSTR_TYPE.I_TYPE) -> Mux(
-            op_help === "b001".U || op_help === "b101".U,
-            zero_ext(io.inst_i(24,20),32),
-            sign_ext(io.inst_i(31,20),32)),
+            // [新改] 加 opcode 限制：只有 OP-IMM 的 funct3=001/101 才是移位；
+            //        LHU(funct3=101)、CSRRWI 等不再被误当成移位
+            (opcode === "b0010011".U) && (op_help === "b001".U || op_help === "b101".U),
+            zero_ext(inst(24,20),32),
+            sign_ext(inst(31,20),32)),
         (instr_type === INSTR_TYPE.B_TYPE) -> sign_ext(
-            Cat(io.inst_i(31),io.inst_i(7),io.inst_i(30,25),io.inst_i(11,8),0.U(1.W)),32),
+            Cat(inst(31),inst(7),inst(30,25),inst(11,8),0.U(1.W)),32),
         (instr_type === INSTR_TYPE.S_TYPE) -> sign_ext(
-            Cat(io.inst_i(31,25),io.inst_i(11,7)),32)
+            Cat(inst(31,25),inst(11,7)),32)
     ))
 
-    // 改：补 val（原来写的是 use_imm := WireInit(...)）
-    val use_imm = WireInit(0.B)
-    use_imm := instr_type === INSTR_TYPE.I_TYPE || instr_type === INSTR_TYPE.S_TYPE || instr_type === INSTR_TYPE.B_TYPE || instr_type === INSTR_TYPE.J_TYPE || instr_type === INSTR_TYPE.U_TYPE
-
-    // 改：补 val；改：MuxLookup -> MuxCase；改：三目 -> Mux
-    val alu_op = WireInit(ALU_OP.PASS)//指令在alu中的操作
+    // ALU 操作：按类型分类，再按 opcode/funct3 细分
     when(instr_type === INSTR_TYPE.U_TYPE){
-        alu_op := MuxCase(ALU_OP.PASS, Seq(
-            (opcode === "b0110111".U) -> ALU_OP.PASS,
-            (opcode === "b0010111".U) -> ALU_OP.ADD))
+        // [新改] LUI 与 AUIPC 都用 ADD：LUI 是 0+imm，AUIPC 是 pc+imm，不再依赖 PASS
+        alu_op := ALU_OP.ADD
     }.elsewhen(instr_type === INSTR_TYPE.J_TYPE){
         alu_op := ALU_OP.ADD
     }.elsewhen(instr_type === INSTR_TYPE.I_TYPE){
@@ -120,7 +166,7 @@ class ID extends Module{
                 (op_help === "b110".U) -> ALU_OP.OR,
                 (op_help === "b111".U) -> ALU_OP.AND,
                 (op_help === "b001".U) -> ALU_OP.LSL,
-                (op_help === "b101".U) -> Mux(io.inst_i(30) === 1.U, ALU_OP.ASR, ALU_OP.LSR)))
+                (op_help === "b101".U) -> Mux(inst(30) === 1.U, ALU_OP.ASR, ALU_OP.LSR)))
         }.elsewhen(opcode === "b0001111".U){
             alu_op := ALU_OP.PASS
         }.elsewhen(opcode === "b1110011".U){
@@ -139,7 +185,7 @@ class ID extends Module{
     }.elsewhen(instr_type === INSTR_TYPE.S_TYPE){
         alu_op := ALU_OP.ADD
     }.elsewhen(instr_type === INSTR_TYPE.R_TYPE){
-        when(io.inst_i(30) === 1.U){
+        when(inst(30) === 1.U){
             alu_op := MuxCase(ALU_OP.PASS, Seq(
                 (op_help === "b000".U) -> ALU_OP.SUB,
                 (op_help === "b101".U) -> ALU_OP.ASR))
@@ -158,61 +204,40 @@ class ID extends Module{
         alu_op := ALU_OP.PASS
     }
 
-    // 改：新增 b_type，1=不取反，0=取反（funct3[0] 为 0 时不取反）
-    val b_type = WireInit(true.B)
+    // 分支取反位：funct3[0]=0 不取反(1)，=1 取反(0)；非分支默认“不取反”
     when(instr_type === INSTR_TYPE.B_TYPE){
-        b_type := io.inst_i(12) === 0.U
+        b_type := inst(12) === 0.U
     }.otherwise{
         b_type := true.B
     }
 
-    // 改：补 val；改：inst_i -> io.inst_i；改：MuxLookup -> MuxCase；改：decode_en 门控
-    val load = WireInit(0.B)//是否读取内存
-    val load_type = WireInit(LS_OP.WORD)//读取内存的类型
+    // 访存控制：是否 load/store、宽度、扩展方式
     load := decode_en && (opcode === "b0000011".U)
-    // ===== 改：非 load 时 load_type 归位 WORD，避免输出垃圾值 =====
     load_type := Mux(load, MuxCase(LS_OP.WORD, Seq(
         (op_help === "b000".U) -> LS_OP.BYTE,
         (op_help === "b001".U) -> LS_OP.HW,
         (op_help === "b010".U) -> LS_OP.WORD,
         (op_help === "b100".U) -> LS_OP.BYTE,
         (op_help === "b101".U) -> LS_OP.HW)), LS_OP.WORD)
-    // 改：补 val；改：inst_i -> io.inst_i；改：MuxLookup -> MuxCase；改：decode_en 门控
-    val store = WireInit(0.B)//是否写入内存
-    val store_type = WireInit(LS_OP.WORD)//写入内存的类型
     store := decode_en && (opcode === "b0100011".U)
-    // ===== 改：非 store 时 store_type 归位 WORD =====
     store_type := Mux(store, MuxCase(LS_OP.WORD, Seq(
         (op_help === "b000".U) -> LS_OP.BYTE,
         (op_help === "b001".U) -> LS_OP.HW,
         (op_help === "b010".U) -> LS_OP.WORD)), LS_OP.WORD)
-    // 改：补 val
-    val ls_ext = WireInit(0.B)//对取出的数做什么扩展
-    when(load&&(op_help === "b100".U || op_help === "b101".U)){
+    when(load && (op_help === "b100".U || op_help === "b101".U)){
         ls_ext := 1.B
     }.otherwise{
         ls_ext := 0.B
     }
 
-    // 改：补 val 和默认值；改：inst_i -> io.inst_i；改：decode_en 门控
-    // ===== 改：补齐 otherwise；按 inst(31,20) 精确区分 ecall/ebreak/mret；
-    //            is_csr 只表示真正的 CSR 读改写（funct3∈{001,010,011,101,110,111}）=====
-    val is_csr = WireInit(0.B)
-    val is_ecall = WireInit(0.B)
-    val is_ebreak = WireInit(0.B)
-    val is_mret = WireInit(0.B)
-    val csr_op = WireInit(CSR_OP.CSRRW)
-    // ===== 改：新增 csr_addr / csr_uimm =====
-    // 注：机器模式下 csr[11:8] 应为 0011（M 模式），这里的合法性检查留给 CSR 模块，
-    //     ID 只负责把编号和立即数译出来（你说的“直接不在 ID 阶段处理也可”）
-    val csr_addr = WireInit(0.U(12.W))
-    val csr_uimm = WireInit(0.U(32.W))
+    // SYSTEM：CSR 读改写 + ecall/ebreak/mret
+    // [新改] funct3=000 的三条特殊指令：funct3/rs1/rd 必须为 0，再用 imm 区分，保证互斥
+    sys_000 := (op_help === 0.U) && (inst(19,15) === 0.U) && (inst(11,7) === 0.U)
     when(decode_en && opcode === "b1110011".U){
-        // funct3=000 的三条特殊指令，用 imm[11:0] 唯一区分
-        is_ecall  := io.inst_i(31,20) === "b000000000000".U
-        is_ebreak := io.inst_i(31,20) === "b000000000001".U
-        is_mret   := io.inst_i(31,20) === "b001100000010".U
-        // 真正的 CSR 读改写：funct3 只能是 001/010/011/101/110/111（100 非法，不置位）
+        is_ecall  := sys_000 && (inst(31,20) === "b000000000000".U)
+        is_ebreak := sys_000 && (inst(31,20) === "b000000000001".U)
+        is_mret   := sys_000 && (inst(31,20) === "b001100000010".U)
+        // 真正的 CSR 读改写只有这六种 funct3
         is_csr    := (op_help === "b001".U) || (op_help === "b010".U) || (op_help === "b011".U) ||
                      (op_help === "b101".U) || (op_help === "b110".U) || (op_help === "b111".U)
         csr_op := MuxCase(CSR_OP.CSRRW, Seq(
@@ -222,10 +247,9 @@ class ID extends Module{
             (op_help === "b101".U) -> CSR_OP.CSRRWI,
             (op_help === "b110".U) -> CSR_OP.CSRRSI,
             (op_help === "b111".U) -> CSR_OP.CSRRCI))
-        // CSR 编号
-        csr_addr := io.inst_i(31,20)
-        // 只有立即数型（101/110/111）用 rs1 字段当 zimm，其余给 0
-        csr_uimm := Mux(op_help(2) === 1.U, zero_ext(io.inst_i(19,15),32), 0.U)
+        csr_addr := inst(31,20)
+        // 只有立即数型（101/110/111）用 rs1 字段当 zimm
+        csr_uimm := Mux(op_help(2) === 1.U, zero_ext(inst(19,15),32), 0.U)
     }.otherwise{
         is_csr := 0.B
         is_ecall := 0.B
@@ -236,31 +260,86 @@ class ID extends Module{
         csr_uimm := 0.U
     }
 
-    // ===== 改：新增 rd_wen；CSR 读改写也写 rd，写回源用 is_csr 区分（普通/CSR）=====
-    val rd_wen = WireInit(0.B)
-    rd_wen := decode_en && (
-        opcode === "b0110011".U ||   // OP
-        opcode === "b0010011".U ||   // OP-IMM
-        opcode === "b0000011".U ||   // LOAD
-        opcode === "b0110111".U ||   // LUI
-        opcode === "b0010111".U ||   // AUIPC
-        opcode === "b1101111".U ||   // JAL
-        opcode === "b1100111".U ||   // JALR
-        is_csr)                      // CSRRW/S/C/I...（读旧 CSR 写 rd）
-
-    // ===== 改：原 jump_decode 拆成 is_jal / is_jalr / is_branch 三个信号 =====
-    //（原注释：是否是跳转指令）
-    val is_jal = WireInit(0.B)
+    // 跳转/分支类型（无条件跳转与条件分支分开，便于分支预测）
     is_jal := decode_en && (opcode === "b1101111".U)
-    val is_jalr = WireInit(0.B)
     is_jalr := decode_en && (opcode === "b1100111".U)
-    val is_branch = WireInit(0.B)
     is_branch := decode_en && (opcode === "b1100011".U)
 
-    // ===== 改：fence_i 加 decode_en 门控，改用 funct3 判定；
-    //            FENCE 在本 CPU 中当空指令（严格顺序），所以不再单独出 is_fence =====
-    val fence_i = WireInit(0.B)
-    fence_i := decode_en && (opcode === "b0001111".U) && (op_help === "b001".U)
+    // 读寄存器使能：哪些指令读 rs1 / rs2
+    ren_1 := decode_en && (
+        (opcode === "b1100111".U) || (opcode === "b0000011".U) || (opcode === "b0010011".U) ||
+        (instr_type === INSTR_TYPE.B_TYPE) || (instr_type === INSTR_TYPE.S_TYPE) ||
+        (instr_type === INSTR_TYPE.R_TYPE) ||
+        (is_csr && (op_help(2) === 0.U)))          // [新改] 0.B -> 0.U
+    ren_2 := decode_en && (
+        (instr_type === INSTR_TYPE.B_TYPE) || (instr_type === INSTR_TYPE.S_TYPE) ||
+        (instr_type === INSTR_TYPE.R_TYPE))
 
+    // 架构寄存器组合读：地址通道发 rs1/rs2，数据通道恒 ready
+    io.id_interface.read_1.addr.valid := ren_1
+    io.id_interface.read_2.addr.valid := ren_2
+    io.id_interface.read_1.addr.bits := rs1
+    io.id_interface.read_2.addr.bits := rs2
+    io.id_interface.read_1.data.ready := true.B     // [新改]
+    io.id_interface.read_2.data.ready := true.B     // [新改]
+
+    when(ren_1 && io.id_interface.read_1.data.fire){
+        rs1_data := io.id_interface.read_1.data.bits
+    }.otherwise{
+        rs1_data := 0.U(32.W)
+    }
+    when(ren_2 && io.id_interface.read_2.data.fire){
+        rs2_data := io.id_interface.read_2.data.bits
+    }.otherwise{
+        rs2_data := 0.U(32.W)
+    }
+
+    // [新改] 操作数选择：
+    //   A 口：JAL/AUIPC 用 pc，其余用 rs1（LUI 不读 rs1，rs1_data 自然为 0）
+    //   B 口：I/J/U/S 用立即数，R/B 用 rs2（S 的立即数用来算地址，rs2 另作 store_data）
+    use_pc := (instr_type === INSTR_TYPE.J_TYPE) ||
+              ((instr_type === INSTR_TYPE.U_TYPE) && (opcode === "b0010111".U))
+    use_imm := ((instr_type === INSTR_TYPE.I_TYPE) && (opcode =/= "b1110011".U)) ||
+               (instr_type === INSTR_TYPE.J_TYPE) ||
+               (instr_type === INSTR_TYPE.U_TYPE) ||
+               (instr_type === INSTR_TYPE.S_TYPE)
+    io.op1 := Mux(use_pc, io.pc_i, rs1_data)
+    io.op2 := Mux(use_imm, imm, rs2_data)
+
+    // [新改] store 的数据单独送出；地址由 op1(rs1)+op2(imm) 在 EX 算
+    io.store_data := rs2_data
+
+    // [新改] CSR 写操作数：寄存器型取 rs1，立即数型取 zimm（0.U 补成 32 位）
+    csr_wdata := Mux(is_csr, Mux(ren_1, rs1_data, csr_uimm), 0.U(32.W))
+
+    // 写回 rd 使能：哪些指令会写架构寄存器（CSR 的写回值由 CSR 模块给）
+    rd_wen := decode_en && (
+        opcode === "b0110011".U || opcode === "b0010011".U || opcode === "b0000011".U ||
+        opcode === "b0110111".U || opcode === "b0010111".U ||
+        opcode === "b1101111".U || opcode === "b1100111".U ||
+        is_csr)
+
+    // 输出
+    io.alu_op := alu_op
+    io.rd := rd_idx
+    io.rd_wen := rd_wen
+    io.imm := imm
+    io.b_type := b_type
+    io.is_branch := is_branch
+    io.is_jal := is_jal
+    io.is_jalr := is_jalr
+    io.is_ecall := is_ecall
+    io.is_ebreak := is_ebreak
+    io.is_mret := is_mret
+    io.is_csr := is_csr
+    io.csr_addr := csr_addr
+    io.csr_op := csr_op
+    io.csr_wdata := csr_wdata
+    io.load := load
+    io.load_type := load_type
+    io.store := store
+    io.store_type := store_type
+    io.ls_ext := ls_ext
+    // [新改] 指令 PC 直通
+    io.pc := io.pc_i
 }
-*/
