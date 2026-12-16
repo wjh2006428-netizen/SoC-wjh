@@ -96,7 +96,6 @@ class ID extends Module{
     val use_imm      = WireInit(false.B)
     val csr_wdata    = WireInit(0.U(32.W))
     val rd_wen       = WireInit(0.B)
-
     // ===== [新改] 指令字段与读指令握手（MUX -> Mux）=====
     read_instr := io.inst_valid && !io.stall_i
     inst := Mux(read_instr, io.inst_i, 0.U(32.W))
@@ -318,7 +317,6 @@ class ID extends Module{
         opcode === "b0110111".U || opcode === "b0010111".U ||
         opcode === "b1101111".U || opcode === "b1100111".U ||
         is_csr)
-
     // 输出
     io.alu_op := alu_op
     io.rd := rd_idx
@@ -342,4 +340,5 @@ class ID extends Module{
     io.ls_ext := ls_ext
     // [新改] 指令 PC 直通
     io.pc := io.pc_i
+
 }
