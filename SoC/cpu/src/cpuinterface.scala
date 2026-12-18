@@ -19,7 +19,10 @@ class ID_interface extends Bundle {
 }
 class MEM_interface extends Bundle {
   val read_out = new read_interface(32, 32)
-  val read_reg = new read_interface(32, 5)
   val write_out = new write_interface(32, 32)
   val write_reg = new write_interface(32, 5)
+}
+class REG_interface extends Bundle {
+  val id = new ID_interface
+  val mem = new MEM_interface
 }

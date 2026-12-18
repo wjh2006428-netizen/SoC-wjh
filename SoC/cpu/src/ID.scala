@@ -9,7 +9,7 @@ object INSTR_TYPE extends ChiselEnum{
 // ALU 操作码
 object ALU_OP extends ChiselEnum{
     val ADD,SUB,AND,OR,LSL,LSR,ASR,XOR,EQ,SLT,SLTU,PASS = Value
-}
+}//EQ等比较只适用于条件跳转。
 // 访存宽度
 object LS_OP extends ChiselEnum{
     val WORD,HW,BYTE = Value
@@ -37,7 +37,7 @@ class ID extends Module{
         val rd = Output(UInt(5.W))
         // [新改] 以下控制输出为新增
         val rd_wen = Output(Bool())
-        val imm = Output(UInt(32.W))
+        val imm = Output(UInt(32.W))//有何用处？
         val store_data = Output(UInt(32.W))
         val b_type = Output(Bool())//是否反转比大小结果
         val is_branch = Output(Bool())
@@ -54,7 +54,7 @@ class ID extends Module{
         val load_type = Output(LS_OP())
         val store = Output(Bool())
         val store_type = Output(LS_OP())
-        val ls_ext = Output(Bool())//load/store按何种方式扩展
+        val ls_ext = Output(Bool())//输出的storedata有没有扩展？
         // [新改] 指令 PC 直通给 EX（JAL/JALR 的 pc+4、分支目标、mepc 都要用）
         val pc = Output(UInt(32.W))
     })
@@ -203,11 +203,11 @@ class ID extends Module{
         alu_op := ALU_OP.PASS
     }
 
-    // 分支取反位：funct3[0]=0 不取反(1)，=1 取反(0)；非分支默认“不取反”
+    // 分支取反位：funct3[0]=0 不取反(0)，=1 取反(1)；非分支默认“不取反”
     when(instr_type === INSTR_TYPE.B_TYPE){
-        b_type := inst(12) === 0.U
+        b_type := inst(12) === 1.U
     }.otherwise{
-        b_type := true.B
+        b_type := false.B
     }
 
     // 访存控制：是否 load/store、宽度、扩展方式
@@ -305,8 +305,11 @@ class ID extends Module{
     io.op1 := Mux(use_pc, io.pc_i, rs1_data)
     io.op2 := Mux(use_imm, imm, rs2_data)
 
-    // [新改] store 的数据单独送出；地址由 op1(rs1)+op2(imm) 在 EX 算
-    io.store_data := rs2_data
+    // store 的数据单独送出；按 store_type 把低 8/16 位符号扩展成 32 位
+    // （MEM 用对应的 byte lane / 写使能；地址由 op1(rs1)+op2(imm) 在 EX 算）
+    io.store_data := Mux(store_type === LS_OP.BYTE, sign_ext(rs2_data(7,0), 32),
+                     Mux(store_type === LS_OP.HW,   sign_ext(rs2_data(15,0), 32),
+                         rs2_data))
 
     // [新改] CSR 写操作数：寄存器型取 rs1，立即数型取 zimm（0.U 补成 32 位）
     csr_wdata := Mux(is_csr, Mux(ren_1, rs1_data, csr_uimm), 0.U(32.W))
@@ -319,7 +322,8 @@ class ID extends Module{
         is_csr)
     // 输出
     io.alu_op := alu_op
-    io.rd := rd_idx
+    // 不写 rd 的指令把 rd 输出 0（配合 forward 的 rs≠0 命中条件，x0 永远读 0）
+    io.rd := Mux(rd_wen, rd_idx, 0.U(5.W))
     io.rd_wen := rd_wen
     io.imm := imm
     io.b_type := b_type

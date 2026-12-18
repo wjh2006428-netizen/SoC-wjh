@@ -56,8 +56,8 @@ class IFTest extends AnyFlatSpec with Matchers with ChiselSim {
     I_Cache_answer_addr(addr_ready)
   }
   // 新增：FENCE.I 握手信号
-  private def poke_pipe_drained(v: Boolean): Unit   = { dut.io.pipe_drained.poke(v.B) }
   private def poke_invalidate_done(v: Boolean): Unit = { dut.io.icache_invalidate_done.poke(v.B) }
+  private def poke_pipe_drained(v: Boolean): Unit   = { dut.io.pipe_drained.poke(v.B) }
 
   private def runIF(waves: Boolean = true)(body: => Unit): Unit = {
     simulate(new IF) { d =>
